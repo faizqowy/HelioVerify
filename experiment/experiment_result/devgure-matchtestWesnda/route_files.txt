@@ -1,0 +1,2 @@
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\devgure-matchtestWesnda\ai-service\src\main.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\devgure-matchtestWesnda\mobile\babel.config.js

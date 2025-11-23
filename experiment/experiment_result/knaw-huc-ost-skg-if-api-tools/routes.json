@@ -1,0 +1,48 @@
+{
+    "services": {
+        "AppService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\knaw-huc-ost-skg-if-api-tools\\merge-docker\\app.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "read_root"
+                },
+                {
+                    "name": "get_version_str_core_file",
+                    "method": "GET",
+                    "path": "/{version_str}/{core_file}",
+                    "middleware": [],
+                    "handler": "merge_endpoint"
+                },
+                {
+                    "name": "get_clear_cache",
+                    "method": "GET",
+                    "path": "/clear_cache",
+                    "middleware": [],
+                    "handler": "clear_cache"
+                }
+            ]
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\knaw-huc-ost-skg-if-api-tools\\merge\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MergeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\knaw-huc-ost-skg-if-api-tools\\merge\\merge.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 3,
+        "total_routes": 3
+    }
+}

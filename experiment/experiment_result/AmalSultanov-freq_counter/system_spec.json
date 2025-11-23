@@ -1,0 +1,150 @@
+{
+    "services": {
+        "CollectionsService": {
+            "routes": {
+                "get_collection_list_resource": {
+                    "method": "GET",
+                    "path": "/api/collections"
+                },
+                "post_collection_list_resource": {
+                    "method": "POST",
+                    "path": "/api/collections"
+                },
+                "get_collection_documents_resource": {
+                    "method": "GET",
+                    "path": "/api/collections/{collection_id}"
+                },
+                "delete_collection_documents_resource": {
+                    "method": "DELETE",
+                    "path": "/api/collections/{collection_id}"
+                },
+                "patch_collection_documents_resource": {
+                    "method": "PATCH",
+                    "path": "/api/collections/{collection_id}"
+                },
+                "get_collection_statistics_resource": {
+                    "method": "GET",
+                    "path": "/api/collections/{collection_id}/statistics"
+                },
+                "post_collection_document_resource": {
+                    "method": "POST",
+                    "path": "/api/collections/{collection_id}/{document_id}"
+                },
+                "delete_collection_document_resource": {
+                    "method": "DELETE",
+                    "path": "/api/collections/{collection_id}/{document_id}"
+                }
+            }
+        },
+        "DocumentsService": {
+            "routes": {
+                "get_documents_list_resource": {
+                    "method": "GET",
+                    "path": "/api/documents"
+                },
+                "post_documents_list_resource": {
+                    "method": "POST",
+                    "path": "/api/documents"
+                },
+                "get_document_contents_resource": {
+                    "method": "GET",
+                    "path": "/api/documents/{document_id}"
+                },
+                "delete_document_contents_resource": {
+                    "method": "DELETE",
+                    "path": "/api/documents/{document_id}"
+                },
+                "get_document_contents_huffman_encoded_resource": {
+                    "method": "GET",
+                    "path": "/api/documents/{document_id}/huffman"
+                },
+                "get_document_statistics_resource": {
+                    "method": "GET",
+                    "path": "/api/documents/{document_id}/statistics"
+                }
+            }
+        },
+        "SystemService": {
+            "routes": {
+                "get_metrics_resource": {
+                    "method": "GET",
+                    "path": "/api/system/metrics"
+                },
+                "get_status_resource": {
+                    "method": "GET",
+                    "path": "/api/system/status"
+                },
+                "get_version_resource": {
+                    "method": "GET",
+                    "path": "/api/system/version"
+                }
+            }
+        },
+        "UsersService": {
+            "routes": {
+                "post_login_resource": {
+                    "method": "POST",
+                    "path": "/api/users/login"
+                },
+                "get_logout_resource": {
+                    "method": "GET",
+                    "path": "/api/users/logout"
+                },
+                "post_refresh_resource": {
+                    "method": "POST",
+                    "path": "/api/users/refresh"
+                },
+                "post_register_resource": {
+                    "method": "POST",
+                    "path": "/api/users/register"
+                },
+                "delete_user_resource": {
+                    "method": "DELETE",
+                    "path": "/api/users/{user_id}"
+                },
+                "patch_user_resource": {
+                    "method": "PATCH",
+                    "path": "/api/users/{user_id}"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "metrics_db",
+            "target": "app",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "app",
+            "type": "sync"
+        },
+        {
+            "source": "nginx-proxy",
+            "target": "letsencrypt",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_collection_list_resource",
+            "delete_collection_documents_resource",
+            "patch_collection_documents_resource",
+            "post_collection_document_resource",
+            "delete_collection_document_resource",
+            "post_documents_list_resource",
+            "delete_document_contents_resource",
+            "post_login_resource",
+            "post_refresh_resource",
+            "post_register_resource",
+            "delete_user_resource",
+            "patch_user_resource"
+        ]
+    },
+    "properties": [
+        "always (metrics_db -> eventually app)",
+        "always (redis -> eventually app)",
+        "always (nginx-proxy -> eventually letsencrypt)"
+    ]
+}

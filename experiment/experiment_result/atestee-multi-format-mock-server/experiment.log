@@ -1,0 +1,3 @@
+--- [START] Processing: atestee-multi-format-mock-server ---
+[FINDING FILES]
+FAIL: No 'openapi' or 'swagger' files found.

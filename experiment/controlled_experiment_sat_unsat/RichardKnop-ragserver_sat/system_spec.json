@@ -1,0 +1,37 @@
+{
+    "services": {
+        "DummyOpenapiSatService": {
+            "routes": {
+                "get_hello": {
+                    "method": "GET",
+                    "path": "/hello"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "db",
+            "target": "ragserver",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "ragserver",
+            "type": "sync"
+        },
+        {
+            "source": "pdf-document-layout-analysis",
+            "target": "ragserver",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": [
+        "always (db -> eventually ragserver)",
+        "always (redis -> eventually ragserver)",
+        "always (pdf-document-layout-analysis -> eventually ragserver)"
+    ]
+}

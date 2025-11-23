@@ -1,0 +1,92 @@
+{
+    "services": {
+        "RunService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\run.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AnalysisService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\app\\routers\\analysis.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_analyze",
+                    "method": "POST",
+                    "path": "/analyze",
+                    "middleware": [],
+                    "handler": "analyze_audio"
+                },
+                {
+                    "name": "get_stream_task_id",
+                    "method": "GET",
+                    "path": "/stream/{task_id}",
+                    "middleware": [],
+                    "handler": "stream_results"
+                },
+                {
+                    "name": "get_results_task_id",
+                    "method": "GET",
+                    "path": "/results/{task_id}",
+                    "middleware": [],
+                    "handler": "get_results"
+                }
+            ]
+        },
+        "WorkerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\app\\worker.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Analysis_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\app\\analysis_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SchemasService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\app\\schemas.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\app\\main.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "root"
+                }
+            ]
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\app\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\app\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_runService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\test_run.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 9,
+        "total_routes": 4
+    }
+}

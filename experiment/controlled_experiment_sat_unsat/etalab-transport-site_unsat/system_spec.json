@@ -1,0 +1,27 @@
+{
+    "services": {
+        "DummyOpenapiUnsatService": {
+            "routes": {
+                "post_goodbye": {
+                    "method": "POST",
+                    "path": "/goodbye"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "database",
+            "target": "web",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_goodbye"
+        ]
+    },
+    "properties": [
+        "always (database -> eventually web)"
+    ]
+}

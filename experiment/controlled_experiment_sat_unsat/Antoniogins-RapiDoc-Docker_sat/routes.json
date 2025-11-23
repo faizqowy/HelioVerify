@@ -1,0 +1,110 @@
+{
+    "services": {
+        "DatabaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\server\\config\\database.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "SpecroutesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\server\\routes\\specRoutes.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_specs",
+                    "method": "GET",
+                    "path": "/specs",
+                    "middleware": [],
+                    "handler": "specController.getAllSpecs.bind(specController)"
+                },
+                {
+                    "name": "get_specs_id",
+                    "method": "GET",
+                    "path": "/specs/:id",
+                    "middleware": [],
+                    "handler": "specController.getSpecById.bind(specController)"
+                },
+                {
+                    "name": "post_specs",
+                    "method": "POST",
+                    "path": "/specs",
+                    "middleware": [
+                        "upload.single('file')"
+                    ],
+                    "handler": "specController.createSpec.bind(specController)"
+                },
+                {
+                    "name": "put_specs_id",
+                    "method": "PUT",
+                    "path": "/specs/:id",
+                    "middleware": [
+                        "upload.single('file')"
+                    ],
+                    "handler": "specController.updateSpec.bind(specController)"
+                },
+                {
+                    "name": "delete_specs_id",
+                    "method": "DELETE",
+                    "path": "/specs/:id",
+                    "middleware": [],
+                    "handler": "specController.deleteSpec.bind(specController)"
+                },
+                {
+                    "name": "get_specs_id_latest",
+                    "method": "GET",
+                    "path": "/specs/:id/latest",
+                    "middleware": [],
+                    "handler": "specController.getLatestVersion.bind(specController)"
+                },
+                {
+                    "name": "get_file_raw_filename",
+                    "method": "GET",
+                    "path": "/file/raw/:filename",
+                    "middleware": [],
+                    "handler": "specController.getRawFile.bind(specController)"
+                }
+            ]
+        },
+        "SpecService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\server\\models\\spec.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "SpeccontrollerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\server\\controllers\\specController.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ServerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\server\\server.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ThemeHandlerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\app\\js\\theme-handler.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "SpecserviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\server\\services\\specService.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "FileManagerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\src\\app\\js\\file-manager.js",
+            "framework": "Express.js",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 8,
+        "total_routes": 7
+    }
+}

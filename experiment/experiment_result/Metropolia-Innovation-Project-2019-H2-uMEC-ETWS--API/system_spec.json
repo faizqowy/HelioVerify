@@ -1,0 +1,17 @@
+{
+    "services": {
+        "OpenapiService": {
+            "routes": {
+                "camera_get": {
+                    "method": "GET",
+                    "path": "/camera"
+                }
+            }
+        }
+    },
+    "communications": [],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": []
+}

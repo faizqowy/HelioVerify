@@ -1,0 +1,35 @@
+{
+    "services": {
+        "SystemService": {
+            "routes": {
+                "GoMicro_Welcome": {
+                    "method": "GET",
+                    "path": "/"
+                },
+                "GoMicro_Health": {
+                    "method": "GET",
+                    "path": "/v1/health"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "gomicro_db",
+            "target": "gomicro",
+            "type": "sync"
+        },
+        {
+            "source": "gomicro_redis",
+            "target": "gomicro",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": [
+        "always (gomicro_db -> eventually gomicro)",
+        "always (gomicro_redis -> eventually gomicro)"
+    ]
+}

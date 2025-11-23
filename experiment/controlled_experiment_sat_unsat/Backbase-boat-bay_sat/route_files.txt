@@ -1,0 +1,9 @@
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-bay-frontend\e2e\protractor.conf.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-bay-server\.lintstagedrc.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-bay-server\webpack\proxy.conf.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-dashboard\karma.conf.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-bay-server\webpack\environment.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-bay-frontend\karma.conf.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-bay-server\webpack\webpack.custom.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-dashboard\projects\boat-http\karma.conf.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\Backbase-boat-bay\boat-bay-server\jest.conf.js

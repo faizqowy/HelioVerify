@@ -1,0 +1,26 @@
+--- [START CONTROLLED] jina-ai-langchain-serve ---
+Parsed 11 routes from 74 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\jina-ai-langchain-serve_sat\routes.json
+
+ Parsed 1 routes from E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\jina-ai-langchain-serve_sat\dummy_openapi_sat.json
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\jina-ai-langchain-serve_sat\system_spec.json
+   Parsed 1 services and 1 total routes.
+
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+Traceback (most recent call last):
+  File "E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\solver\main_solver.py", line 379, in <module>
+    main()
+    ~~~~^^
+  File "E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\solver\main_solver.py", line 354, in main
+    print(f"\n[STATUS] SATISFIABLE (\u2713)")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\oi\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 24: character maps to <undefined>
+
+SUCCESS: Semua tahap berhasil.

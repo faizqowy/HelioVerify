@@ -1,0 +1,60 @@
+--- [START] Processing: devgure-matchtestWesnda ---
+[FINDING FILES]
+  - Docker: docker-compose.yml
+  - OpenAPI: ['docs\\OpenAPI.yaml']
+  - Routes: 2 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 2 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 1 routes from 2 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\devgure-matchtestWesnda\routes.json
+
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 1 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\devgure-matchtestWesnda\docs\OpenAPI.yaml
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\devgure-matchtestWesnda\system_spec.json
+   Parsed 1 services and 1 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'OpenapiService_post_auth_login', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'post_auth_login' (POST /auth/login) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /verify-face
+  - Performance Warning: Long synchronous call chain detected: mongo -> backend -> admin -> nginx
+  - Performance Warning: Long synchronous call chain detected: mongo -> backend -> web -> nginx
+  - Performance Warning: Long synchronous call chain detected: redis -> ai-service -> backend -> admin -> nginx
+  - Performance Warning: Long synchronous call chain detected: redis -> ai-service -> backend -> mobile
+  - Performance Warning: Long synchronous call chain detected: redis -> ai-service -> backend -> web -> nginx
+  - Performance Warning: Long synchronous call chain detected: redis -> backend -> admin -> nginx
+  - Performance Warning: Long synchronous call chain detected: redis -> backend -> web -> nginx
+  - Performance Warning: Long synchronous call chain detected: ai-service -> backend -> admin -> nginx
+  - Performance Warning: Long synchronous call chain detected: ai-service -> backend -> web -> nginx
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\devgure-matchtestWesnda\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: devgure-matchtestWesnda ---

@@ -1,0 +1,45 @@
+{
+    "services": {
+        "SwaggerOpenapiService": {
+            "routes": {
+                "post_objectdetection_image": {
+                    "method": "POST",
+                    "path": "/objectdetection/image"
+                },
+                "get_objectdetection_image_{id}": {
+                    "method": "GET",
+                    "path": "/objectdetection/image/{id}"
+                },
+                "delete_objectdetection_image_{id}": {
+                    "method": "DELETE",
+                    "path": "/objectdetection/image/{id}"
+                },
+                "get_objectdetection_image_{id}_processed": {
+                    "method": "GET",
+                    "path": "/objectdetection/image/{id}/processed"
+                },
+                "delete_objectdetection_image_{id}_processed": {
+                    "method": "DELETE",
+                    "path": "/objectdetection/image/{id}/processed"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "restapi",
+            "target": "nginx",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_objectdetection_image",
+            "delete_objectdetection_image_{id}",
+            "delete_objectdetection_image_{id}_processed"
+        ]
+    },
+    "properties": [
+        "always (restapi -> eventually nginx)"
+    ]
+}

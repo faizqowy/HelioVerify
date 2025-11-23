@@ -1,0 +1,16 @@
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\app.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\clipboard.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\autocomplete.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\webpack.common.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\webpack.dev.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\map-geojson.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\dataset-map.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\utils.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\map.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\gtfs.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\resource-viz.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\map-config.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\validation-map.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\explore.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\javascripts\vega.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\etalab-transport-site\apps\transport\client\webpack.prod.js

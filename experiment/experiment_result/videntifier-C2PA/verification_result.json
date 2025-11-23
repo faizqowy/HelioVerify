@@ -1,0 +1,21 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'OpenapiService_post_api_v1_hashes', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'post_api_v1_hashes' (POST /api/v1/hashes) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_api_v1_hashes_algorithms' (GET /api/v1/hashes/algorithms) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_api_v1_query_hashes_by-media' (POST /api/v1/query/hashes/by-media) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_api_v1_query_hashes_by-hash' (POST /api/v1/query/hashes/by-hash) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_api_v1_query_hashes_by-mpd-playlist' (POST /api/v1/query/hashes/by-mpd-playlist) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_api_v1_files_{uuid}' (GET /api/v1/files/{uuid}) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_api_v1_watermarks' (POST /api/v1/watermarks) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_api_v1_query_watermarks' (POST /api/v1/query/watermarks) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_api_v1_watermarks_algorithms' (GET /api/v1/watermarks/algorithms) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

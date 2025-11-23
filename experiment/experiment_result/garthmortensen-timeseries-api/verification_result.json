@@ -1,0 +1,36 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'DataOperationsService_generate_data_endpoint_api_v1_generate_data_post', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /analyze_spillover",
+        "Security Warning: Missing authentication on sensitive route POST /rolling_spillover",
+        "Security Warning: Missing authentication on sensitive route POST /generate_data",
+        "Security Warning: Missing authentication on sensitive route POST /fetch_market_data",
+        "Security Warning: Missing authentication on sensitive route POST /scale_data",
+        "Security Warning: Missing authentication on sensitive route POST /test_stationarity",
+        "Security Warning: Missing authentication on sensitive route POST /price_to_returns",
+        "Security Warning: Missing authentication on sensitive route POST /scale_for_garch",
+        "Security Warning: Missing authentication on sensitive route POST /fetch_stooq_data",
+        "Security Warning: Missing authentication on sensitive route POST /run_arima",
+        "Security Warning: Missing authentication on sensitive route POST /run_garch",
+        "Security Warning: Missing authentication on sensitive route POST /run_pipeline",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'generate_data_endpoint_api_v1_generate_data_post' (POST /api/v1/generate_data) is defined in the spec for service 'DataOperationsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'fetch_market_data_endpoint_api_v1_fetch_market_data_post' (POST /api/v1/fetch_market_data) is defined in the spec for service 'DataOperationsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'scale_data_endpoint_api_v1_scale_data_post' (POST /api/v1/scale_data) is defined in the spec for service 'DataOperationsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'test_stationarity_endpoint_api_v1_test_stationarity_post' (POST /api/v1/test_stationarity) is defined in the spec for service 'DataOperationsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'price_to_returns_endpoint_api_v1_price_to_returns_post' (POST /api/v1/price_to_returns) is defined in the spec for service 'DataOperationsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'scale_for_garch_endpoint_api_v1_scale_for_garch_post' (POST /api/v1/scale_for_garch) is defined in the spec for service 'DataOperationsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'fetch_stooq_data_endpoint_api_v1_fetch_stooq_data_post' (POST /api/v1/fetch_stooq_data) is defined in the spec for service 'DataOperationsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'run_arima_endpoint_api_v1_run_arima_post' (POST /api/v1/run_arima) is defined in the spec for service 'StatisticalModelsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'run_garch_endpoint_api_v1_run_garch_post' (POST /api/v1/run_garch) is defined in the spec for service 'StatisticalModelsService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'run_pipeline_endpoint_api_v1_run_pipeline_post' (POST /api/v1/run_pipeline) is defined in the spec for service 'PipelineService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'analyze_spillover_endpoint_api_v1_analyze_spillover_post' (POST /api/v1/analyze_spillover) is defined in the spec for service 'SpilloverAnalysisService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'rolling_spillover_endpoint_api_v1_rolling_spillover_post' (POST /api/v1/rolling_spillover) is defined in the spec for service 'SpilloverAnalysisService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

@@ -1,0 +1,76 @@
+{
+    "services": {
+        "TasksService": {
+            "routes": {
+                "submitTask": {
+                    "method": "POST",
+                    "path": "/api/v1/tasks"
+                },
+                "listTasks": {
+                    "method": "GET",
+                    "path": "/api/v1/tasks"
+                },
+                "getTask": {
+                    "method": "GET",
+                    "path": "/api/v1/tasks/{id}"
+                },
+                "cancelTask": {
+                    "method": "DELETE",
+                    "path": "/api/v1/tasks/{id}"
+                }
+            }
+        },
+        "WorkersService": {
+            "routes": {
+                "listWorkers": {
+                    "method": "GET",
+                    "path": "/api/v1/workers"
+                },
+                "getWorker": {
+                    "method": "GET",
+                    "path": "/api/v1/workers/{id}"
+                },
+                "getWorkerMetrics": {
+                    "method": "GET",
+                    "path": "/api/v1/workers/metrics"
+                }
+            }
+        },
+        "QueueService": {
+            "routes": {
+                "getQueueMetrics": {
+                    "method": "GET",
+                    "path": "/api/v1/queue/metrics"
+                }
+            }
+        },
+        "HealthService": {
+            "routes": {
+                "healthCheck": {
+                    "method": "GET",
+                    "path": "/health"
+                },
+                "readinessCheck": {
+                    "method": "GET",
+                    "path": "/ready"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "redis",
+            "target": "comfyless",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "submitTask",
+            "cancelTask"
+        ]
+    },
+    "properties": [
+        "always (redis -> eventually comfyless)"
+    ]
+}

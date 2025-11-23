@@ -1,0 +1,175 @@
+{
+    "services": {
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\cmd\\main.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "LoggerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\config\\logger.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Novita_managerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\worker\\novita_manager.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ManagerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\queue\\manager.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "TypesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\api\\types.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "WorkerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\interfaces\\worker.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\config\\config.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HandlerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\api\\handler.go",
+            "framework": "Go",
+            "routes": [
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "h.submitTask"
+                },
+                {
+                    "name": "get_id",
+                    "method": "GET",
+                    "path": "/:id",
+                    "middleware": [],
+                    "handler": "h.getTask"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "h.listTasks"
+                },
+                {
+                    "name": "delete_id",
+                    "method": "DELETE",
+                    "path": "/:id",
+                    "middleware": [],
+                    "handler": "h.cancelTask"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "h.listWorkers"
+                },
+                {
+                    "name": "get_id",
+                    "method": "GET",
+                    "path": "/:id",
+                    "middleware": [],
+                    "handler": "h.getWorker"
+                },
+                {
+                    "name": "get_metrics",
+                    "method": "GET",
+                    "path": "/metrics",
+                    "middleware": [],
+                    "handler": "h.getWorkerMetrics"
+                },
+                {
+                    "name": "get_metrics",
+                    "method": "GET",
+                    "path": "/metrics",
+                    "middleware": [],
+                    "handler": "h.getQueueMetrics"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "h.healthCheck"
+                },
+                {
+                    "name": "get_ready",
+                    "method": "GET",
+                    "path": "/ready",
+                    "middleware": [],
+                    "handler": "h.readinessCheck"
+                }
+            ]
+        },
+        "Docker_managerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\worker\\docker_manager.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "TypesService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\queue\\types.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "PersistenceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\worker\\persistence.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "DispatcherService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\dispatcher\\dispatcher.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "QueueService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\interfaces\\queue.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "FactoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\worker\\factory.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ComfyuiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\interfaces\\comfyui.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ClientService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garysng-comfyless\\internal\\comfyui\\client.go",
+            "framework": "Go",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 16,
+        "total_routes": 10
+    }
+}

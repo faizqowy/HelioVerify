@@ -1,0 +1,15 @@
+{
+    "is_satisfiable": true,
+    "errors": [],
+    "warnings": [
+        "Security Warning: Missing input validation on parameterized route /items/{item_id}",
+        "Security Warning: Missing input validation on parameterized route /aitems/{item_id}",
+        "Security Warning: Missing input validation on parameterized route /items/{item_id}",
+        "Security Warning: Missing authentication on sensitive route POST /run",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'get_hello' (GET /hello) is defined in the spec for service 'DummyOpenapiSatService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

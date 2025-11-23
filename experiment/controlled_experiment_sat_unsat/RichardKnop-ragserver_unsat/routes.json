@@ -1,0 +1,374 @@
+{
+    "services": {
+        "ScreeningService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\rest\\screening.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\examples\\weaviate\\main.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "File_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\file_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "EmbeddingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\hugot\\embedding.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "GenerateService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\hugot\\generate.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "DocumentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\rest\\document.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ScreeningService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\ragservertest\\screening.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Principal_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\principal_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "PortsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\ports.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SortingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\sorting.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\rest\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "File_testService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\file_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RagserverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\ragserver.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Screening_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\screening_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Screening_testService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\screening_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AuthzService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\pkg\\authz\\authz.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\document\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "EmbeddingService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\google-genai\\embedding.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Params_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\params_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\hugot\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ToolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\tools\\tools.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Document_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\weaviate\\document_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MainService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\examples\\redis\\main.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "FileService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\file.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Sorting_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\sorting_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ApiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\api\\api.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\redis\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "DocumentService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\redis\\document.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "DocumentService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\weaviate\\document.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\pdf\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "JsonService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\rest\\json.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "File_processingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\file_processing.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Screening_processingsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\screening_processings.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ScreeningService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\screening.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ResponseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\response.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "FileService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\file.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Extract_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\pdf\\extract_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Document_testService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\redis\\document_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Document_testService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\document_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "TxService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\tx.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "PrincipalService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\principal.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "FileService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\rest\\file.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ExtractService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\document\\extract.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ParamsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\params.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Integration_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\redis\\integration_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MigrateService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\migrate.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ExtractService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\pdf\\extract.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "DocumentService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\document.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "TableService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\pdf\\table.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Integration_testService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\integration_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\filestorage\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\weaviate\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ScreeningService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\store\\screening.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Table_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\pdf\\table_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RagservertestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\ragservertest\\ragservertest.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdapterService9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\google-genai\\adapter.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "GenService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\api\\gen.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "FileService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\ragservertest\\file.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "GenerateService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\adapter\\google-genai\\generate.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "QuestionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\RichardKnop-ragserver\\ragservertest\\question.go",
+            "framework": "Go",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 61,
+        "total_routes": 0
+    }
+}

@@ -1,0 +1,58 @@
+--- [START] Processing: videntifier-C2PA ---
+[FINDING FILES]
+  - Docker: docker-compose.yml
+  - OpenAPI: ['openapi.yaml']
+  - Routes: 14 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 14 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 0 routes from 14 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\videntifier-C2PA\routes.json
+
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 9 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\openapi.yaml
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\videntifier-C2PA\system_spec.json
+   Parsed 1 services and 9 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'OpenapiService_post_api_v1_hashes', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'post_api_v1_hashes' (POST /api/v1/hashes) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_api_v1_hashes_algorithms' (GET /api/v1/hashes/algorithms) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_api_v1_query_hashes_by-media' (POST /api/v1/query/hashes/by-media) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_api_v1_query_hashes_by-hash' (POST /api/v1/query/hashes/by-hash) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_api_v1_query_hashes_by-mpd-playlist' (POST /api/v1/query/hashes/by-mpd-playlist) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_api_v1_files_{uuid}' (GET /api/v1/files/{uuid}) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_api_v1_watermarks' (POST /api/v1/watermarks) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_api_v1_query_watermarks' (POST /api/v1/query/watermarks) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_api_v1_watermarks_algorithms' (GET /api/v1/watermarks/algorithms) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\videntifier-C2PA\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: videntifier-C2PA ---

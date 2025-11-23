@@ -1,0 +1,36 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: Authentication is required for route 'AuthService_login_login_post' but is not implemented in its middleware."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /",
+        "Security Warning: Missing authentication on sensitive route DELETE /{project_id}",
+        "Security Warning: Missing input validation on parameterized route /{project_id}",
+        "Security Warning: Missing input validation on parameterized route /{project_id}/info",
+        "Security Warning: Missing authentication on sensitive route PUT /{project_id}/info",
+        "Security Warning: Missing input validation on parameterized route /{project_id}/info",
+        "Security Warning: Missing authentication on sensitive route POST /{project_id}/invite",
+        "Security Warning: Missing input validation on parameterized route /{project_id}/invite",
+        "Security Warning: Missing authentication on sensitive route POST /login",
+        "Security Warning: Missing authentication on sensitive route POST /register",
+        "Security Warning: Missing input validation on parameterized route /projects/{project_id}/documents",
+        "Security Warning: Missing authentication on sensitive route POST /projects/{project_id}/documents",
+        "Security Warning: Missing input validation on parameterized route /projects/{project_id}/documents",
+        "Security Warning: Missing input validation on parameterized route /documents/{document_id}",
+        "Security Warning: Missing authentication on sensitive route PUT /documents/{document_id}",
+        "Security Warning: Missing input validation on parameterized route /documents/{document_id}",
+        "Security Warning: Missing authentication on sensitive route DELETE /documents/{document_id}",
+        "Security Warning: Missing input validation on parameterized route /documents/{document_id}",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'create_projects__post' (POST /projects/) is defined in the spec for service 'ProjectService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'list_all_projects__get' (GET /projects/) is defined in the spec for service 'ProjectService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'delete_projects__project_id__delete' (DELETE /projects/{project_id}) is defined in the spec for service 'ProjectService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_projects__project_id__info_get' (GET /projects/{project_id}/info) is defined in the spec for service 'ProjectService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'update_projects__project_id__info_put' (PUT /projects/{project_id}/info) is defined in the spec for service 'ProjectService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'invite_projects__project_id__invite_post' (POST /projects/{project_id}/invite) is defined in the spec for service 'ProjectService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

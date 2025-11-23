@@ -1,0 +1,75 @@
+{
+    "services": {
+        "DataService": {
+            "routes": {
+                "export_graph_export_get": {
+                    "method": "GET",
+                    "path": "/export"
+                },
+                "backup_store_backup_get": {
+                    "method": "GET",
+                    "path": "/backup"
+                },
+                "reload_store_reload_get": {
+                    "method": "GET",
+                    "path": "/reload"
+                },
+                "optimize_store_optimize_get": {
+                    "method": "GET",
+                    "path": "/optimize"
+                }
+            }
+        },
+        "ConfigService": {
+            "routes": {
+                "get_libs_libs_get": {
+                    "method": "GET",
+                    "path": "/libs"
+                }
+            }
+        },
+        "RdfService": {
+            "routes": {
+                "list_graphs_graphs_get": {
+                    "method": "GET",
+                    "path": "/graphs"
+                },
+                "get_csv_csv_get": {
+                    "method": "GET",
+                    "path": "/csv"
+                },
+                "znotes2rdf_znotes2rdf_get": {
+                    "method": "GET",
+                    "path": "/znotes2rdf"
+                },
+                "rdf2znotes_rdf2znotes_get": {
+                    "method": "GET",
+                    "path": "/rdf2znotes"
+                },
+                "parse_notes_parse_notes_get": {
+                    "method": "GET",
+                    "path": "/parse_notes"
+                }
+            }
+        },
+        "OpenapiService": {
+            "routes": {
+                "logs_page_logs_get": {
+                    "method": "GET",
+                    "path": "/logs"
+                },
+                "clear_log_file_logs_clear_post": {
+                    "method": "POST",
+                    "path": "/logs/clear"
+                }
+            }
+        }
+    },
+    "communications": [],
+    "policies": {
+        "authRequired": [
+            "clear_log_file_logs_clear_post"
+        ]
+    },
+    "properties": []
+}

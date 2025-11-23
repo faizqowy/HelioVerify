@@ -1,0 +1,32 @@
+{
+  "services": {
+    "SwaggerService": {
+      "routes": [
+        {
+          "method": "POST",
+          "path": "/register",
+          "middleware": ["authMiddleware", "validateInput"]
+        },
+        {
+          "method": "POST",
+          "path": "/login",
+          "middleware": ["authMiddleware", "validateInput"]
+        },
+        {
+          "method": "GET",
+          "path": "/user/{id}",
+          "middleware": ["authMiddleware", "validateInput"]
+        }
+      ]
+    },
+    "UserService": {
+      "routes": [
+        {
+          "method": "GET",
+          "path": "/profile/{id}",
+          "middleware": ["authMiddleware", "validateInput"]
+        }
+      ]
+    }
+  }
+}

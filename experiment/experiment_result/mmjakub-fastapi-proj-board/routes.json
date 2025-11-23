@@ -1,0 +1,432 @@
+{
+    "services": {
+        "ProjectService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\endpoints\\project.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "create"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "list_all"
+                },
+                {
+                    "name": "delete_project_id",
+                    "method": "DELETE",
+                    "path": "/{project_id}",
+                    "middleware": [],
+                    "handler": "delete"
+                },
+                {
+                    "name": "get_project_id_info",
+                    "method": "GET",
+                    "path": "/{project_id}/info",
+                    "middleware": [],
+                    "handler": "get"
+                },
+                {
+                    "name": "put_project_id_info",
+                    "method": "PUT",
+                    "path": "/{project_id}/info",
+                    "middleware": [],
+                    "handler": "update"
+                },
+                {
+                    "name": "post_project_id_invite",
+                    "method": "POST",
+                    "path": "/{project_id}/invite",
+                    "middleware": [],
+                    "handler": "invite"
+                }
+            ]
+        },
+        "FakesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\fakes.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\endpoints\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\adapters\\file_repository\\conftest.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "GatewayService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\core\\ports\\gateway.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\adapters\\sql_alchemy\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "UtilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\api\\utils.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "OrmService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\sql_alchemy\\orm.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ServicesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\core\\services.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "RepositoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\local_file\\repository.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_documents_fakeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\test_documents_fake.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_ormService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\adapters\\sql_alchemy\\test_orm.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_projects_fakeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\test_projects_fake.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DependenciesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\endpoints\\dependencies.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Test_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\test_config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\local_file\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\conftest.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "RepositoryService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\sql_alchemy\\repository.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_authService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\api\\test_auth.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\api\\conftest.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_jwtService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\test_jwt.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\core\\ports\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\core\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_projectService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\api\\test_project.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "RepositoryService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\s3\\repository.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_file_repositoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\adapters\\file_repository\\test_file_repository.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_sa_data_repositoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\adapters\\sql_alchemy\\test_sa_data_repository.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_documents_mockService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\test_documents_mock.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ErrorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\errors.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ErrorsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\core\\errors.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "JwtService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\jwt.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "RepositoryService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\core\\ports\\repository.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AuthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\endpoints\\auth.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_login",
+                    "method": "POST",
+                    "path": "/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "post_register",
+                    "method": "POST",
+                    "path": "/register",
+                    "middleware": [],
+                    "handler": "register"
+                }
+            ]
+        },
+        "DocumentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\endpoints\\document.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_projects_project_id_documents",
+                    "method": "GET",
+                    "path": "/projects/{project_id}/documents",
+                    "middleware": [],
+                    "handler": "list_all"
+                },
+                {
+                    "name": "post_projects_project_id_documents",
+                    "method": "POST",
+                    "path": "/projects/{project_id}/documents",
+                    "middleware": [],
+                    "handler": "create"
+                },
+                {
+                    "name": "get_documents_document_id",
+                    "method": "GET",
+                    "path": "/documents/{document_id}",
+                    "middleware": [],
+                    "handler": "get"
+                },
+                {
+                    "name": "put_documents_document_id",
+                    "method": "PUT",
+                    "path": "/documents/{document_id}",
+                    "middleware": [],
+                    "handler": "update"
+                },
+                {
+                    "name": "delete_documents_document_id",
+                    "method": "DELETE",
+                    "path": "/documents/{document_id}",
+                    "middleware": [],
+                    "handler": "delete"
+                }
+            ]
+        },
+        "SchemaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\endpoints\\schema.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service11": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\adapters\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service12": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service13": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\s3\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_documentsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\api\\test_documents.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service14": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\adapters\\sql_alchemy\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_auth_mockService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\test_auth_mock.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service15": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\adapters\\file_repository\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\conftest.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\core\\models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service16": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\api\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_projects_mockService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\test_projects_mock.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\integration\\conftest.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_auth_fakeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\tests\\unit\\usecases\\test_auth_fake.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\app\\main.py",
+            "framework": "FastAPI",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 55,
+        "total_routes": 13
+    }
+}

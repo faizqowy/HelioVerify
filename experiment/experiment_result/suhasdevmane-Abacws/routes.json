@@ -1,0 +1,778 @@
+{
+    "services": {
+        "DocsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\docs.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DemoService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\demo.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DummyService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\dummy.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "IndexService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\ModelView\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\DataView\\components\\GraphContainer\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "LatestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\latest.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try {     if(!ensurePostgres(res)) return;     const days = Math.min(Number(req.query.lookbackDays)||7, 30"
+                }
+            ]
+        },
+        "UsehealthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\useHealth.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\middleware\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DatasourcesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\datasources.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(_req, res, next) => {   try { if (!ensurePostgres(res)) return; const list = await store.listDataSources("
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [
+                        "apiKeyAuth",
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try { if (!ensurePostgres(res)) return; const created = await store.createDataSource(req.body||{}"
+                },
+                {
+                    "name": "patch_id",
+                    "method": "PATCH",
+                    "path": "/:id",
+                    "middleware": [
+                        "apiKeyAuth",
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try { if (!ensurePostgres(res)) return; const updated = await store.updateDataSource(Number(req.params.id), req.body||{}"
+                },
+                {
+                    "name": "delete_id",
+                    "method": "DELETE",
+                    "path": "/:id",
+                    "middleware": [
+                        "apiKeyAuth",
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try { if (!ensurePostgres(res)) return; const out = await store.deleteDataSource(Number(req.params.id)"
+                },
+                {
+                    "name": "get_id_tables",
+                    "method": "GET",
+                    "path": "/:id/tables",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try { if (!ensurePostgres(res)) return; const tables = await store.listTablesForDataSource(Number(req.params.id)"
+                },
+                {
+                    "name": "get_id_columns",
+                    "method": "GET",
+                    "path": "/:id/columns",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try { if (!ensurePostgres(res)) return; const table = req.query.table; if(!table) return res.status(400).json({error:'Missing table parameter'}"
+                }
+            ]
+        },
+        "Jest.globalsetupService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\tests\\jest.globalSetup.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MigratedevicecoordsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\scripts\\migrateDeviceCoords.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UsecreatedeviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\useCreateDevice.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UsebulkexportService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\useBulkExport.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "TestbulkService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\scripts\\testBulk.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "SetuptestsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\setupTests.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DevicesfileService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\devicesFile.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\DataView\\components\\QueryPanel\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UsegraphicsloadedService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\three\\hooks\\useGraphicsLoaded.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\components\\Spinner\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "GraphicsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\three\\Graphics.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UtilService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\DataView\\components\\GraphContainer\\util.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Jest.configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\jest.config.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ReportwebvitalsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\reportWebVitals.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\components\\Hamburger\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ConstantsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\constants.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DatabaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\database.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DevicesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\middleware\\devices.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MappingsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\mappings.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(_req, res, next) => { try { if(!ensurePostgres(res)) return; const list = await store.listDeviceMappings("
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [
+                        "apiKeyAuth",
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => { try { if(!ensurePostgres(res)) return; const body = req.body||{}; if(!body.device_name||!body.data_source_id||!body.table_name||!body.device_id_column||!body.device_identifier_value||!body.timestamp_column||!Array.isArray(body.value_columns)||!body.value_columns.length){ return res.status(400).json({error:'Missing required fields'}"
+                },
+                {
+                    "name": "patch_id",
+                    "method": "PATCH",
+                    "path": "/:id",
+                    "middleware": [
+                        "apiKeyAuth",
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => { try { if(!ensurePostgres(res)) return; const updated = await store.updateDeviceMapping(Number(req.params.id), req.body||{}"
+                },
+                {
+                    "name": "delete_id",
+                    "method": "DELETE",
+                    "path": "/:id",
+                    "middleware": [
+                        "apiKeyAuth",
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => { try { if(!ensurePostgres(res)) return; await store.deleteDeviceMapping(Number(req.params.id)"
+                },
+                {
+                    "name": "post_verify",
+                    "method": "POST",
+                    "path": "/verify",
+                    "middleware": [
+                        "apiKeyAuth",
+                        "async"
+                    ],
+                    "handler": "(req,res,next)=>{   try {     if(!ensurePostgres(res)) return;     const out = await store.verifyDeviceMapping(req.body||{}"
+                },
+                {
+                    "name": "get_device_deviceName_timeseries",
+                    "method": "GET",
+                    "path": "/device/:deviceName/timeseries",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try {     if(!ensurePostgres(res)) return;     const from = Number(req.query.from) || Date.now() - 3600_000;      const to = Number(req.query.to) || Date.now("
+                }
+            ]
+        },
+        "UsetimeseriesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\useTimeSeries.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\DataView\\components\\DeviceDetails\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\components\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UsetimecontextService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\useTimeContext.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Jest.globalteardownService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\tests\\jest.globalTeardown.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Mappings.negative.testService": {
+            "port": 0,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\tests\\mappings.negative.test.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\three\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UsedeviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\useDevice.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService11": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\DataView\\components\\FloorSelector\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Mappings.testService": {
+            "port": 0,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\tests\\mappings.test.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ApiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\api.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UseselecteddeviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\three\\hooks\\useSelectedDevice.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MysqlService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\datastore\\mysql.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService12": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\datastore\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService13": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UseapiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\useAPI.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DevicesbulkService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\devicesBulk.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "post_history_bulk",
+                    "method": "POST",
+                    "path": "/history/bulk",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req, res, next) => {   try {     if (isDatastoreForcedDisabled && isDatastoreForcedDisabled()) {       return res.status(503).json({ error: 'Datastore disabled' }"
+                }
+            ]
+        },
+        "UtilService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\api\\util.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "EventsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\three\\events.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ErrorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\middleware\\errors.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService14": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\components\\Icons\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "AuthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\middleware\\auth.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService15": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\DataView\\components\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UsegraphicsmountService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\three\\hooks\\useGraphicsMount.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService16": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ServerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\server.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MongoService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\datastore\\mongo.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "QueryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\middleware\\query.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "StreamService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\stream.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_events",
+                    "method": "GET",
+                    "path": "/events",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req,res) => {      res.writeHead(200, {     'Content-Type': 'text/event-stream',     'Cache-Control': 'no-cache',     'Connection': 'keep-alive',     'Access-Control-Allow-Origin': '*'   }"
+                },
+                {
+                    "name": "get_info",
+                    "method": "GET",
+                    "path": "/info",
+                    "middleware": [],
+                    "handler": "(_req,res)=>{ res.json({ subscribers: clients.size }"
+                }
+            ]
+        },
+        "IndexService17": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\hooks\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "PostgresService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\datastore\\postgres.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "HealthcheckService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\healthcheck.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "AppService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\app.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(_req, res) => {   let db = { engine: store.engine, status: 'ok' };   if (store.engine === 'postgres') {     try { await require('./api/datastore/postgresPing').ping("
+                },
+                {
+                    "name": "get_health_db",
+                    "method": "GET",
+                    "path": "/health/db",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(_req, res) => {   let status = { engine: store.engine };   if (store.engine === 'postgres') {     try { await require('./api/datastore/postgresPing').ping("
+                }
+            ]
+        },
+        "DisabledService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\datastore\\disabled.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UseselectedfloorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\three\\hooks\\useSelectedFloor.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "AdminService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\admin.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_db_status",
+                    "method": "GET",
+                    "path": "/db/status",
+                    "middleware": [],
+                    "handler": "(req, res) => {   res.json({ engine: storeModule.engine, forcedDisabled, coords_normalized: !!COORDS_NORMALIZED }"
+                },
+                {
+                    "name": "post_db_disable",
+                    "method": "POST",
+                    "path": "/db/disable",
+                    "middleware": [
+                        "requireApiKey"
+                    ],
+                    "handler": "(req, res) => {   forcedDisabled = true;   res.status(200).json({ disabled: true }"
+                },
+                {
+                    "name": "post_db_enable",
+                    "method": "POST",
+                    "path": "/db/enable",
+                    "middleware": [
+                        "requireApiKey"
+                    ],
+                    "handler": "(req, res) => {   forcedDisabled = false;   res.status(200).json({ disabled: false }"
+                },
+                {
+                    "name": "post_migrate_coords",
+                    "method": "POST",
+                    "path": "/migrate/coords",
+                    "middleware": [
+                        "requireApiKey",
+                        "async"
+                    ],
+                    "handler": "(req,res) => {   if(DB_ENGINE !== 'postgres') return res.status(501).json({ error: 'Only supported in postgres mode' }"
+                }
+            ]
+        },
+        "GenerateService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\generate.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DevicesService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\devices.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "listDevices"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "createDevice"
+                },
+                {
+                    "name": "get_deviceName",
+                    "method": "GET",
+                    "path": "/:deviceName",
+                    "middleware": [],
+                    "handler": "getDevice"
+                },
+                {
+                    "name": "get_deviceName_data",
+                    "method": "GET",
+                    "path": "/:deviceName/data",
+                    "middleware": [],
+                    "handler": "getData"
+                },
+                {
+                    "name": "put_deviceName_data",
+                    "method": "PUT",
+                    "path": "/:deviceName/data",
+                    "middleware": [],
+                    "handler": "addData"
+                },
+                {
+                    "name": "get_deviceName_history",
+                    "method": "GET",
+                    "path": "/:deviceName/history",
+                    "middleware": [],
+                    "handler": "getHistoricalData"
+                },
+                {
+                    "name": "delete_deviceName_history",
+                    "method": "DELETE",
+                    "path": "/:deviceName/history",
+                    "middleware": [],
+                    "handler": "deleteData"
+                },
+                {
+                    "name": "patch_deviceName",
+                    "method": "PATCH",
+                    "path": "/:deviceName",
+                    "middleware": [],
+                    "handler": "updateDevice"
+                }
+            ]
+        },
+        "RulesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\rules.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(_req,res,next)=>{ try { if(!ensurePostgres(res)) return; const list = await store.listRules("
+                },
+                {
+                    "name": "get_id",
+                    "method": "GET",
+                    "path": "/:id",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req,res,next)=>{ try { if(!ensurePostgres(res)) return; const r = await store.getRule(Number(req.params.id)"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req,res,next)=>{ try { if(!ensurePostgres(res)) return; const created = await store.createRule(req.body||{}"
+                },
+                {
+                    "name": "patch_id",
+                    "method": "PATCH",
+                    "path": "/:id",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req,res,next)=>{ try { if(!ensurePostgres(res)) return; const updated = await store.updateRule(Number(req.params.id), req.body||{}"
+                },
+                {
+                    "name": "delete_id",
+                    "method": "DELETE",
+                    "path": "/:id",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req,res,next)=>{ try { if(!ensurePostgres(res)) return; await store.deleteRule(Number(req.params.id)"
+                },
+                {
+                    "name": "get_device_deviceName_evaluate",
+                    "method": "GET",
+                    "path": "/device/:deviceName/evaluate",
+                    "middleware": [
+                        "async"
+                    ],
+                    "handler": "(req,res,next)=>{ try { if(!ensurePostgres(res)) return; const out = await store.evaluateRulesForDevice(req.params.deviceName"
+                }
+            ]
+        },
+        "PostgrespingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\datastore\\postgresPing.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService18": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\views\\DataView\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "IndexService19": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\src\\api\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "CheckAssetsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\scripts\\check-assets.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "QueryService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\src\\api\\routers\\query.js",
+            "framework": "Express.js",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [
+                        "queryMiddleware",
+                        "async"
+                    ],
+                    "handler": "(req, res) => {   res.status(200).json(res.locals.devices || []"
+                }
+            ]
+        }
+    },
+    "metadata": {
+        "total_services": 73,
+        "total_routes": 37
+    }
+}

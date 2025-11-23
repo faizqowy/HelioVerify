@@ -1,0 +1,536 @@
+--- [START] Processing: andrey00790-dev_exp_ai ---
+[FINDING FILES]
+  - Docker: docker-compose.yml
+  - OpenAPI: ['config\\openapi.yaml']
+  - Routes: 565 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 565 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 709 routes from 565 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\andrey00790-dev_exp_ai\routes.json
+
+E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\parser\routes_parser.py:12: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  if isinstance(node, ast.Str):
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 32 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\andrey00790-dev_exp_ai\config\openapi.yaml
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\andrey00790-dev_exp_ai\system_spec.json
+   Parsed 4 services and 32 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: Authentication is required for route 'AuthenticationService_register_api_v1_auth_register_post' but is not implemented in its middleware.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'logout_api_v1_auth_logout_post' (POST /api/v1/auth/logout) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'refresh_token_api_v1_auth_refresh_post' (POST /api/v1/auth/refresh) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_current_user_profile_api_v1_auth_me_get' (GET /api/v1/auth/me) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'update_profile_api_v1_auth_profile_put' (PUT /api/v1/auth/profile) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'change_password_api_v1_auth_change_password_post' (POST /api/v1/auth/change-password) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'assign_role_to_user_api_v1_auth_users__user_id__roles_post' (POST /api/v1/auth/users/{user_id}/roles) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'revoke_role_from_user_api_v1_auth_users__user_id__roles__role_name__delete' (DELETE /api/v1/auth/users/{user_id}/roles/{role_name}) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'check_permission_api_v1_auth_permissions_check_post' (POST /api/v1/auth/permissions/check) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_user_permissions_api_v1_auth_permissions_get' (GET /api/v1/auth/permissions) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'cleanup_expired_sessions_api_v1_auth_sessions_cleanup_post' (POST /api/v1/auth/sessions/cleanup) is defined in the spec for service 'AuthenticationService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_budget_status_api_v1_budget_budget_status_get' (GET /api/v1/budget/budget/status) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'manual_refill_api_v1_budget_budget_refill_post' (POST /api/v1/budget/budget/refill) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_refill_history_api_v1_budget_budget_history_get' (GET /api/v1/budget/budget/history) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_system_statistics_api_v1_budget_budget_system_stats_get' (GET /api/v1/budget/budget/system-stats) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'restart_scheduler_api_v1_budget_budget_scheduler_restart_post' (POST /api/v1/budget/budget/scheduler/restart) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'run_refill_now_api_v1_budget_budget_scheduler_run_now_post' (POST /api/v1/budget/budget/scheduler/run-now) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_budget_config_api_v1_budget_budget_config_get' (GET /api/v1/budget/budget/config) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'legacy_budget_status_api_v1_budget_budget_auth_budget_status_get' (GET /api/v1/budget/budget/auth/budget/status) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_budget_metrics_api_v1_budget_budget_monitoring_budget_metrics_get' (GET /api/v1/budget/budget/monitoring/budget/metrics) is defined in the spec for service 'BudgetManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_bot_status_api_v1_vk_teams_bot_vk_teams_bot_status_get' (GET /api/v1/vk-teams/bot/vk-teams/bot/status) is defined in the spec for service 'VkTeamsBotManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'configure_bot_api_v1_vk_teams_bot_vk_teams_bot_configure_post' (POST /api/v1/vk-teams/bot/vk-teams/bot/configure) is defined in the spec for service 'VkTeamsBotManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'start_bot_api_v1_vk_teams_bot_vk_teams_bot_start_post' (POST /api/v1/vk-teams/bot/vk-teams/bot/start) is defined in the spec for service 'VkTeamsBotManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'stop_bot_api_v1_vk_teams_bot_vk_teams_bot_stop_post' (POST /api/v1/vk-teams/bot/vk-teams/bot/stop) is defined in the spec for service 'VkTeamsBotManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_bot_stats_api_v1_vk_teams_bot_vk_teams_bot_stats_get' (GET /api/v1/vk-teams/bot/vk-teams/bot/stats) is defined in the spec for service 'VkTeamsBotManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'bot_health_check_api_v1_vk_teams_bot_vk_teams_bot_health_get' (GET /api/v1/vk-teams/bot/vk-teams/bot/health) is defined in the spec for service 'VkTeamsBotManagementService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'handle_webhook_event_api_v1_vk_teams_webhook_vk_teams_webhook_events_post' (POST /api/v1/vk-teams/webhook/vk-teams/webhook/events) is defined in the spec for service 'VkTeamsWebhookService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'handle_message_event_api_v1_vk_teams_webhook_vk_teams_webhook_messages_post' (POST /api/v1/vk-teams/webhook/vk-teams/webhook/messages) is defined in the spec for service 'VkTeamsWebhookService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'handle_callback_query_api_v1_vk_teams_webhook_vk_teams_webhook_callback_post' (POST /api/v1/vk-teams/webhook/vk-teams/webhook/callback) is defined in the spec for service 'VkTeamsWebhookService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'webhook_health_check_api_v1_vk_teams_webhook_vk_teams_webhook_health_get' (GET /api/v1/vk-teams/webhook/vk-teams/webhook/health) is defined in the spec for service 'VkTeamsWebhookService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'test_webhook_api_v1_vk_teams_webhook_vk_teams_webhook_test_post' (POST /api/v1/vk-teams/webhook/vk-teams/webhook/test) is defined in the spec for service 'VkTeamsWebhookService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /initialize
+  - Security Warning: Missing authentication on sensitive route POST /generate
+  - Security Warning: Missing authentication on sensitive route POST /generate/rfc
+  - Security Warning: Missing authentication on sensitive route POST /generate/documentation
+  - Security Warning: Missing authentication on sensitive route POST /answer
+  - Security Warning: Missing authentication on sensitive route POST /providers/health-check
+  - Security Warning: Missing authentication on sensitive route POST /batch/generate
+  - Security Warning: Missing input validation on parameterized route /check/{estimated_cost}
+  - Security Warning: Missing authentication on sensitive route POST /update
+  - Security Warning: Missing authentication on sensitive route POST /documentation/generate
+  - Security Warning: Missing authentication on sensitive route POST /documentation/analyze
+  - Security Warning: Missing authentication on sensitive route POST /documentation/quick-generate
+  - Security Warning: Missing authentication on sensitive route POST /collections/initialize
+  - Security Warning: Missing authentication on sensitive route POST /documents/index
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route DELETE /documents/{doc_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{doc_id}
+  - Security Warning: Missing authentication on sensitive route POST /collections/{collection_type}/reindex
+  - Security Warning: Missing input validation on parameterized route /collections/{collection_type}/reindex
+  - Security Warning: Missing authentication on sensitive route POST /documents/bulk-index
+  - Security Warning: Missing authentication on sensitive route POST /metrics/usage
+  - Security Warning: Missing authentication on sensitive route POST /metrics/cost
+  - Security Warning: Missing authentication on sensitive route POST /metrics/performance
+  - Security Warning: Missing authentication on sensitive route POST /metrics/behavior
+  - Security Warning: Missing authentication on sensitive route POST /dashboard/usage
+  - Security Warning: Missing authentication on sensitive route POST /dashboard/cost
+  - Security Warning: Missing authentication on sensitive route POST /dashboard/performance
+  - Security Warning: Missing input validation on parameterized route /aggregated/{metric_type}
+  - Security Warning: Missing input validation on parameterized route /time-series/{metric_type}/{metric_name}
+  - Security Warning: Missing authentication on sensitive route POST /aggregate/trigger
+  - Security Warning: Missing authentication on sensitive route POST /documentation/generate
+  - Security Warning: Missing authentication on sensitive route POST /documentation/analyze
+  - Security Warning: Missing authentication on sensitive route POST /documentation/quick-generate
+  - Security Warning: Missing authentication on sensitive route POST /feedback
+  - Security Warning: Missing authentication on sensitive route POST /manual-retrain
+  - Security Warning: Missing authentication on sensitive route POST /generate
+  - Security Warning: Missing authentication on sensitive route POST /generate/quick
+  - Security Warning: Missing authentication on sensitive route POST /generate/architecture
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /start
+  - Security Warning: Missing authentication on sensitive route POST /execute/{session_id}
+  - Security Warning: Missing input validation on parameterized route /execute/{session_id}
+  - Security Warning: Missing input validation on parameterized route /status/{session_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /cancel/{session_id}
+  - Security Warning: Missing input validation on parameterized route /cancel/{session_id}
+  - Security Warning: Missing authentication on sensitive route POST /trigger
+  - Security Warning: Missing authentication on sensitive route POST /restart
+  - Security Warning: Missing authentication on sensitive route POST /submit
+  - Security Warning: Missing input validation on parameterized route /{task_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /{task_id}
+  - Security Warning: Missing input validation on parameterized route /{task_id}
+  - Security Warning: Missing authentication on sensitive route POST /cleanup
+  - Security Warning: Missing authentication on sensitive route POST /optimize
+  - Security Warning: Missing input validation on parameterized route /optimize/{optimization_id}
+  - Security Warning: Missing authentication on sensitive route POST /benchmark
+  - Security Warning: Missing input validation on parameterized route /benchmark/{benchmark_id}
+  - Security Warning: Missing input validation on parameterized route /recommendations/{model_type}
+  - Security Warning: Missing input validation on parameterized route /config/{optimization_id}
+  - Security Warning: Missing authentication on sensitive route POST /fine-tune/{model_type}
+  - Security Warning: Missing input validation on parameterized route /fine-tune/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /performance/{model_type}
+  - Security Warning: Missing input validation on parameterized route /performance/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /cost-reduction/{model_type}
+  - Security Warning: Missing input validation on parameterized route /cost-reduction/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /quality/{model_type}
+  - Security Warning: Missing input validation on parameterized route /quality/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /benchmark
+  - Security Warning: Missing authentication on sensitive route POST /optimize
+  - Security Warning: Missing input validation on parameterized route /status/{optimization_id}
+  - Security Warning: Missing authentication on sensitive route POST /cache/clear
+  - Security Warning: Missing authentication on sensitive route POST /database/optimize
+  - Security Warning: Missing authentication on sensitive route POST /start
+  - Security Warning: Missing authentication on sensitive route POST /execute/{session_id}
+  - Security Warning: Missing input validation on parameterized route /execute/{session_id}
+  - Security Warning: Missing input validation on parameterized route /status/{session_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /cancel/{session_id}
+  - Security Warning: Missing input validation on parameterized route /cancel/{session_id}
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/login
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/register
+  - Security Warning: Missing authentication on sensitive route PUT /
+  - Security Warning: Missing authentication on sensitive route POST /register
+  - Security Warning: Missing authentication on sensitive route POST /login
+  - Security Warning: Missing authentication on sensitive route POST /logout
+  - Security Warning: Missing authentication on sensitive route POST /refresh
+  - Security Warning: Missing authentication on sensitive route PUT /profile
+  - Security Warning: Missing authentication on sensitive route POST /change-password
+  - Security Warning: Missing authentication on sensitive route POST /users/{user_id}/roles
+  - Security Warning: Missing input validation on parameterized route /users/{user_id}/roles
+  - Security Warning: Missing authentication on sensitive route DELETE /users/{user_id}/roles/{role_name}
+  - Security Warning: Missing input validation on parameterized route /users/{user_id}/roles/{role_name}
+  - Security Warning: Missing authentication on sensitive route POST /permissions/check
+  - Security Warning: Missing authentication on sensitive route POST /sessions/cleanup
+  - Security Warning: Missing authentication on sensitive route POST /collections/initialize
+  - Security Warning: Missing authentication on sensitive route POST /documents/index
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route DELETE /documents/{doc_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{doc_id}
+  - Security Warning: Missing authentication on sensitive route POST /collections/{collection_type}/reindex
+  - Security Warning: Missing input validation on parameterized route /collections/{collection_type}/reindex
+  - Security Warning: Missing authentication on sensitive route POST /documents/bulk-index
+  - Security Warning: Missing authentication on sensitive route PUT /
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing input validation on parameterized route /vk/check-access/{vk_user_id}
+  - Security Warning: Missing authentication on sensitive route POST /refill
+  - Security Warning: Missing authentication on sensitive route POST /scheduler/restart
+  - Security Warning: Missing authentication on sensitive route POST /scheduler/run-now
+  - Security Warning: Missing authentication on sensitive route POST /metrics/record/demo
+  - Security Warning: Missing authentication on sensitive route POST /analyze
+  - Security Warning: Missing authentication on sensitive route POST /quick-assessment
+  - Security Warning: Missing authentication on sensitive route POST /refill
+  - Security Warning: Missing authentication on sensitive route POST /scheduler/restart
+  - Security Warning: Missing authentication on sensitive route POST /scheduler/run-now
+  - Security Warning: Missing authentication on sensitive route POST /generate
+  - Security Warning: Missing authentication on sensitive route POST /generate/quick
+  - Security Warning: Missing authentication on sensitive route POST /generate/architecture
+  - Security Warning: Missing authentication on sensitive route POST /configurations/jira
+  - Security Warning: Missing authentication on sensitive route POST /submit
+  - Security Warning: Missing input validation on parameterized route /content/{content_id}
+  - Security Warning: Missing input validation on parameterized route /user/{user_id}/history
+  - Security Warning: Missing authentication on sensitive route POST /{feedback_id}/moderate
+  - Security Warning: Missing input validation on parameterized route /{feedback_id}/moderate
+  - Security Warning: Missing authentication on sensitive route POST /analytics
+  - Security Warning: Missing authentication on sensitive route POST /analyze
+  - Security Warning: Missing authentication on sensitive route POST /quick-check
+  - Security Warning: Missing authentication on sensitive route POST /model/train
+  - Security Warning: Missing input validation on parameterized route /model/training/{training_id}/status
+  - Security Warning: Missing authentication on sensitive route POST /rfc/analyze-quality
+  - Security Warning: Missing authentication on sensitive route POST /search/optimize
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/optimization/run
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/vector-search/search
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/vector-search/index
+  - Security Warning: Missing authentication on sensitive route DELETE /api/v1/vector-search/documents/{doc_id}
+  - Security Warning: Missing input validation on parameterized route /api/v1/vector-search/documents/{doc_id}
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/login
+  - Security Warning: Missing authentication on sensitive route POST /documents
+  - Security Warning: Missing input validation on parameterized route /documents/{document_id}
+  - Security Warning: Missing authentication on sensitive route POST /documents/search
+  - Security Warning: Missing authentication on sensitive route PUT /documents/{document_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{document_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /documents/{document_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{document_id}
+  - Security Warning: Missing input validation on parameterized route /login/{provider_id}
+  - Security Warning: Missing authentication on sensitive route POST /saml/{provider_id}/acs
+  - Security Warning: Missing input validation on parameterized route /saml/{provider_id}/acs
+  - Security Warning: Missing input validation on parameterized route /saml/{provider_id}/sls
+  - Security Warning: Missing input validation on parameterized route /saml/{provider_id}/metadata
+  - Security Warning: Missing input validation on parameterized route /oauth/{provider_id}/callback
+  - Security Warning: Missing authentication on sensitive route POST /logout
+  - Security Warning: Missing authentication on sensitive route POST /admin/providers
+  - Security Warning: Missing authentication on sensitive route PUT /admin/providers/{provider_id}
+  - Security Warning: Missing input validation on parameterized route /admin/providers/{provider_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /admin/providers/{provider_id}
+  - Security Warning: Missing input validation on parameterized route /admin/providers/{provider_id}
+  - Security Warning: Missing authentication on sensitive route POST /admin/providers/{provider_id}/test
+  - Security Warning: Missing input validation on parameterized route /admin/providers/{provider_id}/test
+  - Security Warning: Missing authentication on sensitive route POST /model/train
+  - Security Warning: Missing input validation on parameterized route /model/training/{training_id}/status
+  - Security Warning: Missing authentication on sensitive route POST /rfc/analyze-quality
+  - Security Warning: Missing authentication on sensitive route POST /search/optimize
+  - Security Warning: Missing authentication on sensitive route POST /predict/development-time
+  - Security Warning: Missing authentication on sensitive route POST /predict/bug-hotspots
+  - Security Warning: Missing authentication on sensitive route POST /predict/team-performance
+  - Security Warning: Missing authentication on sensitive route POST /predict/batch
+  - Security Warning: Missing authentication on sensitive route POST /analyze/project-risk
+  - Security Warning: Missing authentication on sensitive route POST /optimize/resource-allocation
+  - Security Warning: Missing authentication on sensitive route POST /submit
+  - Security Warning: Missing input validation on parameterized route /{task_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /{task_id}
+  - Security Warning: Missing input validation on parameterized route /{task_id}
+  - Security Warning: Missing authentication on sensitive route POST /cleanup
+  - Security Warning: Missing authentication on sensitive route POST /generate
+  - Security Warning: Missing authentication on sensitive route POST /scan/comprehensive
+  - Security Warning: Missing authentication on sensitive route POST /scan/code
+  - Security Warning: Missing authentication on sensitive route POST /scan/quick
+  - Security Warning: Missing authentication on sensitive route POST /ingest-metric
+  - Security Warning: Missing authentication on sensitive route POST /alerts/{alert_id}/acknowledge
+  - Security Warning: Missing input validation on parameterized route /alerts/{alert_id}/acknowledge
+  - Security Warning: Missing authentication on sensitive route POST /alerts/{alert_id}/resolve
+  - Security Warning: Missing input validation on parameterized route /alerts/{alert_id}/resolve
+  - Security Warning: Missing authentication on sensitive route POST /configure
+  - Security Warning: Missing authentication on sensitive route POST /start
+  - Security Warning: Missing authentication on sensitive route POST /stop
+  - Security Warning: Missing authentication on sensitive route POST /events
+  - Security Warning: Missing authentication on sensitive route POST /messages
+  - Security Warning: Missing authentication on sensitive route POST /callback
+  - Security Warning: Missing authentication on sensitive route POST /test
+  - Security Warning: Missing authentication on sensitive route POST /feedback
+  - Security Warning: Missing input validation on parameterized route /feedback/stats/{target_id}
+  - Security Warning: Missing authentication on sensitive route POST /feedback/retrain
+  - Security Warning: Missing input validation on parameterized route /feedback/retrain/{job_id}
+  - Security Warning: Missing input validation on parameterized route /feedback/reputation/{user_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /feedback/{feedback_id}
+  - Security Warning: Missing input validation on parameterized route /feedback/{feedback_id}
+  - Security Warning: Missing authentication on sensitive route POST /metrics/usage
+  - Security Warning: Missing authentication on sensitive route POST /metrics/cost
+  - Security Warning: Missing authentication on sensitive route POST /metrics/performance
+  - Security Warning: Missing authentication on sensitive route POST /metrics/behavior
+  - Security Warning: Missing authentication on sensitive route POST /dashboard/usage
+  - Security Warning: Missing authentication on sensitive route POST /dashboard/cost
+  - Security Warning: Missing authentication on sensitive route POST /dashboard/performance
+  - Security Warning: Missing input validation on parameterized route /aggregated/{metric_type}
+  - Security Warning: Missing input validation on parameterized route /time-series/{metric_type}/{metric_name}
+  - Security Warning: Missing authentication on sensitive route POST /aggregate/trigger
+  - Security Warning: Missing input validation on parameterized route /app/{path:path}
+  - Security Warning: Missing authentication on sensitive route POST /execute-task
+  - Security Warning: Missing authentication on sensitive route POST /execute-workflow
+  - Security Warning: Missing authentication on sensitive route POST /create-workflow
+  - Security Warning: Missing authentication on sensitive route POST /analyze-architecture
+  - Security Warning: Missing authentication on sensitive route POST /review-code
+  - Security Warning: Missing authentication on sensitive route POST /quick-workflow
+  - Security Warning: Missing authentication on sensitive route POST /analyze/file
+  - Security Warning: Missing authentication on sensitive route POST /analyze/project
+  - Security Warning: Missing input validation on parameterized route /suggestions/refactoring/{file_path:path}
+  - Security Warning: Missing input validation on parameterized route /suggestions/performance/{file_path:path}
+  - Security Warning: Missing authentication on sensitive route POST /trigger
+  - Security Warning: Missing authentication on sensitive route POST /restart
+  - Security Warning: Missing authentication on sensitive route POST /sync
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /sources
+  - Security Warning: Missing authentication on sensitive route PUT /sources/{source_id}
+  - Security Warning: Missing input validation on parameterized route /sources/{source_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /sources/{source_id}
+  - Security Warning: Missing input validation on parameterized route /sources/{source_id}
+  - Security Warning: Missing authentication on sensitive route POST /upload
+  - Security Warning: Missing authentication on sensitive route POST /sync
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route POST /sources/update
+  - Security Warning: Missing authentication on sensitive route POST /feedback
+  - Security Warning: Missing authentication on sensitive route POST /feedback
+  - Security Warning: Missing input validation on parameterized route /feedback/stats/{target_id}
+  - Security Warning: Missing authentication on sensitive route POST /feedback/retrain
+  - Security Warning: Missing input validation on parameterized route /feedback/retrain/{job_id}
+  - Security Warning: Missing input validation on parameterized route /feedback/reputation/{user_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /feedback/{feedback_id}
+  - Security Warning: Missing input validation on parameterized route /feedback/{feedback_id}
+  - Security Warning: Missing authentication on sensitive route POST /collect-data
+  - Security Warning: Missing authentication on sensitive route POST /trends
+  - Security Warning: Missing authentication on sensitive route POST /predictive-model
+  - Security Warning: Missing authentication on sensitive route POST /batch-analysis
+  - Security Warning: Missing authentication on sensitive route POST /analyze
+  - Security Warning: Missing authentication on sensitive route POST /quick-check
+  - Security Warning: Missing input validation on parameterized route /vk/check-access/{vk_user_id}
+  - Security Warning: Missing authentication on sensitive route POST /collect-data
+  - Security Warning: Missing authentication on sensitive route POST /trends
+  - Security Warning: Missing authentication on sensitive route POST /predictive-model
+  - Security Warning: Missing authentication on sensitive route POST /batch-analysis
+  - Security Warning: Missing authentication on sensitive route POST /configurations/jira
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /index
+  - Security Warning: Missing authentication on sensitive route DELETE /documents/{doc_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{doc_id}
+  - Security Warning: Missing input validation on parameterized route /similar/{doc_id}
+  - Security Warning: Missing authentication on sensitive route POST /collections/initialize
+  - Security Warning: Missing authentication on sensitive route POST /upload-file
+  - Security Warning: Missing authentication on sensitive route POST /search/public
+  - Security Warning: Missing authentication on sensitive route POST /search/enhanced
+  - Security Warning: Missing authentication on sensitive route POST /scan/comprehensive
+  - Security Warning: Missing authentication on sensitive route POST /scan/code
+  - Security Warning: Missing authentication on sensitive route POST /scan/quick
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /sources
+  - Security Warning: Missing authentication on sensitive route PUT /sources/{source_id}
+  - Security Warning: Missing input validation on parameterized route /sources/{source_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /sources/{source_id}
+  - Security Warning: Missing input validation on parameterized route /sources/{source_id}
+  - Security Warning: Missing authentication on sensitive route POST /upload
+  - Security Warning: Missing authentication on sensitive route POST /sync
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route POST /sources/update
+  - Security Warning: Missing authentication on sensitive route POST /feedback
+  - Security Warning: Missing authentication on sensitive route POST /analyze/file
+  - Security Warning: Missing authentication on sensitive route POST /analyze/project
+  - Security Warning: Missing input validation on parameterized route /suggestions/refactoring/{file_path:path}
+  - Security Warning: Missing input validation on parameterized route /suggestions/performance/{file_path:path}
+  - Security Warning: Missing authentication on sensitive route POST /collections
+  - Security Warning: Missing input validation on parameterized route /collections/{collection_name}
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /collections/{collection_name}/embed
+  - Security Warning: Missing input validation on parameterized route /collections/{collection_name}/embed
+  - Security Warning: Missing authentication on sensitive route DELETE /collections/{collection_name}/points/{point_id}
+  - Security Warning: Missing input validation on parameterized route /collections/{collection_name}/points/{point_id}
+  - Security Warning: Missing input validation on parameterized route /login/{provider_id}
+  - Security Warning: Missing authentication on sensitive route POST /saml/{provider_id}/acs
+  - Security Warning: Missing input validation on parameterized route /saml/{provider_id}/acs
+  - Security Warning: Missing input validation on parameterized route /saml/{provider_id}/sls
+  - Security Warning: Missing input validation on parameterized route /saml/{provider_id}/metadata
+  - Security Warning: Missing input validation on parameterized route /oauth/{provider_id}/callback
+  - Security Warning: Missing authentication on sensitive route POST /logout
+  - Security Warning: Missing authentication on sensitive route POST /admin/providers
+  - Security Warning: Missing authentication on sensitive route PUT /admin/providers/{provider_id}
+  - Security Warning: Missing input validation on parameterized route /admin/providers/{provider_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /admin/providers/{provider_id}
+  - Security Warning: Missing input validation on parameterized route /admin/providers/{provider_id}
+  - Security Warning: Missing authentication on sensitive route POST /admin/providers/{provider_id}/test
+  - Security Warning: Missing input validation on parameterized route /admin/providers/{provider_id}/test
+  - Security Warning: Missing authentication on sensitive route POST /sync
+  - Security Warning: Missing authentication on sensitive route POST /documents
+  - Security Warning: Missing input validation on parameterized route /documents/{document_id}
+  - Security Warning: Missing authentication on sensitive route POST /documents/search
+  - Security Warning: Missing authentication on sensitive route PUT /documents/{document_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{document_id}
+  - Security Warning: Missing authentication on sensitive route DELETE /documents/{document_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{document_id}
+  - Security Warning: Missing authentication on sensitive route POST /execute-task
+  - Security Warning: Missing authentication on sensitive route POST /execute-workflow
+  - Security Warning: Missing authentication on sensitive route POST /create-workflow
+  - Security Warning: Missing authentication on sensitive route POST /analyze-architecture
+  - Security Warning: Missing authentication on sensitive route POST /review-code
+  - Security Warning: Missing authentication on sensitive route POST /quick-workflow
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route PUT /{source_type}/{source_name}
+  - Security Warning: Missing input validation on parameterized route /{source_type}/{source_name}
+  - Security Warning: Missing authentication on sensitive route DELETE /{source_type}/{source_name}
+  - Security Warning: Missing input validation on parameterized route /{source_type}/{source_name}
+  - Security Warning: Missing authentication on sensitive route POST /{source_type}/{source_name}/sync
+  - Security Warning: Missing input validation on parameterized route /{source_type}/{source_name}/sync
+  - Security Warning: Missing input validation on parameterized route /search-sources/{user_id}
+  - Security Warning: Missing authentication on sensitive route PUT /search-sources/{user_id}
+  - Security Warning: Missing input validation on parameterized route /search-sources/{user_id}
+  - Security Warning: Missing authentication on sensitive route PUT /generation-sources
+  - Security Warning: Missing authentication on sensitive route POST /ingest/{source_type}
+  - Security Warning: Missing input validation on parameterized route /ingest/{source_type}
+  - Security Warning: Missing authentication on sensitive route POST /rfc
+  - Security Warning: Missing authentication on sensitive route POST /architecture
+  - Security Warning: Missing authentication on sensitive route POST /documentation
+  - Security Warning: Missing input validation on parameterized route /status/{task_id}
+  - Security Warning: Missing authentication on sensitive route POST /rfc/enhanced
+  - Security Warning: Missing authentication on sensitive route POST /architecture/analyze
+  - Security Warning: Missing authentication on sensitive route POST /rfc/from-analysis
+  - Security Warning: Missing authentication on sensitive route POST /optimize
+  - Security Warning: Missing input validation on parameterized route /optimize/{optimization_id}
+  - Security Warning: Missing authentication on sensitive route POST /benchmark
+  - Security Warning: Missing input validation on parameterized route /benchmark/{benchmark_id}
+  - Security Warning: Missing input validation on parameterized route /recommendations/{model_type}
+  - Security Warning: Missing input validation on parameterized route /config/{optimization_id}
+  - Security Warning: Missing authentication on sensitive route POST /fine-tune/{model_type}
+  - Security Warning: Missing input validation on parameterized route /fine-tune/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /performance/{model_type}
+  - Security Warning: Missing input validation on parameterized route /performance/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /cost-reduction/{model_type}
+  - Security Warning: Missing input validation on parameterized route /cost-reduction/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /quality/{model_type}
+  - Security Warning: Missing input validation on parameterized route /quality/{model_type}
+  - Security Warning: Missing authentication on sensitive route POST /benchmark
+  - Security Warning: Missing authentication on sensitive route POST /optimize
+  - Security Warning: Missing input validation on parameterized route /status/{optimization_id}
+  - Security Warning: Missing input validation on parameterized route /check/{estimated_cost}
+  - Security Warning: Missing authentication on sensitive route POST /update
+  - Security Warning: Missing authentication on sensitive route POST /search-sources
+  - Security Warning: Missing input validation on parameterized route /{source_id}
+  - Security Warning: Missing authentication on sensitive route POST /{source_id}/test-connection
+  - Security Warning: Missing input validation on parameterized route /{source_id}/test-connection
+  - Security Warning: Missing authentication on sensitive route POST /{source_id}/refresh-schema
+  - Security Warning: Missing input validation on parameterized route /{source_id}/refresh-schema
+  - Security Warning: Missing authentication on sensitive route POST /engines/initialize
+  - Security Warning: Missing authentication on sensitive route POST /repository/sources
+  - Security Warning: Missing authentication on sensitive route POST /repository/search
+  - Security Warning: Missing authentication on sensitive route POST /repository/sync-all
+  - Security Warning: Missing authentication on sensitive route POST /performance/metrics
+  - Security Warning: Missing authentication on sensitive route POST /execute/intelligent
+  - Security Warning: Missing authentication on sensitive route POST /ws/notify/{user_id}
+  - Security Warning: Missing input validation on parameterized route /ws/notify/{user_id}
+  - Security Warning: Missing authentication on sensitive route POST /ws/broadcast
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/test/vector-search
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/test/feedback
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/search
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/generate/rfc
+  - Security Warning: Missing authentication on sensitive route POST /run
+  - Security Warning: Missing authentication on sensitive route POST /run-startup-sync
+  - Security Warning: Missing authentication on sensitive route POST /reschedule
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /index
+  - Security Warning: Missing authentication on sensitive route DELETE /documents/{doc_id}
+  - Security Warning: Missing input validation on parameterized route /documents/{doc_id}
+  - Security Warning: Missing input validation on parameterized route /similar/{doc_id}
+  - Security Warning: Missing authentication on sensitive route POST /collections/initialize
+  - Security Warning: Missing authentication on sensitive route POST /upload-file
+  - Security Warning: Missing authentication on sensitive route POST /search/public
+  - Security Warning: Missing authentication on sensitive route POST /search/enhanced
+  - Security Warning: Missing authentication on sensitive route POST /rfc
+  - Security Warning: Missing authentication on sensitive route POST /architecture
+  - Security Warning: Missing authentication on sensitive route POST /documentation
+  - Security Warning: Missing input validation on parameterized route /status/{task_id}
+  - Security Warning: Missing authentication on sensitive route POST /rfc/enhanced
+  - Security Warning: Missing authentication on sensitive route POST /architecture/analyze
+  - Security Warning: Missing authentication on sensitive route POST /rfc/from-analysis
+  - Security Warning: Missing authentication on sensitive route POST /search-sources
+  - Security Warning: Missing input validation on parameterized route /{source_id}
+  - Security Warning: Missing authentication on sensitive route POST /{source_id}/test-connection
+  - Security Warning: Missing input validation on parameterized route /{source_id}/test-connection
+  - Security Warning: Missing authentication on sensitive route POST /{source_id}/refresh-schema
+  - Security Warning: Missing input validation on parameterized route /{source_id}/refresh-schema
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /test
+  - Security Warning: Missing authentication on sensitive route POST /feedback
+  - Security Warning: Missing authentication on sensitive route POST /manual-retrain
+  - Security Warning: Missing authentication on sensitive route POST /ingest-metric
+  - Security Warning: Missing authentication on sensitive route POST /alerts/{alert_id}/acknowledge
+  - Security Warning: Missing input validation on parameterized route /alerts/{alert_id}/acknowledge
+  - Security Warning: Missing authentication on sensitive route POST /alerts/{alert_id}/resolve
+  - Security Warning: Missing input validation on parameterized route /alerts/{alert_id}/resolve
+  - Security Warning: Missing authentication on sensitive route POST /run
+  - Security Warning: Missing authentication on sensitive route POST /run-startup-sync
+  - Security Warning: Missing authentication on sensitive route POST /reschedule
+  - Security Warning: Missing authentication on sensitive route POST /metrics/record/demo
+  - Security Warning: Missing authentication on sensitive route POST /engines/initialize
+  - Security Warning: Missing authentication on sensitive route POST /repository/sources
+  - Security Warning: Missing authentication on sensitive route POST /repository/search
+  - Security Warning: Missing authentication on sensitive route POST /repository/sync-all
+  - Security Warning: Missing authentication on sensitive route POST /performance/metrics
+  - Security Warning: Missing authentication on sensitive route POST /execute/intelligent
+  - Security Warning: Missing authentication on sensitive route POST /analyze
+  - Security Warning: Missing authentication on sensitive route POST /quick-assessment
+  - Security Warning: Missing authentication on sensitive route POST /generate
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route PUT /{source_type}/{source_name}
+  - Security Warning: Missing input validation on parameterized route /{source_type}/{source_name}
+  - Security Warning: Missing authentication on sensitive route DELETE /{source_type}/{source_name}
+  - Security Warning: Missing input validation on parameterized route /{source_type}/{source_name}
+  - Security Warning: Missing authentication on sensitive route POST /{source_type}/{source_name}/sync
+  - Security Warning: Missing input validation on parameterized route /{source_type}/{source_name}/sync
+  - Security Warning: Missing input validation on parameterized route /search-sources/{user_id}
+  - Security Warning: Missing authentication on sensitive route PUT /search-sources/{user_id}
+  - Security Warning: Missing input validation on parameterized route /search-sources/{user_id}
+  - Security Warning: Missing authentication on sensitive route PUT /generation-sources
+  - Security Warning: Missing authentication on sensitive route POST /ingest/{source_type}
+  - Security Warning: Missing input validation on parameterized route /ingest/{source_type}
+  - Security Warning: Missing authentication on sensitive route POST /cache/clear
+  - Security Warning: Missing authentication on sensitive route POST /database/optimize
+  - Security Warning: Missing input validation on parameterized route /api/v1/auth/vk/check-access/{vk_user_id}
+  - Security Warning: Missing input validation on parameterized route /api/v1/auth/vk/check-access/{vk_user_id}
+  - Security Warning: Missing authentication on sensitive route POST /ws/notify/{user_id}
+  - Security Warning: Missing input validation on parameterized route /ws/notify/{user_id}
+  - Security Warning: Missing authentication on sensitive route POST /ws/broadcast
+  - Security Warning: Missing authentication on sensitive route POST /predict/development-time
+  - Security Warning: Missing authentication on sensitive route POST /predict/bug-hotspots
+  - Security Warning: Missing authentication on sensitive route POST /predict/team-performance
+  - Security Warning: Missing authentication on sensitive route POST /predict/batch
+  - Security Warning: Missing authentication on sensitive route POST /analyze/project-risk
+  - Security Warning: Missing authentication on sensitive route POST /optimize/resource-allocation
+  - Security Warning: Missing authentication on sensitive route POST /initialize
+  - Security Warning: Missing authentication on sensitive route POST /generate
+  - Security Warning: Missing authentication on sensitive route POST /generate/rfc
+  - Security Warning: Missing authentication on sensitive route POST /generate/documentation
+  - Security Warning: Missing authentication on sensitive route POST /answer
+  - Security Warning: Missing authentication on sensitive route POST /providers/health-check
+  - Security Warning: Missing authentication on sensitive route POST /batch/generate
+  - Security Warning: Missing authentication on sensitive route POST /submit
+  - Security Warning: Missing input validation on parameterized route /content/{content_id}
+  - Security Warning: Missing input validation on parameterized route /user/{user_id}/history
+  - Security Warning: Missing authentication on sensitive route POST /{feedback_id}/moderate
+  - Security Warning: Missing input validation on parameterized route /{feedback_id}/moderate
+  - Security Warning: Missing authentication on sensitive route POST /analytics
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /test
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\andrey00790-dev_exp_ai\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: andrey00790-dev_exp_ai ---

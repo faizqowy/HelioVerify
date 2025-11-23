@@ -1,0 +1,62 @@
+{
+    "services": {
+        "Protractor.confService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-frontend\\e2e\\protractor.conf.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        ".lintstagedrcService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-server\\.lintstagedrc.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Proxy.confService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-server\\webpack\\proxy.conf.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Karma.confService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-dashboard\\karma.conf.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "EnvironmentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-server\\webpack\\environment.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Karma.confService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-frontend\\karma.conf.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Webpack.customService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-server\\webpack\\webpack.custom.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Karma.confService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-dashboard\\projects\\boat-http\\karma.conf.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Jest.confService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-server\\jest.conf.js",
+            "framework": "Express.js",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 9,
+        "total_routes": 0
+    }
+}

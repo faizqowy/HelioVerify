@@ -1,0 +1,110 @@
+{
+    "services": {
+        "OpenapiService": {
+            "routes": {
+                "ignore_favicon_favicon_ico_get": {
+                    "method": "GET",
+                    "path": "/favicon.ico"
+                }
+            }
+        },
+        "DataOperationsService": {
+            "routes": {
+                "generate_data_endpoint_api_v1_generate_data_post": {
+                    "method": "POST",
+                    "path": "/api/v1/generate_data"
+                },
+                "fetch_market_data_endpoint_api_v1_fetch_market_data_post": {
+                    "method": "POST",
+                    "path": "/api/v1/fetch_market_data"
+                },
+                "scale_data_endpoint_api_v1_scale_data_post": {
+                    "method": "POST",
+                    "path": "/api/v1/scale_data"
+                },
+                "test_stationarity_endpoint_api_v1_test_stationarity_post": {
+                    "method": "POST",
+                    "path": "/api/v1/test_stationarity"
+                },
+                "price_to_returns_endpoint_api_v1_price_to_returns_post": {
+                    "method": "POST",
+                    "path": "/api/v1/price_to_returns"
+                },
+                "scale_for_garch_endpoint_api_v1_scale_for_garch_post": {
+                    "method": "POST",
+                    "path": "/api/v1/scale_for_garch"
+                },
+                "fetch_stooq_data_endpoint_api_v1_fetch_stooq_data_post": {
+                    "method": "POST",
+                    "path": "/api/v1/fetch_stooq_data"
+                }
+            }
+        },
+        "StatisticalModelsService": {
+            "routes": {
+                "run_arima_endpoint_api_v1_run_arima_post": {
+                    "method": "POST",
+                    "path": "/api/v1/run_arima"
+                },
+                "run_garch_endpoint_api_v1_run_garch_post": {
+                    "method": "POST",
+                    "path": "/api/v1/run_garch"
+                }
+            }
+        },
+        "PipelineService": {
+            "routes": {
+                "run_pipeline_endpoint_api_v1_run_pipeline_post": {
+                    "method": "POST",
+                    "path": "/api/v1/run_pipeline"
+                }
+            }
+        },
+        "SpilloverAnalysisService": {
+            "routes": {
+                "analyze_spillover_endpoint_api_v1_analyze_spillover_post": {
+                    "method": "POST",
+                    "path": "/api/v1/analyze_spillover"
+                },
+                "rolling_spillover_endpoint_api_v1_rolling_spillover_post": {
+                    "method": "POST",
+                    "path": "/api/v1/rolling_spillover"
+                }
+            }
+        },
+        "HealthService": {
+            "routes": {
+                "root__get": {
+                    "method": "GET",
+                    "path": "/"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "postgres",
+            "target": "api",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "generate_data_endpoint_api_v1_generate_data_post",
+            "fetch_market_data_endpoint_api_v1_fetch_market_data_post",
+            "scale_data_endpoint_api_v1_scale_data_post",
+            "test_stationarity_endpoint_api_v1_test_stationarity_post",
+            "price_to_returns_endpoint_api_v1_price_to_returns_post",
+            "scale_for_garch_endpoint_api_v1_scale_for_garch_post",
+            "fetch_stooq_data_endpoint_api_v1_fetch_stooq_data_post",
+            "run_arima_endpoint_api_v1_run_arima_post",
+            "run_garch_endpoint_api_v1_run_garch_post",
+            "run_pipeline_endpoint_api_v1_run_pipeline_post",
+            "analyze_spillover_endpoint_api_v1_analyze_spillover_post",
+            "rolling_spillover_endpoint_api_v1_rolling_spillover_post"
+        ]
+    },
+    "properties": [
+        "always (postgres -> eventually api)"
+    ]
+}

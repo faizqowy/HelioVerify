@@ -1,0 +1,64 @@
+{
+    "services": {
+        "OpenapiService": {
+            "routes": {
+                "post_api_v1_hashes": {
+                    "method": "POST",
+                    "path": "/api/v1/hashes"
+                },
+                "get_api_v1_hashes_algorithms": {
+                    "method": "GET",
+                    "path": "/api/v1/hashes/algorithms"
+                },
+                "post_api_v1_query_hashes_by-media": {
+                    "method": "POST",
+                    "path": "/api/v1/query/hashes/by-media"
+                },
+                "post_api_v1_query_hashes_by-hash": {
+                    "method": "POST",
+                    "path": "/api/v1/query/hashes/by-hash"
+                },
+                "post_api_v1_query_hashes_by-mpd-playlist": {
+                    "method": "POST",
+                    "path": "/api/v1/query/hashes/by-mpd-playlist"
+                },
+                "get_api_v1_files_{uuid}": {
+                    "method": "GET",
+                    "path": "/api/v1/files/{uuid}"
+                },
+                "post_api_v1_watermarks": {
+                    "method": "POST",
+                    "path": "/api/v1/watermarks"
+                },
+                "post_api_v1_query_watermarks": {
+                    "method": "POST",
+                    "path": "/api/v1/query/watermarks"
+                },
+                "get_api_v1_watermarks_algorithms": {
+                    "method": "GET",
+                    "path": "/api/v1/watermarks/algorithms"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "mediaguard-db",
+            "target": "mediaguard-api",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_api_v1_hashes",
+            "post_api_v1_query_hashes_by-media",
+            "post_api_v1_query_hashes_by-hash",
+            "post_api_v1_query_hashes_by-mpd-playlist",
+            "post_api_v1_watermarks",
+            "post_api_v1_query_watermarks"
+        ]
+    },
+    "properties": [
+        "always (mediaguard-db -> eventually mediaguard-api)"
+    ]
+}

@@ -1,0 +1,102 @@
+--- [START CONTROLLED] Nayanj041-RetailGenie ---
+Parsed 184 routes from 134 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\Nayanj041-RetailGenie_unsat\routes.json
+E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\parser\routes_parser.py:12: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  if isinstance(node, ast.Str):
+
+ Parsed 1 routes from E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\Nayanj041-RetailGenie_unsat\dummy_openapi_unsat.json
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\Nayanj041-RetailGenie_unsat\system_spec.json
+   Parsed 1 services and 1 total routes.
+
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'DummyOpenapiUnsatService_post_goodbye', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'post_goodbye' (POST /goodbye) is defined in the spec for service 'DummyOpenapiUnsatService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /forecast
+  - Security Warning: Missing authentication on sensitive route POST /optimization
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/test-token
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/seed-demo-user
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/cors-debug
+  - Security Warning: Missing input validation on parameterized route /api/v1/<path:path>
+  - Security Warning: Missing input validation on parameterized route /api/<path:path>
+  - Security Warning: Missing input validation on parameterized route /<path:path>
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/cart
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/wishlist
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/cart/add
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/wishlist/add
+  - Security Warning: Missing authentication on sensitive route POST /profile/preferences
+  - Security Warning: Missing authentication on sensitive route PUT /profile/preferences
+  - Security Warning: Missing authentication on sensitive route POST /register
+  - Security Warning: Missing authentication on sensitive route POST /login
+  - Security Warning: Missing authentication on sensitive route POST /logout
+  - Security Warning: Missing authentication on sensitive route PUT /profile
+  - Security Warning: Missing authentication on sensitive route POST /broadcast/<room_name>
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/register
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/login
+  - Security Warning: Missing authentication on sensitive route POST /add
+  - Security Warning: Missing authentication on sensitive route DELETE /remove/<item_id>
+  - Security Warning: Missing authentication on sensitive route DELETE /clear
+  - Security Warning: Missing authentication on sensitive route POST /optimize
+  - Security Warning: Missing authentication on sensitive route POST /demand-based
+  - Security Warning: Missing authentication on sensitive route POST /products
+  - Security Warning: Missing authentication on sensitive route POST /auth/login
+  - Security Warning: Missing authentication on sensitive route POST /feedback
+  - Security Warning: Missing authentication on sensitive route POST /ai/chat
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/cors-test
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/database/init
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/register
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/login
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/products
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/orders
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/customers
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/feedback
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/ai/chat
+  - Security Warning: Missing authentication on sensitive route POST /api/chat
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/ml/pricing/optimize
+  - Security Warning: Missing authentication on sensitive route POST /add
+  - Security Warning: Missing authentication on sensitive route DELETE /remove/<item_id>
+  - Security Warning: Missing authentication on sensitive route POST /move-to-cart/<item_id>
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/ai/chat
+  - Security Warning: Missing authentication on sensitive route POST /reports/generate
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/register
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/login
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route POST 
+  - Security Warning: Missing authentication on sensitive route POST /search
+  - Security Warning: Missing authentication on sensitive route POST /recommendations
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route POST 
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/test
+  - Security Warning: Missing authentication on sensitive route POST /products
+  - Security Warning: Missing authentication on sensitive route POST /ai/chat
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/register
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/login
+  - Security Warning: Missing authentication on sensitive route POST /chat
+  - Security Warning: Missing authentication on sensitive route POST /voice
+  - Security Warning: Missing authentication on sensitive route POST /substitute
+  - Security Warning: Missing authentication on sensitive route POST /coupons/optimize
+  - Security Warning: Missing authentication on sensitive route POST /sustainability/score
+  - Security Warning: Missing authentication on sensitive route POST /
+  - Security Warning: Missing authentication on sensitive route PUT /<customer_id>
+  - Security Warning: Missing authentication on sensitive route DELETE /<customer_id>
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/register
+  - Security Warning: Missing authentication on sensitive route POST /api/v1/auth/login
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\Nayanj041-RetailGenie_unsat\verification_result.json
+
+
+SUCCESS: Semua tahap berhasil.

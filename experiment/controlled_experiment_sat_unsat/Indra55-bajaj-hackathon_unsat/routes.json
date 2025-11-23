@@ -1,0 +1,302 @@
+{
+    "services": {
+        "Domain_classifierService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\domain_classifier.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Domain_aware_qa_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\domain_aware_qa_service.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_domain_systemService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\test_domain_system.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Response_validatorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\response_validator.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\endpoints\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Qa_matcherService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\qa_matcher.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Error_handlersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\utils\\error_handlers.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Document_processorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\document_processor.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Query_processorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\query_processor.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Gemini_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\gemini_service.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HealthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\schemas\\health.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Semantic_chunkerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\semantic_chunker.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HackrxService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\endpoints\\hackrx.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_run",
+                    "method": "POST",
+                    "path": "/run",
+                    "middleware": [],
+                    "handler": "run_hackrx_evaluation"
+                }
+            ]
+        },
+        "Semantic_qa_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\semantic_qa_service.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Vector_store_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\vector_store_service.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "EvaluationService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\endpoints\\evaluation.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_evaluate",
+                    "method": "POST",
+                    "path": "/evaluate",
+                    "middleware": [],
+                    "handler": "evaluate_policy"
+                }
+            ]
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\schemas\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Enhanced_document_processorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\enhanced_document_processor.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Semantic_qaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\endpoints\\semantic_qa.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_ask",
+                    "method": "POST",
+                    "path": "/ask",
+                    "middleware": [],
+                    "handler": "semantic_question_answer"
+                },
+                {
+                    "name": "post_analyze_document",
+                    "method": "POST",
+                    "path": "/analyze-document",
+                    "middleware": [],
+                    "handler": "analyze_document_semantics"
+                },
+                {
+                    "name": "post_compare_chunking",
+                    "method": "POST",
+                    "path": "/compare-chunking",
+                    "middleware": [],
+                    "handler": "compare_chunking_methods"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                }
+            ]
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\main.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "read_root"
+                }
+            ]
+        },
+        "HealthService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\endpoints\\health.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                }
+            ]
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\core\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\core\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SecurityService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\core\\security.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Domain_aware_qaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\endpoints\\domain_aware_qa.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_domain_aware_qa",
+                    "method": "POST",
+                    "path": "/domain-aware-qa",
+                    "middleware": [],
+                    "handler": "run_domain_aware_qa"
+                },
+                {
+                    "name": "post_multi_document_qa",
+                    "method": "POST",
+                    "path": "/multi-document-qa",
+                    "middleware": [],
+                    "handler": "run_multi_document_qa"
+                },
+                {
+                    "name": "get_domain_info",
+                    "method": "GET",
+                    "path": "/domain-info",
+                    "middleware": [],
+                    "handler": "get_domain_info"
+                },
+                {
+                    "name": "post_classify_document",
+                    "method": "POST",
+                    "path": "/classify-document",
+                    "middleware": [],
+                    "handler": "classify_document"
+                }
+            ]
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\utils\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Qa_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\qa_service.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "EvaluationService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\api\\schemas\\evaluation.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Policy_eval_pipelineService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\services\\policy_eval_pipeline.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Demo_domain_aware_qaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\demo_domain_aware_qa.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ExceptionsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Indra55-bajaj-hackathon\\app\\core\\exceptions.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 34,
+        "total_routes": 12
+    }
+}

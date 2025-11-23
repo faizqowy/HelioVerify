@@ -1,0 +1,17 @@
+{
+    "services": {
+        "DummyOpenapiSatService": {
+            "routes": {
+                "get_hello": {
+                    "method": "GET",
+                    "path": "/hello"
+                }
+            }
+        }
+    },
+    "communications": [],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": []
+}

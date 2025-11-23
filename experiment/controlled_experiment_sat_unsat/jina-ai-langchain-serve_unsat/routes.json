@@ -1,0 +1,532 @@
+{
+    "services": {
+        "AppService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\slackbot\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\hrbot\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "CliService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\cli.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Langchain_helperService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\langchain_helper.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "App1Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\directory\\app1.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\rest\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\autogpt\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HelperService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\hrbot\\helper.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AgentexecutorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\agentexecutor.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\autogpt\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "User_inputService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\babyagi\\user_input.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MemoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\slackbot\\memory.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\babyagi\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "User_inputService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\autogpt\\user_input.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_fastapi_appService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\jcloud\\test_fastapi_app.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\local\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_flowService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\unit\\test_flow.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DataframeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\pandas_ai\\dataframe.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "PlaygroundService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\pdf_qna\\playground.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\unit\\test_config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_fastapi_appService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\local\\test_fastapi_app.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "App_beforeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\rest\\app_before.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ToolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\playground\\utils\\tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__main__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\__main__.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Test_basic_appService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\local\\test_basic_app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HelperService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\playground\\utils\\helper.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "FlowService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\flow.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\slackbot\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_basic_appService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\jcloud\\test_basic_app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\babyagi\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "BabyagiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\babyagi\\babyagi.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "UtilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ChainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\pdf_qna\\chain.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "EndpointsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\fastapi_app\\endpoints.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_startup_check",
+                    "method": "GET",
+                    "path": "/startup_check",
+                    "middleware": [],
+                    "handler": "check_startup_event"
+                },
+                {
+                    "name": "get_status",
+                    "method": "GET",
+                    "path": "/status",
+                    "middleware": [],
+                    "handler": "read_root"
+                },
+                {
+                    "name": "get_astatus",
+                    "method": "GET",
+                    "path": "/astatus",
+                    "middleware": [],
+                    "handler": "get_astatus"
+                },
+                {
+                    "name": "get_sleep",
+                    "method": "GET",
+                    "path": "/sleep",
+                    "middleware": [],
+                    "handler": "sleep"
+                },
+                {
+                    "name": "get_items_item_id",
+                    "method": "GET",
+                    "path": "/items/{item_id}",
+                    "middleware": [],
+                    "handler": "get_item"
+                },
+                {
+                    "name": "get_aitems_item_id",
+                    "method": "GET",
+                    "path": "/aitems/{item_id}",
+                    "middleware": [],
+                    "handler": "get_aitem"
+                }
+            ]
+        },
+        "ErrorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\errors.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\__init__.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "AppService5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\playground\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SlackbotService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\slackbot\\slackbot.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "DecoratorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\decorators.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\playground\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "GdriveService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\hrbot\\gdrive.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HitlService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\websockets\\hitl\\hitl.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "PlaygroundService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\autogpt\\playground.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Hitl_clientService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\websockets\\hitl\\hitl_client.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "App2Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\directory\\app2.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\autogpt\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "EndpointsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\fastapi\\endpoints.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_status",
+                    "method": "GET",
+                    "path": "/status",
+                    "middleware": [],
+                    "handler": "read_root"
+                },
+                {
+                    "name": "get_items_item_id",
+                    "method": "GET",
+                    "path": "/items/{item_id}",
+                    "middleware": [],
+                    "handler": "read_item"
+                },
+                {
+                    "name": "get_assert",
+                    "method": "GET",
+                    "path": "/assert",
+                    "middleware": [],
+                    "handler": "assert_env"
+                }
+            ]
+        },
+        "Test_app_timeoutService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\jcloud\\test_app_timeout.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\job\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service11": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\apps\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service12": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\examples\\directory\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HelperService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\slackbot\\helper.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service13": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\slackbot\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HelperService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\autogpt\\helper.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "PlaygroundService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\babyagi\\playground.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SetupService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\setup.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "TalkService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\playground\\utils\\talk.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service14": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\unit\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service15": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\pandas_ai\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\pdf_qna\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service16": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\playground\\utils\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Basic_appService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\apps\\basic_app.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "ApiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\apps\\pandas_ai\\api.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "GatewayService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\gateway.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_run",
+                    "method": "POST",
+                    "path": "/run",
+                    "middleware": [],
+                    "handler": "__run"
+                },
+                {
+                    "name": "get_healthz",
+                    "method": "GET",
+                    "path": "/healthz",
+                    "middleware": [],
+                    "handler": "__healthz"
+                }
+            ]
+        },
+        "LlamaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\backend\\slackbot\\llama.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service17": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "PlaygroundService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\playground\\pandas_ai\\playground.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service18": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\jcloud\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "HelperService5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\helper.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "GetLastReleaseNoteService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\jina-ai-langchain-serve\\scripts\\get-last-release-note.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 74,
+        "total_routes": 11
+    }
+}

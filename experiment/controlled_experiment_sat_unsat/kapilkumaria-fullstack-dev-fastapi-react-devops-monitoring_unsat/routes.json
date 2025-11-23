@@ -1,0 +1,393 @@
+{
+    "services": {
+        "Backend_pre_startService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\backend_pre_start.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DbService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\core\\db.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ItemService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\utils\\item.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\conftest.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\core\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "E2412789c190_initialize_modelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\alembic\\versions\\e2412789c190_initialize_models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ItemsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\routes\\items.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "read_items"
+                },
+                {
+                    "name": "get_id",
+                    "method": "GET",
+                    "path": "/{id}",
+                    "middleware": [],
+                    "handler": "read_item"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "create_item"
+                },
+                {
+                    "name": "put_id",
+                    "method": "PUT",
+                    "path": "/{id}",
+                    "middleware": [],
+                    "handler": "update_item"
+                },
+                {
+                    "name": "delete_id",
+                    "method": "DELETE",
+                    "path": "/{id}",
+                    "middleware": [],
+                    "handler": "delete_item"
+                }
+            ]
+        },
+        "Test_test_pre_startService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\scripts\\test_test_pre_start.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "UtilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\utils\\utils.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "LoginService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\routes\\login.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_login_access_token",
+                    "method": "POST",
+                    "path": "/login/access-token",
+                    "middleware": [],
+                    "handler": "login_access_token"
+                },
+                {
+                    "name": "post_login_test_token",
+                    "method": "POST",
+                    "path": "/login/test-token",
+                    "middleware": [],
+                    "handler": "test_token"
+                },
+                {
+                    "name": "post_password_recovery_email",
+                    "method": "POST",
+                    "path": "/password-recovery/{email}",
+                    "middleware": [],
+                    "handler": "recover_password"
+                },
+                {
+                    "name": "post_reset_password",
+                    "method": "POST",
+                    "path": "/reset-password/",
+                    "middleware": [],
+                    "handler": "reset_password"
+                },
+                {
+                    "name": "post_password_recovery_html_content_email",
+                    "method": "POST",
+                    "path": "/password-recovery-html-content/{email}",
+                    "middleware": [],
+                    "handler": "recover_password_html_content"
+                }
+            ]
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\utils\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\api\\routes\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\main.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "UsersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\routes\\users.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "read_users"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "create_user"
+                },
+                {
+                    "name": "patch_me",
+                    "method": "PATCH",
+                    "path": "/me",
+                    "middleware": [],
+                    "handler": "update_user_me"
+                },
+                {
+                    "name": "patch_me_password",
+                    "method": "PATCH",
+                    "path": "/me/password",
+                    "middleware": [],
+                    "handler": "update_password_me"
+                },
+                {
+                    "name": "get_me",
+                    "method": "GET",
+                    "path": "/me",
+                    "middleware": [],
+                    "handler": "read_user_me"
+                },
+                {
+                    "name": "delete_me",
+                    "method": "DELETE",
+                    "path": "/me",
+                    "middleware": [],
+                    "handler": "delete_user_me"
+                },
+                {
+                    "name": "post_signup",
+                    "method": "POST",
+                    "path": "/signup",
+                    "middleware": [],
+                    "handler": "register_user"
+                },
+                {
+                    "name": "get_user_id",
+                    "method": "GET",
+                    "path": "/{user_id}",
+                    "middleware": [],
+                    "handler": "read_user_by_id"
+                },
+                {
+                    "name": "patch_user_id",
+                    "method": "PATCH",
+                    "path": "/{user_id}",
+                    "middleware": [],
+                    "handler": "update_user"
+                },
+                {
+                    "name": "delete_user_id",
+                    "method": "DELETE",
+                    "path": "/{user_id}",
+                    "middleware": [],
+                    "handler": "delete_user"
+                }
+            ]
+        },
+        "UserService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\utils\\user.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "9c0a54914c78_add_max_length_for_string_varchar_Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\alembic\\versions\\9c0a54914c78_add_max_length_for_string_varchar_.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_loginService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\api\\routes\\test_login.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\routes\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_usersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\api\\routes\\test_users.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "ModifyOpenapiOperationidsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\frontend\\modify-openapi-operationids.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UtilsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\routes\\utils.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_test_email",
+                    "method": "POST",
+                    "path": "/test-email/",
+                    "middleware": [],
+                    "handler": "test_email"
+                }
+            ]
+        },
+        "Test_userService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\crud\\test_user.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "UtilsService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_backend_pre_startService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\scripts\\test_backend_pre_start.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DepsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\api\\deps.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Initial_dataService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\initial_data.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\api\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_itemsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\api\\routes\\test_items.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\crud\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "CrudService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\crud.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\tests\\scripts\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\core\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "EnvService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\alembic\\env.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SecurityService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\core\\security.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MainService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\app\\main.py",
+            "framework": "FastAPI",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 39,
+        "total_routes": 21
+    }
+}

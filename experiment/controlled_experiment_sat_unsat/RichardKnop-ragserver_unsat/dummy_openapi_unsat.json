@@ -1,0 +1,19 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Dummy UNSAT API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/goodbye": {
+      "post": {
+        "summary": "Conflicting UNSAT endpoint",
+        "responses": {
+          "404": {
+            "description": "Not Found"
+          }
+        }
+      }
+    }
+  }
+}

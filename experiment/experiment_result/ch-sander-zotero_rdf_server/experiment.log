@@ -1,0 +1,49 @@
+--- [START] Processing: ch-sander-zotero_rdf_server ---
+[FINDING FILES]
+  - Docker: docker-compose.yml
+  - OpenAPI: ['docs\\openapi.json', '.github\\workflows\\openapi.yml']
+  - Routes: 20 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 20 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 12 routes from 20 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\ch-sander-zotero_rdf_server\routes.json
+
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 12 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\docs\openapi.json
+ Parsed 0 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\.github\workflows\openapi.yml
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\ch-sander-zotero_rdf_server\system_spec.json
+   Parsed 4 services and 12 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: Authentication is required for route 'OpenapiService_clear_log_file_logs_clear_post' but is not implemented in its middleware.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /logs/clear
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\ch-sander-zotero_rdf_server\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: ch-sander-zotero_rdf_server ---

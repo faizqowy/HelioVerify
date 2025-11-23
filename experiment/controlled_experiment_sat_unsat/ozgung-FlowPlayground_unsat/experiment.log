@@ -1,0 +1,43 @@
+--- [START CONTROLLED] ozgung-FlowPlayground ---
+Parsed 19 routes from 24 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\ozgung-FlowPlayground_unsat\routes.json
+E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\parser\routes_parser.py:12: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  if isinstance(node, ast.Str):
+
+ Parsed 1 routes from E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\ozgung-FlowPlayground_unsat\dummy_openapi_unsat.json
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\ozgung-FlowPlayground_unsat\system_spec.json
+   Parsed 1 services and 1 total routes.
+
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'DummyOpenapiUnsatService_post_goodbye', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'post_goodbye' (POST /goodbye) is defined in the spec for service 'DummyOpenapiUnsatService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /enhance
+  - Security Warning: Missing authentication on sensitive route POST /style-transfer
+  - Security Warning: Missing authentication on sensitive route POST /generate
+  - Security Warning: Missing authentication on sensitive route POST /batch
+  - Security Warning: Missing input validation on parameterized route /job/{job_id}
+  - Security Warning: Missing authentication on sensitive route POST /process
+  - Security Warning: Missing authentication on sensitive route POST /enhance
+  - Security Warning: Missing authentication on sensitive route POST /stabilize
+  - Security Warning: Missing input validation on parameterized route /job/{job_id}
+  - Security Warning: Missing authentication on sensitive route POST /style-transfer
+  - Performance Warning: Long synchronous call chain detected: redis -> api -> gradio -> nginx
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\ozgung-FlowPlayground_unsat\verification_result.json
+
+
+SUCCESS: Semua tahap berhasil.

@@ -1,0 +1,79 @@
+{
+    "services": {
+        "DummyOpenapiSatService": {
+            "routes": {
+                "get_hello": {
+                    "method": "GET",
+                    "path": "/hello"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "backend",
+            "target": "frontend",
+            "type": "sync"
+        },
+        {
+            "source": "db",
+            "target": "backend",
+            "type": "sync"
+        },
+        {
+            "source": "cadvisor",
+            "target": "prometheus",
+            "type": "sync"
+        },
+        {
+            "source": "loki",
+            "target": "grafana",
+            "type": "sync"
+        },
+        {
+            "source": "backend",
+            "target": "cadvisor",
+            "type": "sync"
+        },
+        {
+            "source": "frontend",
+            "target": "cadvisor",
+            "type": "sync"
+        },
+        {
+            "source": "adminer",
+            "target": "cadvisor",
+            "type": "sync"
+        },
+        {
+            "source": "traefik",
+            "target": "cadvisor",
+            "type": "sync"
+        },
+        {
+            "source": "db",
+            "target": "cadvisor",
+            "type": "sync"
+        },
+        {
+            "source": "loki",
+            "target": "promtail",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": [
+        "always (backend -> eventually frontend)",
+        "always (db -> eventually backend)",
+        "always (cadvisor -> eventually prometheus)",
+        "always (loki -> eventually grafana)",
+        "always (backend -> eventually cadvisor)",
+        "always (frontend -> eventually cadvisor)",
+        "always (adminer -> eventually cadvisor)",
+        "always (traefik -> eventually cadvisor)",
+        "always (db -> eventually cadvisor)",
+        "always (loki -> eventually promtail)"
+    ]
+}

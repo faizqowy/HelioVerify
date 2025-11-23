@@ -1,0 +1,27 @@
+{
+    "services": {
+        "DummyOpenapiUnsatService": {
+            "routes": {
+                "post_goodbye": {
+                    "method": "POST",
+                    "path": "/goodbye"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "jaeger",
+            "target": "otel-collector",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_goodbye"
+        ]
+    },
+    "properties": [
+        "always (jaeger -> eventually otel-collector)"
+    ]
+}

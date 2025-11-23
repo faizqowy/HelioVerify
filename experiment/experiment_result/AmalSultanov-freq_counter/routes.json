@@ -1,0 +1,426 @@
+{
+    "services": {
+        "ServicesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\users\\services.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\__init__.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "index"
+                }
+            ]
+        },
+        "ServicesService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\services.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "ChecksService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\services\\checks.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\__init__.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "RoutesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [
+                        "admin_required"
+                    ],
+                    "handler": "dashboard"
+                },
+                {
+                    "name": "get_register",
+                    "method": "GET",
+                    "path": "/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "post_register",
+                    "method": "POST",
+                    "path": "/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "get_login",
+                    "method": "GET",
+                    "path": "/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "post_login",
+                    "method": "POST",
+                    "path": "/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "get_logout",
+                    "method": "GET",
+                    "path": "/logout",
+                    "middleware": [
+                        "admin_required"
+                    ],
+                    "handler": "logout"
+                }
+            ]
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\services\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "NamespaceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\system\\namespace.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\tfidf\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\shared\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SelectorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\selectors.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Api_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\system\\api_routes.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "RunService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\run.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\users\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\services\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ChecksService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\services\\checks.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ExceptionsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\shared\\exceptions.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Model_viewsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\views\\model_views.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "CrudService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\services\\crud.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Admin_index_viewsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\views\\admin_index_views.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "D922cb4a9a28_add_tables_document_metrics_documents_Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\migrations\\versions\\d922cb4a9a28_add_tables_document_metrics_documents_.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DecoratorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\decorators.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "EnvService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\migrations\\env.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ExtensionsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\extensions.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Api_routesService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\api_routes.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "BaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\views\\base.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Common_modelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\shared\\common_models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Api_modelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\users\\api_models.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "DatabaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\database.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "File_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\shared\\file_utils.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Api_routesService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\users\\api_routes.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\views\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DecoratorsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\users\\decorators.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "HuffmanService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\services\\huffman.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DecoratorsService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\decorators.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "DecoratorsService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\decorators.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "NamespaceService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\namespace.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "NamespaceService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\users\\namespace.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "VersionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\version.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ModelsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Api_modelsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\api_models.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Api_routesService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\api_routes.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "NamespaceService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\namespace.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "ModelsService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\system\\models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "RoutesService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\tfidf\\routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "upload_file"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "upload_file"
+                }
+            ]
+        },
+        "__init__Service11": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\system\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SelectorsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\selectors.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ModelsService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\users\\models.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Error_handlersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\documents\\error_handlers.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "ServicesService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\tfidf\\services.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "ServicesService4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\system\\services.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Api_modelsService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\api_models.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "CrudService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\collections\\services\\crud.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Tfidf_statsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\shared\\tfidf_stats.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 58,
+        "total_routes": 9
+    }
+}

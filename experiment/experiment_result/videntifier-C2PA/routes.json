@@ -1,0 +1,92 @@
+{
+    "services": {
+        "RegistryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\watermarking\\registry.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Sha256Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\hashing\\sha256\\sha256.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "BasicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\watermarking\\basic\\basic.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RegistryService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\hashing\\registry.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HandlersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\api\\handlers.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RouterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\api\\router.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "InterfacesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\hashing\\interfaces.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\models\\models.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "InterfacesService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\watermarking\\interfaces.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\cmd\\mediaguard-api\\main.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "PostgresService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\database\\postgres.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "UtilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\api\\utils.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "VtService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\hashing\\vt\\vt.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\videntifier-C2PA\\internal\\config\\config.go",
+            "framework": "Go",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 14,
+        "total_routes": 0
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'DummyOpenapiUnsatService_post_goodbye', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /run",
+        "Security Warning: Missing authentication on sensitive route POST /evaluate",
+        "Security Warning: Missing authentication on sensitive route POST /ask",
+        "Security Warning: Missing authentication on sensitive route POST /analyze-document",
+        "Security Warning: Missing authentication on sensitive route POST /compare-chunking",
+        "Security Warning: Missing authentication on sensitive route POST /domain-aware-qa",
+        "Security Warning: Missing authentication on sensitive route POST /multi-document-qa",
+        "Security Warning: Missing authentication on sensitive route POST /classify-document",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'post_goodbye' (POST /goodbye) is defined in the spec for service 'DummyOpenapiUnsatService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

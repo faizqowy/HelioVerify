@@ -1,0 +1,98 @@
+{
+    "services": {
+        "Typing_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\typing_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_default_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\test\\test_default_controller.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\controllers\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__main__Service": {
+            "port": 591,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\__main__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Base_model_Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\models\\base_model_.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "UtilService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\util.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "EncoderService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\encoder.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\models\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\test\\__init__.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "StartService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\Moose\\mooseetws-tensorflow-detection-master\\camera-feed\\start.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Default_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\controllers\\default_controller.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "TestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\Moose\\mooseetws-tensorflow-detection-master\\moose_test\\test.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SetupService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\setup.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Security_controller_Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\controllers\\security_controller_.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 15,
+        "total_routes": 0
+    }
+}

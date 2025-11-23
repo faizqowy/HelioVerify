@@ -1,0 +1,17 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: Authentication is required for route 'OpenapiService_analyzeAudio' but is not implemented in its middleware."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /analyze",
+        "Security Warning: Missing input validation on parameterized route /stream/{task_id}",
+        "Security Warning: Missing input validation on parameterized route /results/{task_id}",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'getResults' (GET /results/{taskId}) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'streamResults' (GET /stream/{taskId}) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

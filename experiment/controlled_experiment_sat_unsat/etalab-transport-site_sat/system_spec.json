@@ -1,0 +1,25 @@
+{
+    "services": {
+        "DummyOpenapiSatService": {
+            "routes": {
+                "get_hello": {
+                    "method": "GET",
+                    "path": "/hello"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "database",
+            "target": "web",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": [
+        "always (database -> eventually web)"
+    ]
+}

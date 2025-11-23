@@ -1,0 +1,11 @@
+{
+    "is_satisfiable": true,
+    "errors": [],
+    "warnings": [
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'get_hello' (GET /hello) is defined in the spec for service 'DummyOpenapiSatService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

@@ -1,0 +1,251 @@
+{
+    "services": {
+        "Password_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\utils\\password_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Adapter_factoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\adapters\\adapter_factory.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\adapters\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\tests\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\main.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                },
+                {
+                    "name": "get_public",
+                    "method": "GET",
+                    "path": "/public",
+                    "middleware": [],
+                    "handler": "public_endpoint"
+                }
+            ]
+        },
+        "DatabaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\database.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Router_factoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\router_factory.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Auth_routerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\routers\\auth_router.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_login",
+                    "method": "POST",
+                    "path": "/login",
+                    "middleware": [],
+                    "handler": "login_for_access_token"
+                },
+                {
+                    "name": "get_status",
+                    "method": "GET",
+                    "path": "/status",
+                    "middleware": [],
+                    "handler": "auth_status"
+                },
+                {
+                    "name": "get_users",
+                    "method": "GET",
+                    "path": "/users",
+                    "middleware": [],
+                    "handler": "get_users"
+                },
+                {
+                    "name": "get_users_user_id",
+                    "method": "GET",
+                    "path": "/users/{user_id}",
+                    "middleware": [],
+                    "handler": "get_user"
+                },
+                {
+                    "name": "post_users",
+                    "method": "POST",
+                    "path": "/users",
+                    "middleware": [],
+                    "handler": "create_user"
+                }
+            ]
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\utils\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "File_routerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\routers\\file_router.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_files",
+                    "method": "GET",
+                    "path": "/files",
+                    "middleware": [],
+                    "handler": "list_files"
+                },
+                {
+                    "name": "get_files_filename",
+                    "method": "GET",
+                    "path": "/files/{filename}",
+                    "middleware": [],
+                    "handler": "download_file"
+                },
+                {
+                    "name": "post_files_upload",
+                    "method": "POST",
+                    "path": "/files/upload",
+                    "middleware": [],
+                    "handler": "upload_file"
+                }
+            ]
+        },
+        "Data_routerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\routers\\data_router.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_query",
+                    "method": "POST",
+                    "path": "/query",
+                    "middleware": [],
+                    "handler": "execute_query"
+                },
+                {
+                    "name": "get_tables",
+                    "method": "GET",
+                    "path": "/tables",
+                    "middleware": [],
+                    "handler": "get_tables"
+                },
+                {
+                    "name": "get_database_info",
+                    "method": "GET",
+                    "path": "/database/info",
+                    "middleware": [],
+                    "handler": "get_database_info"
+                }
+            ]
+        },
+        "Test_mainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\tests\\test_main.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "User_routerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\routers\\user_router.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "System_routerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\routers\\system_router.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_system_info",
+                    "method": "GET",
+                    "path": "/system/info",
+                    "middleware": [],
+                    "handler": "get_system_info"
+                },
+                {
+                    "name": "get_system_database",
+                    "method": "GET",
+                    "path": "/system/database",
+                    "middleware": [],
+                    "handler": "get_database_status"
+                },
+                {
+                    "name": "get_system_config",
+                    "method": "GET",
+                    "path": "/system/config",
+                    "middleware": [],
+                    "handler": "get_config_info"
+                }
+            ]
+        },
+        "MiddlewareService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\middleware.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "AuthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\auth.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Vertica_adapterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\adapters\\vertica_adapter.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Postgres_adapterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\adapters\\postgres_adapter.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\routers\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Base_adapterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\adapters\\base_adapter.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\nabsan-NabRest\\app\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 21,
+        "total_routes": 16
+    }
+}

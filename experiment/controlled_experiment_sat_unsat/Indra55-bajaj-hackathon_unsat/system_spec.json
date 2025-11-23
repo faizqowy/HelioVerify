@@ -1,0 +1,19 @@
+{
+    "services": {
+        "DummyOpenapiUnsatService": {
+            "routes": {
+                "post_goodbye": {
+                    "method": "POST",
+                    "path": "/goodbye"
+                }
+            }
+        }
+    },
+    "communications": [],
+    "policies": {
+        "authRequired": [
+            "post_goodbye"
+        ]
+    },
+    "properties": []
+}

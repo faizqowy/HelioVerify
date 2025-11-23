@@ -1,0 +1,12 @@
+{
+    "is_satisfiable": true,
+    "errors": [],
+    "warnings": [
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'GoMicro_Welcome' (GET /) is defined in the spec for service 'SystemService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'GoMicro_Health' (GET /v1/health) is defined in the spec for service 'SystemService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

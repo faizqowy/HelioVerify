@@ -1,0 +1,28 @@
+{
+    "services": {
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\devgure-matchtestWesnda\\ai-service\\src\\main.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_verify_face",
+                    "method": "POST",
+                    "path": "/verify-face",
+                    "middleware": [],
+                    "handler": "verify_face"
+                }
+            ]
+        },
+        "Babel.configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\devgure-matchtestWesnda\\mobile\\babel.config.js",
+            "framework": "Express.js",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 2,
+        "total_routes": 1
+    }
+}

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelioVerify Web UI</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 2em; background: #f9f9f9; }
+        h1 { text-align: center; color: #333; }
+        .container { max-width: 900px; margin: 2em auto; background: #fff; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .step { padding: 2em; border-bottom: 1px solid #eee; }
+        .step:last-child { border-bottom: none; }
+        h2 { margin-top: 0; color: #444; border-bottom: 2px solid #5a67d8; padding-bottom: 10px; }
+        form { display: grid; gap: 15px; }
+        label { font-weight: 600; color: #555; }
+        input[type="file"] { border: 1px solid #ddd; padding: 8px; border-radius: 4px; }
+        
+        button { background: #5a67d8; color: white; font-weight: 600; border: none; padding: 12px 20px; border-radius: 5px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #434190; }
+        button:disabled { background: #9fa8da; cursor: not-allowed; }
+        
+        /* New Button Style for Download */
+        .button-secondary {
+            background: #6c757d;
+        }
+        .button-secondary:hover {
+            background: #5a6268;
+        }
+
+        /* --- Result Areas --- */
+        #json-output { 
+            margin-top: 2em; padding: 1.5em; background: #2d3748; color: #f7fafc; 
+            border-radius: 5px; max-height: 500px; overflow-y: auto; 
+            white-space: pre-wrap; word-wrap: break-word; 
+        }
+        
+        /* New Verification Report Styles */
+        #verification-report {
+            padding: 1.5em;
+        }
+        .report-status {
+            font-size: 2em;
+            font-weight: 700;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 1em;
+        }
+        .report-status.success {
+            background: #e6fffa;
+            color: #2c7a7b;
+            border: 1px solid #b2f5ea;
+        }
+        .report-status.failure {
+            background: #fff5f5;
+            color: #c53030;
+            border: 1px solid #fed7d7;
+        }
+        .report-section {
+            margin-top: 1.5em;
+        }
+        .report-section h3 {
+            font-size: 1.2em;
+            color: #c53030; /* Red for errors */
+            border-bottom: 2px solid #fed7d7;
+            padding-bottom: 5px;
+        }
+        .report-section.warnings h3 {
+            color: #c05621; /* Orange for warnings */
+            border-bottom-color: #fbd38d;
+        }
+        .report-section.suggestions h3 {
+            color: #2c7a7b; /* Teal for suggestions */
+            border-bottom-color: #b2f5ea;
+        }
+        .report-section ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .report-section li {
+            background: #fafafa;
+            border: 1px solid #eee;
+            border-left: 4px solid #e53e3e;
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            border-radius: 4px;
+        }
+        .report-section.warnings li {
+            border-left-color: #fbd38d;
+        }
+        .report-section.suggestions li {
+            border-left-color: #b2f5ea;
+        }
+        
+        .hidden { display: none; }
+    </style>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+    <h1>HelioVerify 🧪</h1>
+
+    <div class="container">
+        <div class="step">
+            <h2>Step 1: Parse Source Code Files</h2>
+            <form id="form-parse-routes">
+                <label for="source_files">Upload Service Source Files (.py, .js, .go):</label>
+                <input type="file" id="source_files" name="source_files" multiple required>
+                <button type="submit">1. Parse Routes</button>
+            </form>
+        </div>
+
+        <div class="step">
+            <h2>Step 2: Parse System Specifications</h2>
+            <form id="form-parse-specs">
+                <label for="compose_file">Upload docker-compose.yml:</label>
+                <input type="file" id="compose_file" name="compose_file" required>
+
+                <label for="openapi_files">Upload OpenAPI/Swagger Specs (.json, .yml):</label>
+                <input type="file" id="openapi_files" name="openapi_files" multiple required>
+                
+                <button type="submit">2. Parse Specs</button>
+            </form>
+        </div>
+
+        <div class="step">
+            <h2>Step 3: Verify System</h2>
+            <p>Upload the JSON files generated from Step 1 and Step 2.</p>
+            <form id="form-verify">
+                <label for="routes_file">Upload Parsed Routes JSON (from Step 1):</label>
+                <input type="file" id="routes_file" name="routes_file" accept=".json" required>
+                
+                <label for="specs_file">Upload Parsed Specs JSON (from Step 2):</label>
+                <input type="file" id="specs_file" name="specs_file" accept=".json" required>
+
+                <button type="submit">3. Run Verification</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="verification-report" class="hidden">
+        </div>
+
+        <pre id="json-output" class="hidden">Your JSON results will appear here...</pre>
+
+        <div id="download-container" class="step hidden" style="text-align: center; display: flex; justify-content: center; gap: 15px;">
+            <button id="download-pdf">Download PDF Report</button>
+            <button id="download-json" class="button-secondary">Download Full JSON Report (for Devs)</button>
+        </div>
+    </div>
+
+    <script>
+        const formParseRoutes = document.getElementById('form-parse-routes');
+        const formParseSpecs = document.getElementById('form-parse-specs');
+        const formVerify = document.getElementById('form-verify');
+        
+        const jsonOutputEl = document.getElementById('json-output');
+        const verificationReportEl = document.getElementById('verification-report');
+        const downloadContainer = document.getElementById('download-container');
+        
+        const downloadJsonBtn = document.getElementById('download-json');
+        const downloadPdfBtn = document.getElementById('download-pdf');
+
+        // Store the last verification result for downloading
+        let lastVerificationResult = null;
+
+        /**
+         * Generic handler for forms that just display raw JSON (Steps 1 & 2)
+         */
+        async function handleRawJsonFormSubmit(event, url) {
+            event.preventDefault();
+            const form = event.target;
+            const button = form.querySelector('button');
+            const formData = new FormData(form);
+
+            jsonOutputEl.classList.remove('hidden');
+            verificationReportEl.classList.add('hidden');
+            downloadContainer.classList.add('hidden');
+            jsonOutputEl.textContent = 'Loading...';
+            button.disabled = true;
+
+            try {
+                const response = await fetch(url, {
+                    method: 'POST',
+                    body: formData,
+                });
+                const data = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(data.error || 'Unknown error occurred');
+                }
+                
+                jsonOutputEl.textContent = JSON.stringify(data, null, 4);
+
+            } catch (error) {
+                jsonOutputEl.textContent = `Error: ${error.message}`;
+            } finally {
+                button.disabled = false;
+            }
+        }
+
+        /**
+         * Special handler for the verification form (Step 3)
+         */
+        formVerify.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const form = e.target;
+            const button = form.querySelector('button');
+            const formData = new FormData(form);
+
+            jsonOutputEl.classList.add('hidden');
+            verificationReportEl.classList.remove('hidden');
+            downloadContainer.classList.add('hidden');
+            verificationReportEl.innerHTML = '<p style="text-align:center;">Running verification...</p>';
+            button.disabled = true;
+            lastVerificationResult = null;
+
+            try {
+                const response = await fetch('/api/verify', {
+                    method: 'POST',
+                    body: formData,
+                });
+                const data = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(data.error || 'Unknown error occurred');
+                }
+
+                // Save result for download
+                lastVerificationResult = data;
+                
+                // Build and display the user-friendly report
+                displayVerificationReport(data, false); // false = do not translate for web
+
+                // Show the download button
+                downloadContainer.classList.remove('hidden');
+
+            } catch (error) {
+                verificationReportEl.innerHTML = `<p style="text-align:center; color: red;">Error: ${error.message}</p>`;
+            } finally {
+                button.disabled = false;
+            }
+        });
+        
+        /**
+         * Builds the user-friendly HTML report
+         * Now includes a `translateForPDF` flag to swap technical terms for business-friendly ones.
+         */
+        function displayVerificationReport(data, translateForPDF = false) {
+            let html = '';
+
+            // Internal translator function
+            function translate(text) {
+                if (!translateForPDF) return escapeHTML(text);
+                
+                // Business-Friendly Translation Dictionary
+                let translated = text;
+                translated = translated.replace(/Policy Violation:/g, "<b>Critical Policy Violation:</b>");
+                translated = translated.replace(/Security Warning:/g, "<b>Security Advisory:</b>");
+                translated = translated.replace(/Performance Warning:/g, "<b>Performance Bottleneck:</b>");
+                translated = translated.replace(/Missing Implementation:/g, "<b>Specification Gap:</b>");
+                translated = translated.replace(/not implemented/g, "is not implemented");
+                translated = translated.replace(/requires authentication/g, "requires authentication");
+                translated = translated.replace(/Missing authentication on sensitive route/g, "A sensitive route is missing authentication");
+                translated = translated.replace(/Missing input validation on parameterized route/g, "A route with parameters is missing input validation");
+                translated = translated.replace(/Long synchronous call chain detected/g, "A long chain of synchronous calls was detected");
+                translated = translated.replace(/No global timeout policies defined/g, "No global timeout policies are defined");
+                translated = translated.replace(/is defined in the spec for service/g, "is defined in the specification for service");
+                translated = translated.replace(/but is not found in routes.json/g, "but was not found in the implementation code");
+                
+                return translated;
+            }
+
+            // 1. Show Status
+            if (data.is_satisfiable) {
+                html += '<div class="report-status success">✓ SATISFIABLE</div>';
+                html += '<p style="text-align:center;">The implemented architecture is consistent with the formal policies.</p>';
+            } else {
+                html += '<div class="report-status failure">✗ UNSATISFIABLE</div>';
+                html += '<p style="text-align:center;">The implemented architecture <strong>VIOLATES</strong> the formal policies or is architecturally unsound.</p>';
+            }
+            
+            // 2. Show Errors
+            if (data.errors && data.errors.length > 0) {
+                html += '<div class="report-section errors">';
+                html += '<h3>Errors (Must Fix)</h3><ul>';
+                data.errors.forEach(item => {
+                    html += `<li>${translate(item)}</li>`; // Use translator
+                });
+                html += '</ul></div>';
+            }
+
+            // 3. Show Warnings
+            if (data.warnings && data.warnings.length > 0) {
+                html += '<div class="report-section warnings">';
+                html += '<h3>Warnings (Best Practices)</h3><ul>';
+                data.warnings.forEach(item => {
+                    html += `<li>${translate(item)}</li>`; // Use translator
+                });
+                html += '</ul></div>';
+            }
+
+            // 4. Show Suggestions
+            if (data.suggestions && data.suggestions.length > 0) {
+                html += '<div class="report-section suggestions">';
+                html += '<h3>Suggestions (To match spec)</h3><ul>';
+                data.suggestions.forEach(item => {
+                    html += `<li>${translate(item)}</li>`; // Use translator
+                });
+                html += '</ul></div>';
+            }
+            
+            // 5. Show Success Message
+            if (
+                (!data.errors || data.errors.length === 0) &&
+                (!data.warnings || data.warnings.length === 0) &&
+                (!data.suggestions || data.suggestions.length === 0)
+            ) {
+                 html += '<div class="report-status success" style="font-size: 1.5em; margin-top: 1em;">✓ SUCCESS!</div>';
+                 html += '<p style="text-align:center;">The implementation perfectly matches the specification!</p>';
+            }
+
+            verificationReportEl.innerHTML = html;
+        }
+
+        /**
+         * Handles the JSON download button click
+         */
+        downloadJsonBtn.addEventListener('click', () => {
+            if (!lastVerificationResult) return;
+
+            const jsonString = JSON.stringify(lastVerificationResult, null, 4);
+            const blob = new Blob([jsonString], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'verification_result.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        });
+
+        /**
+         * Handles the PDF download button click
+         */
+        async function handleDownloadPDF() {
+            if (!lastVerificationResult) {
+                alert('Please run a verification first to generate a report.');
+                return;
+            }
+
+            if (typeof jspdf === 'undefined' || typeof html2canvas === 'undefined') {
+                alert('PDF libraries are still loading. Please try again in a moment.');
+                return;
+            }
+
+            // 1. Create a new, temporary element to hold the PDF content
+            const pdfReportElement = document.createElement('div');
+            pdfReportElement.style.width = '900px';
+            pdfReportElement.style.padding = '2em';
+            pdfReportElement.style.background = '#fff';
+            pdfReportElement.style.fontFamily = 'sans-serif'; // Use a safe font for PDF
+            
+            // 2. Add Title and Timestamp
+            const title = document.createElement('h1');
+            title.innerText = 'HelioVerify Architecture Verification Report';
+            title.style.textAlign = 'center';
+            title.style.marginBottom = '0.5em';
+            pdfReportElement.appendChild(title);
+            
+            const timestamp = document.createElement('p');
+            timestamp.innerText = `Generated on: ${new Date().toLocaleString()}`;
+            timestamp.style.textAlign = 'center';
+            timestamp.style.fontStyle = 'italic';
+            timestamp.style.color = '#555';
+            timestamp.style.marginTop = '0';
+            timestamp.style.marginBottom = '2em';
+            pdfReportElement.appendChild(timestamp);
+            
+            // 3. Generate the translated, business-friendly report content
+            const reportContent = document.createElement('div');
+            // Call displayVerificationReport again, but on our hidden element
+            // and with the `translateForPDF` flag set to true
+            displayVerificationReport(lastVerificationResult, true); 
+            // Clone the translated content from the visible report area
+            reportContent.innerHTML = verificationReportEl.innerHTML;
+            pdfReportElement.appendChild(reportContent);
+
+            // 4. IMPORTANT: Restore the original, non-translated report to the web page
+            displayVerificationReport(lastVerificationResult, false);
+
+            // 5. Move the temporary element off-screen to be rendered
+            document.body.appendChild(pdfReportElement);
+            pdfReportElement.style.position = 'absolute';
+            pdfReportElement.style.left = '-9999px';
+            pdfReportElement.style.top = '0';
+
+            const button = document.getElementById('download-pdf');
+            button.disabled = true;
+            button.textContent = 'Generating PDF...';
+
+            try {
+                // 6. Use html2canvas to "screenshot" the temporary element
+                const canvas = await html2canvas(pdfReportElement, {
+                    scale: 2 // Use a higher scale for better PDF quality
+                });
+
+                // 7. Initialize jsPDF
+                const { jsPDF } = window.jspdf;
+                const pdf = new jsPDF({
+                    orientation: 'portrait',
+                    unit: 'px',
+                    format: 'a4'
+                });
+
+                // 8. Calculate dimensions to fit the A4 page
+                const pdfWidth = pdf.internal.pageSize.getWidth();
+                const pdfHeight = pdf.internal.pageSize.getHeight();
+                const imgProps = pdf.getImageProperties(canvas);
+                const imgRatio = imgProps.height / imgProps.width;
+                const imgHeight = pdfWidth * imgRatio;
+                
+                let heightLeft = imgHeight;
+                let position = 0;
+
+                // 9. Add the image to the PDF
+                pdf.addImage(canvas, 'PNG', 0, position, pdfWidth, imgHeight);
+                heightLeft -= pdfHeight;
+
+                // 10. Add new pages if the report is too long
+                while (heightLeft > 0) {
+                    position = heightLeft - imgHeight;
+                    pdf.addPage();
+                    pdf.addImage(canvas, 'PNG', 0, position, pdfWidth, imgHeight);
+                    heightLeft -= pdfHeight;
+                }
+
+                // 11. Save the file
+                pdf.save('HelioVerify_Report.pdf');
+
+            } catch (error) {
+                console.error('Failed to generate PDF:', error);
+                alert('Could not generate PDF. See console for details.');
+            } finally {
+                // 12. Cleanup
+                button.disabled = false;
+                button.textContent = 'Download PDF Report';
+                // Remove the temporary PDF element from the DOM
+                document.body.removeChild(pdfReportElement);
+            }
+        }
+        
+        // Helper to prevent XSS (Cross-Site Scripting)
+        function escapeHTML(str) {
+            return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+        }
+
+        // Add event listeners for Steps 1 & 2
+        formParseRoutes.addEventListener('submit', (e) => handleRawJsonFormSubmit(e, '/api/parse-routes'));
+        formParseSpecs.addEventListener('submit', (e) => handleRawJsonFormSubmit(e, '/api/parse-specs'));
+
+        // Add event listener for the new PDF download button
+        downloadPdfBtn.addEventListener('click', handleDownloadPDF);
+
+    </script>
+</body>
+</html>

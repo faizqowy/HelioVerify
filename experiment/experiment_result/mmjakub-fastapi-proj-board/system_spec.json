@@ -1,0 +1,83 @@
+{
+    "services": {
+        "AuthService": {
+            "routes": {
+                "login_login_post": {
+                    "method": "POST",
+                    "path": "/login"
+                },
+                "register_register_post": {
+                    "method": "POST",
+                    "path": "/register"
+                }
+            }
+        },
+        "ProjectService": {
+            "routes": {
+                "create_projects__post": {
+                    "method": "POST",
+                    "path": "/projects/"
+                },
+                "list_all_projects__get": {
+                    "method": "GET",
+                    "path": "/projects/"
+                },
+                "delete_projects__project_id__delete": {
+                    "method": "DELETE",
+                    "path": "/projects/{project_id}"
+                },
+                "get_projects__project_id__info_get": {
+                    "method": "GET",
+                    "path": "/projects/{project_id}/info"
+                },
+                "update_projects__project_id__info_put": {
+                    "method": "PUT",
+                    "path": "/projects/{project_id}/info"
+                },
+                "invite_projects__project_id__invite_post": {
+                    "method": "POST",
+                    "path": "/projects/{project_id}/invite"
+                }
+            }
+        },
+        "DocumentService": {
+            "routes": {
+                "list_all_projects__project_id__documents_get": {
+                    "method": "GET",
+                    "path": "/projects/{project_id}/documents"
+                },
+                "create_projects__project_id__documents_post": {
+                    "method": "POST",
+                    "path": "/projects/{project_id}/documents"
+                },
+                "get_documents__document_id__get": {
+                    "method": "GET",
+                    "path": "/documents/{document_id}"
+                },
+                "update_documents__document_id__put": {
+                    "method": "PUT",
+                    "path": "/documents/{document_id}"
+                },
+                "delete_documents__document_id__delete": {
+                    "method": "DELETE",
+                    "path": "/documents/{document_id}"
+                }
+            }
+        }
+    },
+    "communications": [],
+    "policies": {
+        "authRequired": [
+            "login_login_post",
+            "register_register_post",
+            "create_projects__post",
+            "delete_projects__project_id__delete",
+            "update_projects__project_id__info_put",
+            "invite_projects__project_id__invite_post",
+            "create_projects__project_id__documents_post",
+            "update_documents__document_id__put",
+            "delete_documents__document_id__delete"
+        ]
+    },
+    "properties": []
+}

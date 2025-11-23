@@ -1,0 +1,50 @@
+--- [START] Processing: knaw-huc-ost-skg-if-api-tools ---
+[FINDING FILES]
+  - Docker: merge-docker\API\ext\service.yml
+  - OpenAPI: ['merge-docker\\API\\core\\1.0.0-alpha\\skg-if-openapi.yaml', 'merge-docker\\API\\output\\merged_output_skg-if-openapi.yaml_current_4f63e5d5be2a060a6ea3d5eeb404d278.yaml', 'merge-docker\\API\\core\\current\\skg-if-openapi.yaml', 'merge\\API\\core\\1.0.0-alpha\\skg-if-openapi.yaml', 'merge\\API\\core\\current\\skg-if-openapi.yaml']
+  - Routes: 3 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 3 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 3 routes from 3 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\knaw-huc-ost-skg-if-api-tools\routes.json
+
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 12 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\knaw-huc-ost-skg-if-api-tools\merge-docker\API\core\1.0.0-alpha\skg-if-openapi.yaml
+ Parsed 14 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\knaw-huc-ost-skg-if-api-tools\merge-docker\API\output\merged_output_skg-if-openapi.yaml_current_4f63e5d5be2a060a6ea3d5eeb404d278.yaml
+ Parsed 12 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\knaw-huc-ost-skg-if-api-tools\merge-docker\API\core\current\skg-if-openapi.yaml
+ Parsed 12 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\knaw-huc-ost-skg-if-api-tools\merge\API\core\1.0.0-alpha\skg-if-openapi.yaml
+ Parsed 12 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\knaw-huc-ost-skg-if-api-tools\merge\API\core\current\skg-if-openapi.yaml
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\knaw-huc-ost-skg-if-api-tools\system_spec.json
+   Parsed 7 services and 14 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+Traceback (most recent call last):
+  File "E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\solver\main_solver.py", line 379, in <module>
+    main()
+    ~~~~^^
+  File "E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\solver\main_solver.py", line 354, in main
+    print(f"\n[STATUS] SATISFIABLE (\u2713)")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\oi\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 24: character maps to <undefined>
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: knaw-huc-ost-skg-if-api-tools ---

@@ -1,0 +1,25 @@
+{
+    "is_satisfiable": true,
+    "errors": [],
+    "warnings": [
+        "Security Warning: Missing input validation on parameterized route /{version_str}/{core_file}",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'getProductById' (GET /products/{local_identifier}) is defined in the spec for service 'ProductService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getProducts' (GET /products) is defined in the spec for service 'ProductService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getPersonById' (GET /persons/{local_identifier}) is defined in the spec for service 'PersonService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getPersons' (GET /persons) is defined in the spec for service 'PersonService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getOrganisationById' (GET /organisations/{local_identifier}) is defined in the spec for service 'OrganisationService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getOrganisations' (GET /organisations) is defined in the spec for service 'OrganisationService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getGrantById' (GET /grants/{local_identifier}) is defined in the spec for service 'GrantService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getGrants' (GET /grants) is defined in the spec for service 'GrantService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getVenueById' (GET /venues/{local_identifier}) is defined in the spec for service 'VenueService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getVenues' (GET /venues) is defined in the spec for service 'VenueService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getDataSourceById' (GET /datasources/{local_identifier}) is defined in the spec for service 'DataSourceService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getDataSources' (GET /datasources) is defined in the spec for service 'DataSourceService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getServiceById' (GET /services/{local_identifier}) is defined in the spec for service 'ServiceService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getServices' (GET /services) is defined in the spec for service 'ServiceService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

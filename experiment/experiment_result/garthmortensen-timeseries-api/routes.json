@@ -1,0 +1,366 @@
+{
+    "services": {
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\services\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "InputService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\models\\input.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_chroniclerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\tests\\test_chronicler.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Yfinance_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\utilities\\yfinance_test.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Rate_limitingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\middleware\\rate_limiting.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\utils\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Yfinance_ratelimitService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\utilities\\yfinance_ratelimit.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Market_data_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\services\\market_data_service.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Stooq_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\utilities\\stooq_test.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Json_handlingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\utils\\json_handling.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Save_openapi_jsonService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\save_openapi_json.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DatabaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\database.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Cli_pipelineService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\cli_pipeline.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_configuratorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\tests\\test_configurator.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SpilloverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\routers\\spillover.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_analyze_spillover",
+                    "method": "POST",
+                    "path": "/analyze_spillover",
+                    "middleware": [
+                        "limit",
+                        "limit"
+                    ],
+                    "handler": "analyze_spillover_endpoint"
+                },
+                {
+                    "name": "post_rolling_spillover",
+                    "method": "POST",
+                    "path": "/rolling_spillover",
+                    "middleware": [],
+                    "handler": "rolling_spillover_endpoint"
+                }
+            ]
+        },
+        "Fastapi_pipelineService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\fastapi_pipeline.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\routers\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ChroniclerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\utilities\\chronicler.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Export_utilService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\utilities\\export_util.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Mcp_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\mcp_server.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Spillover_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\services\\spillover_service.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\middleware\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_yfinance_fetchService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\tests\\test_yfinance_fetch.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "TypesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\gql\\types.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\gql\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DataService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\routers\\data.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_generate_data",
+                    "method": "POST",
+                    "path": "/generate_data",
+                    "middleware": [
+                        "limit",
+                        "limit"
+                    ],
+                    "handler": "generate_data_endpoint"
+                },
+                {
+                    "name": "post_fetch_market_data",
+                    "method": "POST",
+                    "path": "/fetch_market_data",
+                    "middleware": [],
+                    "handler": "fetch_market_data_endpoint"
+                },
+                {
+                    "name": "post_scale_data",
+                    "method": "POST",
+                    "path": "/scale_data",
+                    "middleware": [],
+                    "handler": "scale_data_endpoint"
+                },
+                {
+                    "name": "post_test_stationarity",
+                    "method": "POST",
+                    "path": "/test_stationarity",
+                    "middleware": [],
+                    "handler": "test_stationarity_endpoint"
+                },
+                {
+                    "name": "post_price_to_returns",
+                    "method": "POST",
+                    "path": "/price_to_returns",
+                    "middleware": [],
+                    "handler": "price_to_returns_endpoint"
+                },
+                {
+                    "name": "post_scale_for_garch",
+                    "method": "POST",
+                    "path": "/scale_for_garch",
+                    "middleware": [],
+                    "handler": "scale_for_garch_endpoint"
+                },
+                {
+                    "name": "post_fetch_stooq_data",
+                    "method": "POST",
+                    "path": "/fetch_stooq_data",
+                    "middleware": [],
+                    "handler": "fetch_stooq_data_endpoint"
+                }
+            ]
+        },
+        "ResolversService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\gql\\resolvers.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "InterpretationsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\services\\interpretations.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\tests\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\app.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_favicon_ico",
+                    "method": "GET",
+                    "path": "/favicon.ico",
+                    "middleware": [],
+                    "handler": "ignore_favicon"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "root"
+                }
+            ]
+        },
+        "Test_fastapi_pipelineService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\tests\\test_fastapi_pipeline.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\routers\\models.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_run_arima",
+                    "method": "POST",
+                    "path": "/run_arima",
+                    "middleware": [
+                        "limit",
+                        "limit"
+                    ],
+                    "handler": "run_arima_endpoint"
+                },
+                {
+                    "name": "post_run_garch",
+                    "method": "POST",
+                    "path": "/run_garch",
+                    "middleware": [
+                        "limit",
+                        "limit"
+                    ],
+                    "handler": "run_garch_endpoint"
+                }
+            ]
+        },
+        "Data_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\services\\data_service.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "PipelineService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\routers\\pipeline.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_run_pipeline",
+                    "method": "POST",
+                    "path": "/run_pipeline",
+                    "middleware": [
+                        "limit",
+                        "limit"
+                    ],
+                    "handler": "run_pipeline_endpoint"
+                }
+            ]
+        },
+        "Models_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\services\\models_service.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "Test_response_modelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\tests\\test_response_models.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\models\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConfiguratorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\utilities\\configurator.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ResponseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\models\\response.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 40,
+        "total_routes": 14
+    }
+}

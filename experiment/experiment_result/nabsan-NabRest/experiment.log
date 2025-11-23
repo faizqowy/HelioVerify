@@ -1,0 +1,3 @@
+--- [START] Processing: nabsan-NabRest ---
+[FINDING FILES]
+FAIL: No 'openapi' or 'swagger' files found.

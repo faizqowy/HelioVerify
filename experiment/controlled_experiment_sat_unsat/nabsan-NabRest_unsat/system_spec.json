@@ -1,0 +1,33 @@
+{
+    "services": {
+        "DummyOpenapiUnsatService": {
+            "routes": {
+                "post_goodbye": {
+                    "method": "POST",
+                    "path": "/goodbye"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "postgres",
+            "target": "api",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "api",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_goodbye"
+        ]
+    },
+    "properties": [
+        "always (postgres -> eventually api)",
+        "always (redis -> eventually api)"
+    ]
+}

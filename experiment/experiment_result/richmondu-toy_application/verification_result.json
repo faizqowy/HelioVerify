@@ -1,0 +1,20 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'SwaggerOpenapiService_post_objectdetection_image', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /image",
+        "Security Warning: Missing authentication on sensitive route DELETE /image/<id>",
+        "Security Warning: Missing authentication on sensitive route DELETE /image/<id>/processed",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'post_objectdetection_image' (POST /objectdetection/image) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_objectdetection_image_{id}' (GET /objectdetection/image/{id}) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'delete_objectdetection_image_{id}' (DELETE /objectdetection/image/{id}) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_objectdetection_image_{id}_processed' (GET /objectdetection/image/{id}/processed) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'delete_objectdetection_image_{id}_processed' (DELETE /objectdetection/image/{id}/processed) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

@@ -1,0 +1,3 @@
+--- [START] Processing: Haseeb-1698-vulnerable-webapp ---
+[FINDING FILES]
+FAIL: No 'openapi' or 'swagger' files found.

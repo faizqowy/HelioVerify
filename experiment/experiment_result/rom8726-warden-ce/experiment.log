@@ -1,0 +1,3 @@
+--- [START] Processing: rom8726-warden-ce ---
+[FINDING FILES]
+FAIL: No 'openapi' or 'swagger' files found.

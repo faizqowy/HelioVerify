@@ -1,0 +1,93 @@
+{
+    "services": {
+        "ProductService": {
+            "routes": {
+                "getProductById": {
+                    "method": "GET",
+                    "path": "/products/{local_identifier}"
+                },
+                "getProducts": {
+                    "method": "GET",
+                    "path": "/products"
+                }
+            }
+        },
+        "PersonService": {
+            "routes": {
+                "getPersonById": {
+                    "method": "GET",
+                    "path": "/persons/{local_identifier}"
+                },
+                "getPersons": {
+                    "method": "GET",
+                    "path": "/persons"
+                }
+            }
+        },
+        "OrganisationService": {
+            "routes": {
+                "getOrganisationById": {
+                    "method": "GET",
+                    "path": "/organisations/{local_identifier}"
+                },
+                "getOrganisations": {
+                    "method": "GET",
+                    "path": "/organisations"
+                }
+            }
+        },
+        "GrantService": {
+            "routes": {
+                "getGrantById": {
+                    "method": "GET",
+                    "path": "/grants/{local_identifier}"
+                },
+                "getGrants": {
+                    "method": "GET",
+                    "path": "/grants"
+                }
+            }
+        },
+        "VenueService": {
+            "routes": {
+                "getVenueById": {
+                    "method": "GET",
+                    "path": "/venues/{local_identifier}"
+                },
+                "getVenues": {
+                    "method": "GET",
+                    "path": "/venues"
+                }
+            }
+        },
+        "DataSourceService": {
+            "routes": {
+                "getDataSourceById": {
+                    "method": "GET",
+                    "path": "/datasources/{local_identifier}"
+                },
+                "getDataSources": {
+                    "method": "GET",
+                    "path": "/datasources"
+                }
+            }
+        },
+        "ServiceService": {
+            "routes": {
+                "getServiceById": {
+                    "method": "GET",
+                    "path": "/services/{local_identifier}"
+                },
+                "getServices": {
+                    "method": "GET",
+                    "path": "/services"
+                }
+            }
+        }
+    },
+    "communications": [],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": []
+}

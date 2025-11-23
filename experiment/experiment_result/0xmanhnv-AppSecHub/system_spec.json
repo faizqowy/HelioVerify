@@ -1,0 +1,77 @@
+{
+    "services": {
+        "AuthService": {
+            "routes": {
+                "post_v1_auth_register": {
+                    "method": "POST",
+                    "path": "/v1/auth/register"
+                },
+                "post_v1_auth_login": {
+                    "method": "POST",
+                    "path": "/v1/auth/login"
+                },
+                "post_v1_auth_refresh": {
+                    "method": "POST",
+                    "path": "/v1/auth/refresh"
+                },
+                "post_v1_auth_logout": {
+                    "method": "POST",
+                    "path": "/v1/auth/logout"
+                },
+                "get_v1_auth_me": {
+                    "method": "GET",
+                    "path": "/v1/auth/me"
+                },
+                "post_v1_auth_change-password": {
+                    "method": "POST",
+                    "path": "/v1/auth/change-password"
+                }
+            }
+        },
+        "AdminService": {
+            "routes": {
+                "get_v1_admin_stats": {
+                    "method": "GET",
+                    "path": "/v1/admin/stats"
+                }
+            }
+        },
+        "HealthService": {
+            "routes": {
+                "get_healthz": {
+                    "method": "GET",
+                    "path": "/healthz"
+                },
+                "get_readyz": {
+                    "method": "GET",
+                    "path": "/readyz"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "db",
+            "target": "app",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "app",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_v1_auth_register",
+            "post_v1_auth_login",
+            "post_v1_auth_refresh",
+            "post_v1_auth_logout",
+            "post_v1_auth_change-password"
+        ]
+    },
+    "properties": [
+        "always (db -> eventually app)",
+        "always (redis -> eventually app)"
+    ]
+}

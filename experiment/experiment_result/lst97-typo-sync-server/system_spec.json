@@ -1,0 +1,39 @@
+{
+    "services": {
+        "OpenapiService": {
+            "routes": {
+                "healthCheck": {
+                    "method": "GET",
+                    "path": "/"
+                },
+                "analyzeAudio": {
+                    "method": "POST",
+                    "path": "/analyze"
+                },
+                "getResults": {
+                    "method": "GET",
+                    "path": "/results/{taskId}"
+                },
+                "streamResults": {
+                    "method": "GET",
+                    "path": "/stream/{taskId}"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "rhythm_engine",
+            "target": "api",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "analyzeAudio"
+        ]
+    },
+    "properties": [
+        "always (rhythm_engine -> eventually api)"
+    ]
+}

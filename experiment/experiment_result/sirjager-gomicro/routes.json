@@ -1,0 +1,230 @@
+{
+    "services": {
+        "PayloadService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\tokens\\payload.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Main_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\tokens\\main_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SwaggerUiEsBundleService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\docs\\swagger\\swagger-ui-es-bundle.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MigrateService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\db\\migrate.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "PasetoService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\tokens\\paseto.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "StoreService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\db\\sqlc\\store.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SwaggerUiStandalonePresetService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\docs\\swagger\\swagger-ui-standalone-preset.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "QuerierService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\db\\sqlc\\querier.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MwLoggerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\cmd\\grpc\\mw-logger.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Users_extendedService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\db\\sqlc\\users_extended.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HeadersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\cmd\\gateway\\headers.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RandomsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\utils\\randoms.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Querier_extendedService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\db\\sqlc\\querier_extended.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Users.sql_genService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\db\\sqlc\\users.sql_gen.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "BuilderService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\tokens\\builder.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Paseto_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\tokens\\paseto_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SwaggerUiEsBundleCoreService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\docs\\swagger\\swagger-ui-es-bundle-core.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "SwaggerInitializerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\docs\\swagger\\swagger-initializer.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ServiceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\service\\service.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SwaggerUiBundleService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\docs\\swagger\\swagger-ui-bundle.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\cmd\\main.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ValidatorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\validator\\validator.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "GmailService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\email\\gmail.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RpcHealthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\service\\rpc-health.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "GatewayService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\cmd\\gateway\\gateway.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MwLoggerService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\cmd\\gateway\\mw-logger.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RpcWelcomeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\service\\rpc-welcome.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\config\\config.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "StatikService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\docs\\statik\\statik.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "DbService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\db\\sqlc\\db.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\internal\\db\\sqlc\\models.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "NumbersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\utils\\numbers.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HashService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\crypt\\hash.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SwaggerUiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\docs\\swagger\\swagger-ui.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "EmailService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\email\\email.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ConnectionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\pkg\\db\\connection.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "GrpcService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\sirjager-gomicro\\cmd\\grpc\\grpc.go",
+            "framework": "Go",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 37,
+        "total_routes": 0
+    }
+}

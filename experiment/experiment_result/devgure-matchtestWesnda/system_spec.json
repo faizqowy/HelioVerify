@@ -1,0 +1,75 @@
+{
+    "services": {
+        "OpenapiService": {
+            "routes": {
+                "post_auth_login": {
+                    "method": "POST",
+                    "path": "/auth/login"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "mongo",
+            "target": "backend",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "backend",
+            "type": "sync"
+        },
+        {
+            "source": "ai-service",
+            "target": "backend",
+            "type": "sync"
+        },
+        {
+            "source": "backend",
+            "target": "web",
+            "type": "sync"
+        },
+        {
+            "source": "backend",
+            "target": "mobile",
+            "type": "sync"
+        },
+        {
+            "source": "backend",
+            "target": "admin",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "ai-service",
+            "type": "sync"
+        },
+        {
+            "source": "web",
+            "target": "nginx",
+            "type": "sync"
+        },
+        {
+            "source": "admin",
+            "target": "nginx",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_auth_login"
+        ]
+    },
+    "properties": [
+        "always (mongo -> eventually backend)",
+        "always (redis -> eventually backend)",
+        "always (ai-service -> eventually backend)",
+        "always (backend -> eventually web)",
+        "always (backend -> eventually mobile)",
+        "always (backend -> eventually admin)",
+        "always (redis -> eventually ai-service)",
+        "always (web -> eventually nginx)",
+        "always (admin -> eventually nginx)"
+    ]
+}

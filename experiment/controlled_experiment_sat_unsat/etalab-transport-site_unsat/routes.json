@@ -1,0 +1,104 @@
+{
+    "services": {
+        "AppService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\app.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ClipboardService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\clipboard.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "AutocompleteService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\autocomplete.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Webpack.commonService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\webpack.common.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Webpack.devService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\webpack.dev.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MapGeojsonService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\map-geojson.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DatasetMapService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\dataset-map.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "UtilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\utils.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MapService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\map.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "GtfsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\gtfs.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ResourceVizService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\resource-viz.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "MapConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\map-config.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ValidationMapService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\validation-map.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ExploreService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\explore.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "VegaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\javascripts\\vega.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Webpack.prodService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\etalab-transport-site\\apps\\transport\\client\\webpack.prod.js",
+            "framework": "Express.js",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 16,
+        "total_routes": 0
+    }
+}

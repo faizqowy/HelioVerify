@@ -1,0 +1,37 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'DummyOpenapiUnsatService_post_goodbye', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing input validation on parameterized route /{id}",
+        "Security Warning: Missing authentication on sensitive route POST /",
+        "Security Warning: Missing authentication on sensitive route PUT /{id}",
+        "Security Warning: Missing input validation on parameterized route /{id}",
+        "Security Warning: Missing authentication on sensitive route DELETE /{id}",
+        "Security Warning: Missing input validation on parameterized route /{id}",
+        "Security Warning: Missing authentication on sensitive route POST /login/access-token",
+        "Security Warning: Missing authentication on sensitive route POST /login/test-token",
+        "Security Warning: Missing authentication on sensitive route POST /password-recovery/{email}",
+        "Security Warning: Missing input validation on parameterized route /password-recovery/{email}",
+        "Security Warning: Missing authentication on sensitive route POST /reset-password/",
+        "Security Warning: Missing authentication on sensitive route POST /password-recovery-html-content/{email}",
+        "Security Warning: Missing input validation on parameterized route /password-recovery-html-content/{email}",
+        "Security Warning: Missing authentication on sensitive route POST /",
+        "Security Warning: Missing authentication on sensitive route DELETE /me",
+        "Security Warning: Missing authentication on sensitive route POST /signup",
+        "Security Warning: Missing input validation on parameterized route /{user_id}",
+        "Security Warning: Missing input validation on parameterized route /{user_id}",
+        "Security Warning: Missing authentication on sensitive route DELETE /{user_id}",
+        "Security Warning: Missing input validation on parameterized route /{user_id}",
+        "Security Warning: Missing authentication on sensitive route POST /test-email/",
+        "Performance Warning: Long synchronous call chain detected: backend -> frontend -> cadvisor -> prometheus",
+        "Performance Warning: Long synchronous call chain detected: db -> backend -> cadvisor -> prometheus",
+        "Performance Warning: Long synchronous call chain detected: db -> backend -> frontend -> cadvisor -> prometheus",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'post_goodbye' (POST /goodbye) is defined in the spec for service 'DummyOpenapiUnsatService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

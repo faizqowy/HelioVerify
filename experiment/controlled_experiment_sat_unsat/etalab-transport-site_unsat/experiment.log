@@ -1,0 +1,30 @@
+--- [START CONTROLLED] etalab-transport-site ---
+Parsed 0 routes from 16 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\etalab-transport-site_unsat\routes.json
+
+ Parsed 1 routes from E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\etalab-transport-site_unsat\dummy_openapi_unsat.json
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\etalab-transport-site_unsat\system_spec.json
+   Parsed 1 services and 1 total routes.
+
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'DummyOpenapiUnsatService_post_goodbye', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'post_goodbye' (POST /goodbye) is defined in the spec for service 'DummyOpenapiUnsatService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\controlled_experiment_sat_unsat\etalab-transport-site_unsat\verification_result.json
+
+
+SUCCESS: Semua tahap berhasil.

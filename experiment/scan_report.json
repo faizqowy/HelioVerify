@@ -1,0 +1,1224 @@
+[
+  {
+    "repo": "..\\data\\cloned_repos\\0xmanhnv-AppSecHub",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\0xmanhnv-AppSecHub\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\0xmanhnv-AppSecHub\\build\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\apidocs\\openapi.json"
+    ],
+    "routes": [
+      "..\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\router\\router.go"
+    ],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\AmalSultanov-freq_counter",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\AmalSultanov-freq_counter\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\AmalSultanov-freq_counter\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\AmalSultanov-freq_counter\\api_client\\swagger.yaml"
+    ],
+    "routes": [
+      "..\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\admin\\routes.py",
+      "..\\data\\cloned_repos\\AmalSultanov-freq_counter\\app\\tfidf\\routes.py"
+    ],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Antoniogins-RapiDoc-Docker\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Backbase-boat-bay",
+    "docker_compose": [],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-frontend\\Dockerfile",
+      "..\\data\\cloned_repos\\Backbase-boat-bay\\boat-bay-server\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Haseeb-1698-vulnerable-webapp",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Haseeb-1698-vulnerable-webapp\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Haseeb-1698-vulnerable-webapp\\backend\\Dockerfile",
+      "..\\data\\cloned_repos\\Haseeb-1698-vulnerable-webapp\\frontend\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\IATI-js-validator-api",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\IATI-js-validator-api\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\IATI-js-validator-api\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\IBM-mcp-context-forge",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\docker-compose.yml",
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\mcp-servers\\python\\mcp_eval_server\\docker-compose.yml",
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\plugins\\external\\llmguard\\docker-compose.yaml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\.devcontainer\\Dockerfile",
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\agent_runtimes\\langchain_agent\\Dockerfile",
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\mcp-servers\\go\\benchmark-server\\Dockerfile",
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\mcp-servers\\go\\fast-time-server\\Dockerfile",
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\mcp-servers\\go\\pandoc-server\\Dockerfile",
+      "..\\data\\cloned_repos\\IBM-mcp-context-forge\\mcp-servers\\go\\system-monitor-server\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Indra55-bajaj-hackathon",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Indra55-bajaj-hackathon\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Indra55-bajaj-hackathon\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Jasonyou1995-hlfsupplychain",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Jasonyou1995-hlfsupplychain\\network\\docker-compose.yaml"
+    ],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Launchery-vidaflows-invoice-automation",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\docker-compose.yaml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\journal-webapp\\frontend\\app\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\Kubernetes_patterns\\Structural-Patterns\\adapter-pattern\\image\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\Kubernetes_patterns\\Structural-Patterns\\ambassador-pattern\\code\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\microservices_deployment\\jenkins\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\node-app\\app\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\Operators_Pattern\\adapter_operator\\helm\\visitors-helm-chartops\\build\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\Operators_Pattern\\adapter_operator\\helm\\visitors-helm-operator\\build\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\Operators_Pattern\\golang\\visitors-operator\\build\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\Operators_Pattern\\visitor_site-webapp\\code\\visitors-service\\Dockerfile",
+      "..\\data\\cloned_repos\\MDRCS-grokking-kubernetes\\Operators_Pattern\\visitor_site-webapp\\code\\visitors-webui\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\MakMemEng-fast-api-best-practice",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\MakMemEng-fast-api-best-practice\\docker-compose.yml",
+      "..\\data\\cloned_repos\\MakMemEng-fast-api-best-practice\\elasticsearch\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\MakMemEng-fast-api-best-practice\\Dockerfile",
+      "..\\data\\cloned_repos\\MakMemEng-fast-api-best-practice\\elasticsearch\\logstash\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\Moose\\mooseetws-tensorflow-detection-master\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\Moose\\mooseetws-tensorflow-detection-master\\camera-feed\\Dockerfile",
+      "..\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\Moose\\mooseetws-tensorflow-detection-master\\moose_test\\Dockerfile",
+      "..\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\Metropolia-Innovation-Project-2019-H2-uMEC-ETWS--API\\openapi\\openapi_server\\openapi\\openapi.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\MonoIit-Cloud-storage",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\MonoIit-Cloud-storage\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\MonoIit-Cloud-storage\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\0.0.1\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\0.1.0\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\0.2.0\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.0.0\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.0.1\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.0.2\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.1.0\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.2.0\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.3.0\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.3.1\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.4.0\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.4.1\\docker-compose.yml",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\test-scripts\\1.4.2\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\Dockerfile",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\activemq\\Dockerfile",
+      "..\\data\\cloned_repos\\NHSDigital-integration-adaptor-nhais\\fake-mesh\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Nayanj041-RetailGenie",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\deployment\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\deployment\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\OmerCeyhan-discount-service",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\OmerCeyhan-discount-service\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\OmerCeyhan-discount-service\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Rakesh0430-salesforce-crud",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Rakesh0430-salesforce-crud\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Rakesh0430-salesforce-crud\\Dockerfile",
+      "..\\data\\cloned_repos\\Rakesh0430-salesforce-crud\\bulk-service\\Dockerfile",
+      "..\\data\\cloned_repos\\Rakesh0430-salesforce-crud\\record-service\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Raroford32-agenA1",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Raroford32-agenA1\\a1\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Raroford32-agenA1\\a1\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\RichardKnop-ragserver",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\RichardKnop-ragserver\\examples\\redis\\docker-compose.yml",
+      "..\\data\\cloned_repos\\RichardKnop-ragserver\\examples\\weaviate\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\RichardKnop-ragserver\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\RichardKnop-ragserver\\api\\api.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Skpow1234-PeerVault",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Skpow1234-PeerVault\\docker\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Skpow1234-PeerVault\\docker\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Symthy-poke-battle-data-mgmt-serv",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Symthy-poke-battle-data-mgmt-serv\\docker-compose.yml",
+      "..\\data\\cloned_repos\\Symthy-poke-battle-data-mgmt-serv\\tools\\schema\\docker-compose.yml"
+    ],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\api-gateway\\Dockerfile",
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\auth-service\\Dockerfile",
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\event-service\\Dockerfile",
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\ticket-service\\Dockerfile",
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\user-service\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\auth-service\\swagger.yaml",
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\event-service\\swagger.yaml",
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\ticket-service\\swagger.yaml",
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\user-service\\swagger.yaml"
+    ],
+    "routes": [
+      "..\\data\\cloned_repos\\TheAgentMaro-ticketing-microservices-project\\api-gateway\\src\\routes.ts"
+    ],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\TheClazer-Clone-Gallery",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\TheClazer-Clone-Gallery\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\TheClazer-Clone-Gallery\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\Vaasu02-Video-Processing-API",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\Vaasu02-Video-Processing-API\\backend\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\Vaasu02-Video-Processing-API\\backend\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\andrey00790-dev_exp_ai",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\andrey00790-dev_exp_ai\\docker-compose.yml",
+      "..\\data\\cloned_repos\\andrey00790-dev_exp_ai\\deployment\\docker\\docker-compose.yaml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\andrey00790-dev_exp_ai\\deployment\\docker\\Dockerfile",
+      "..\\data\\cloned_repos\\andrey00790-dev_exp_ai\\frontend\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\andrey00790-dev_exp_ai\\config\\openapi.yaml"
+    ],
+    "routes": [
+      "..\\data\\cloned_repos\\andrey00790-dev_exp_ai\\backend\\presentation\\auth\\routes.py",
+      "..\\data\\cloned_repos\\andrey00790-dev_exp_ai\\backend\\presentation\\vector_search\\routes.py"
+    ],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\angristan-awesome-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease\\docker-compose.yml",
+      "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease\\be-fastapi-cnn\\docker-compose.yml",
+      "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease\\be-rag\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease\\be-fastapi-cnn\\Dockerfile",
+      "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease\\be-fastapi-yolo\\Dockerfile",
+      "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease\\be-rag\\Dockerfile",
+      "..\\data\\cloned_repos\\anhtuan284-chest-xray-multi-disease\\minio\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\anismomin-cloud_native_AI",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\anismomin-cloud_native_AI\\kafka\\consumer\\.devcontainer\\docker-compose.yml",
+      "..\\data\\cloned_repos\\anismomin-cloud_native_AI\\kafka\\producer\\.devcontainer\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\anismomin-cloud_native_AI\\auth_service\\Dockerfile",
+      "..\\data\\cloned_repos\\anismomin-cloud_native_AI\\kafka\\init\\kafka\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\arbal-arbal-starred",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\arbal-awesome-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\ascoderu-lokole",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker\\app\\Dockerfile",
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker\\ci\\Dockerfile",
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker\\client\\Dockerfile",
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker\\integtest\\Dockerfile",
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker\\nginx\\Dockerfile",
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker\\setup\\Dockerfile",
+      "..\\data\\cloned_repos\\ascoderu-lokole\\docker\\statuspage\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\atestee-multi-format-mock-server",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\atestee-multi-format-mock-server\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\atestee-multi-format-mock-server\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\ch-sander-zotero_rdf_server",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\.github\\workflows\\openapi.yml",
+      "..\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\docs\\openapi.json"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\chaluvadis-openapi-to-http",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\clonefutura10-oll-sales-crm",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\clonefutura10-oll-sales-crm\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\clonefutura10-oll-sales-crm\\backend\\Dockerfile",
+      "..\\data\\cloned_repos\\clonefutura10-oll-sales-crm\\frontend\\Dockerfile",
+      "..\\data\\cloned_repos\\clonefutura10-oll-sales-crm\\jenkins\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\dassantoss-ept-vision",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\dassantoss-ept-vision\\docker\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\dassantoss-ept-vision\\docker\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\datacontract-datacontract-cli",
+    "docker_compose": [],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\datacontract-datacontract-cli\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\deepset-ai-hayhooks",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\deepset-ai-hayhooks\\examples\\rag_indexing_query\\docker-compose.yml",
+      "..\\data\\cloned_repos\\deepset-ai-hayhooks\\compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\deepset-ai-hayhooks\\docker\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\devgure-matchtestWesnda",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\docker-compose.yml",
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\backend\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\admin\\Dockerfile",
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\ai-service\\Dockerfile",
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\backend\\Dockerfile",
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\mobile\\Dockerfile",
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\web\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\devgure-matchtestWesnda\\docs\\OpenAPI.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\ducquy2200-AI-Commerce",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\ducquy2200-AI-Commerce\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\ducquy2200-AI-Commerce\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\egorborisov-mlflow_example",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\egorborisov-mlflow_example\\mlproject\\docker\\docker-compose.yml",
+      "..\\data\\cloned_repos\\egorborisov-mlflow_example\\mlserve\\docker\\docker-compose.yml",
+      "..\\data\\cloned_repos\\egorborisov-mlflow_example\\tracking_server\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\egorborisov-mlflow_example\\mlproject\\docker\\Dockerfile",
+      "..\\data\\cloned_repos\\egorborisov-mlflow_example\\mlserve\\docker\\Dockerfile",
+      "..\\data\\cloned_repos\\egorborisov-mlflow_example\\tracking_server\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\emiliano-gandini-outeda-beyond-fullstack-python",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\etalab-transport-site",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\etalab-transport-site\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\etalab-transport-site\\Dockerfile",
+      "..\\data\\cloned_repos\\etalab-transport-site\\docker\\database\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\fastbooster-fastapi",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\fastbooster-fastapi\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\fastbooster-fastapi\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\garthmortensen-timeseries-api",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\garthmortensen-timeseries-api\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\garthmortensen-timeseries-api\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\garthmortensen-timeseries-api\\api\\openapi.json"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\garysng-comfyless",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\garysng-comfyless\\deploy\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\garysng-comfyless\\deploy\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\garysng-comfyless\\docs\\openapi.json",
+      "..\\data\\cloned_repos\\garysng-comfyless\\docs\\openapi.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\georchestra-datafeeder",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\georchestra-datafeeder\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\georchestra-datafeeder\\src\\docker\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\georchestra-datafeeder\\api.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\ghimiresunil-Awesome-ML-Toolbox",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\gmolveau-starred",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\huntec3547-ollama-weaviate",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [
+      "..\\data\\cloned_repos\\huntec3547-ollama-weaviate\\app\\rag\\routes.py"
+    ],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\iklobato-lightapi",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\jasjeev013-battery-passport-microservice",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\jasjeev013-battery-passport-microservice\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\jasjeev013-battery-passport-microservice\\auth-service\\Dockerfile",
+      "..\\data\\cloned_repos\\jasjeev013-battery-passport-microservice\\document-service\\Dockerfile",
+      "..\\data\\cloned_repos\\jasjeev013-battery-passport-microservice\\kafka\\Dockerfile",
+      "..\\data\\cloned_repos\\jasjeev013-battery-passport-microservice\\notification-service\\Dockerfile",
+      "..\\data\\cloned_repos\\jasjeev013-battery-passport-microservice\\passport-service\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\jbcodeforce-flink-estimator",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\jbcodeforce-flink-estimator\\src\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\jbcodeforce-flink-estimator\\src\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\jina-ai-langchain-serve",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\jina-ai-langchain-serve\\tests\\integration\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\jina-ai-langchain-serve\\lcserve\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\jorgealves-learning-backend-ii",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\joseluisgs-tenistas-rest-ktor-2022-2023",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\joseluisgs-tenistas-rest-ktor-2022-2023\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\joseluisgs-tenistas-rest-ktor-2022-2023\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\application\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\backend\\Dockerfile",
+      "..\\data\\cloned_repos\\kapilkumaria-fullstack-dev-fastapi-react-devops-monitoring\\frontend\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\kishoretvk-jsonAI",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\kishoretvk-jsonAI\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\kishoretvk-jsonAI\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\kissgyorgy-my-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\knaw-huc-ost-skg-if-api-tools",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\knaw-huc-ost-skg-if-api-tools\\merge-docker\\docker-compose.yaml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\knaw-huc-ost-skg-if-api-tools\\merge-docker\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\leboncoin-morphlingjs",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\leboncoin-morphlingjs\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\leboncoin-morphlingjs\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\lichman0405-dftb-mcp",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\lichman0405-dftb-mcp\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\lichman0405-dftb-mcp\\go-service\\Dockerfile",
+      "..\\data\\cloned_repos\\lichman0405-dftb-mcp\\typescript-mcp\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\llamasearchai-opencar",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\llamasearchai-opencar\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\llamasearchai-opencar\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\lmp4u-lmp",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\lst97-typo-sync-server",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\lst97-typo-sync-server\\docker-compose.yml",
+      "..\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\lst97-typo-sync-server\\api\\Dockerfile",
+      "..\\data\\cloned_repos\\lst97-typo-sync-server\\rhythm_engine\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\lst97-typo-sync-server\\api\\docs\\openapi.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\maxgfr-awesome-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\mlieshoff-tipsandtricks",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\mmjakub-fastapi-proj-board",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\docker-compose.yaml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\mmjakub-fastapi-proj-board\\docs\\openapi.json"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\nabsan-NabRest",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\nabsan-NabRest\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\nabsan-NabRest\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\nexustech101-docling-nlp-api",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\nexustech101-docling-nlp-api\\docker-compose.yml"
+    ],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\oraios-serena",
+    "docker_compose": [],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\oraios-serena\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\ozgung-FlowPlayground",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\ozgung-FlowPlayground\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\ozgung-FlowPlayground\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\pawamoy-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\pkiraly-mqaf-ws",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\pkiraly-mqaf-ws\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\pkiraly-mqaf-ws\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\pkiraly-mqaf-ws\\openapi.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\polatengin-utah",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\praj33-multimodal-sentiment-classifier",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\praj33-multimodal-sentiment-classifier\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\praj33-multimodal-sentiment-classifier\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\premvinodh-eazybytes-microservices",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\premvinodh-eazybytes-microservices\\section4\\accounts\\docker-compose.yml",
+      "..\\data\\cloned_repos\\premvinodh-eazybytes-microservices\\section6\\v1-springboot\\accounts\\docker-compose.yml",
+      "..\\data\\cloned_repos\\premvinodh-eazybytes-microservices\\section6\\v2-spring-cloud-config\\docker-compose\\default\\docker-compose.yml",
+      "..\\data\\cloned_repos\\premvinodh-eazybytes-microservices\\section6\\v2-spring-cloud-config\\docker-compose\\prod\\docker-compose.yml",
+      "..\\data\\cloned_repos\\premvinodh-eazybytes-microservices\\section6\\v2-spring-cloud-config\\docker-compose\\qa\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\premvinodh-eazybytes-microservices\\section4\\accounts\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\pvergain-github-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\richmondu-toy_application",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\richmondu-toy_application\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\richmondu-toy_application\\nginx\\Dockerfile",
+      "..\\data\\cloned_repos\\richmondu-toy_application\\restapi\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\rochacbruno-my-awesome-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\rom8726-warden-ce",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\rom8726-warden-ce\\dev\\docker-compose.yml",
+      "..\\data\\cloned_repos\\rom8726-warden-ce\\internal\\installer\\docker-compose.yml",
+      "..\\data\\cloned_repos\\rom8726-warden-ce\\prod\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\rom8726-warden-ce\\pgbouncer\\Dockerfile",
+      "..\\data\\cloned_repos\\rom8726-warden-ce\\reverse-proxy\\Dockerfile",
+      "..\\data\\cloned_repos\\rom8726-warden-ce\\ui\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\sanghavikartigayan-dms-template-service-main",
+    "docker_compose": [],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\sanghavikartigayan-dms-template-service-main\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\sderosiaux-every-single-day-i-tldr",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\se-ashishgupta-Python-Basics-FastAPI",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\shantanuarekar-AI_ShantanuArekar",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\shuji-bonji-WebAPI-Test-Execution-Tool-using-Step-CI-runner",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\simonecorsi-awesome",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\sirjager-gomicro",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\sirjager-gomicro\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\sirjager-gomicro\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\suhasdevmane-Abacws",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\suhasdevmane-Abacws\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\Dockerfile",
+      "..\\data\\cloned_repos\\suhasdevmane-Abacws\\visualiser\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\suhasdevmane-Abacws\\api\\openapi.yaml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\sunilsmindspace-libreoffice-converter",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\sunilsmindspace-libreoffice-converter\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\sunilsmindspace-libreoffice-converter\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\t3hw-fst",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\t3hw-fst\\.devcontainer\\docker-compose.yml",
+      "..\\data\\cloned_repos\\t3hw-fst\\docker-compose.yaml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\t3hw-fst\\.devcontainer\\Dockerfile",
+      "..\\data\\cloned_repos\\t3hw-fst\\filesystem\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\takashi-yoneya-fastapi-template",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\takashi-yoneya-fastapi-template\\docker-compose.yml",
+      "..\\data\\cloned_repos\\takashi-yoneya-fastapi-template\\elasticsearch\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\takashi-yoneya-fastapi-template\\Dockerfile",
+      "..\\data\\cloned_repos\\takashi-yoneya-fastapi-template\\elasticsearch\\logstash\\Dockerfile"
+    ],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\tarindersingh-gemini-resume-parser-hackathon",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\thomasklemm-awesome-stars",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\toolleeo-awesome-cli-apps-in-a-csv",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\videntifier-C2PA",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\videntifier-C2PA\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\videntifier-C2PA\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\videntifier-C2PA\\openapi.yaml"
+    ],
+    "routes": [
+      "..\\data\\cloned_repos\\videntifier-C2PA\\internal\\api\\router.go"
+    ],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\xcodeprem-praja",
+    "docker_compose": [],
+    "dockerfiles": [],
+    "openapi": [],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\xm-online-tmf-ms-document",
+    "docker_compose": [
+      "..\\data\\cloned_repos\\xm-online-tmf-ms-document\\deploy\\docker-compose.yml"
+    ],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\xm-online-tmf-ms-document\\src\\main\\docker\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\xm-online-tmf-ms-document\\src\\main\\resources\\swagger\\api.yml"
+    ],
+    "routes": [],
+    "notes": []
+  },
+  {
+    "repo": "..\\data\\cloned_repos\\xme-digital-tmf-ms-document",
+    "docker_compose": [],
+    "dockerfiles": [
+      "..\\data\\cloned_repos\\xme-digital-tmf-ms-document\\src\\main\\docker\\Dockerfile"
+    ],
+    "openapi": [
+      "..\\data\\cloned_repos\\xme-digital-tmf-ms-document\\src\\main\\resources\\swagger\\api.yml"
+    ],
+    "routes": [],
+    "notes": []
+  }
+]

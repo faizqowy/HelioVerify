@@ -1,0 +1,25 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'TasksService_submitTask', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST ",
+        "Security Warning: Missing input validation on parameterized route /:id",
+        "Security Warning: Missing authentication on sensitive route DELETE /:id",
+        "Security Warning: Missing input validation on parameterized route /:id",
+        "Security Warning: Missing input validation on parameterized route /:id",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'submitTask' (POST /api/v1/tasks) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'listTasks' (GET /api/v1/tasks) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getTask' (GET /api/v1/tasks/{id}) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'cancelTask' (DELETE /api/v1/tasks/{id}) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'listWorkers' (GET /api/v1/workers) is defined in the spec for service 'WorkersService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getWorker' (GET /api/v1/workers/{id}) is defined in the spec for service 'WorkersService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getWorkerMetrics' (GET /api/v1/workers/metrics) is defined in the spec for service 'WorkersService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'getQueueMetrics' (GET /api/v1/queue/metrics) is defined in the spec for service 'QueueService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

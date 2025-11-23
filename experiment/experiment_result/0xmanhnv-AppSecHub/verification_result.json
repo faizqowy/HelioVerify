@@ -1,0 +1,23 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'AuthService_post_v1_auth_register', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /refresh",
+        "Security Warning: Missing authentication on sensitive route POST /logout",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'post_v1_auth_register' (POST /v1/auth/register) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_v1_auth_login' (POST /v1/auth/login) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_v1_auth_refresh' (POST /v1/auth/refresh) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_v1_auth_logout' (POST /v1/auth/logout) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_v1_auth_me' (GET /v1/auth/me) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'post_v1_auth_change-password' (POST /v1/auth/change-password) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_v1_admin_stats' (GET /v1/admin/stats) is defined in the spec for service 'AdminService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_healthz' (GET /healthz) is defined in the spec for service 'HealthService' but is not found in routes.json. Consider implementing it.",
+        "Missing Implementation: Route 'get_readyz' (GET /readyz) is defined in the spec for service 'HealthService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

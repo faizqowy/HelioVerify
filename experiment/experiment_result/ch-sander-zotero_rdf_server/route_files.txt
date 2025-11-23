@@ -1,0 +1,20 @@
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\main.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\utils.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\explorer\main.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\plugins\parse_note.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\local\local_z2rdf.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\config.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\explorer\example-queries.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\api.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\store.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\rdf.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\models.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\plugins\rdf_znotes.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\local\better notes templates\PDF_annos.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\lifespan.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\explorer\sparnatural.js
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\plugins\__init__.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\schema.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\__init__.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\src\zotero_rdf_server\logging_config.py
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\ch-sander-zotero_rdf_server\explorer\sparnatural-yasgui-plugins.js

@@ -1,0 +1,12 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: Authentication is required for route 'AuthserviceService_loginUser' but is not implemented in its middleware."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /auth/login",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [],
+    "model": {}
+}

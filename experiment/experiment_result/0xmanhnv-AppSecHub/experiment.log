@@ -1,0 +1,60 @@
+--- [START] Processing: 0xmanhnv-AppSecHub ---
+[FINDING FILES]
+  - Docker: docker-compose.dev.yml
+  - OpenAPI: ['internal\\interfaces\\http\\apidocs\\openapi.json']
+  - Routes: 80 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 80 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 5 routes from 80 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\0xmanhnv-AppSecHub\routes.json
+
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 9 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\0xmanhnv-AppSecHub\internal\interfaces\http\apidocs\openapi.json
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\0xmanhnv-AppSecHub\system_spec.json
+   Parsed 3 services and 9 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'AuthService_post_v1_auth_register', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'post_v1_auth_register' (POST /v1/auth/register) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_v1_auth_login' (POST /v1/auth/login) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_v1_auth_refresh' (POST /v1/auth/refresh) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_v1_auth_logout' (POST /v1/auth/logout) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_v1_auth_me' (GET /v1/auth/me) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'post_v1_auth_change-password' (POST /v1/auth/change-password) is defined in the spec for service 'AuthService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_v1_admin_stats' (GET /v1/admin/stats) is defined in the spec for service 'AdminService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_healthz' (GET /healthz) is defined in the spec for service 'HealthService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_readyz' (GET /readyz) is defined in the spec for service 'HealthService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /refresh
+  - Security Warning: Missing authentication on sensitive route POST /logout
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\0xmanhnv-AppSecHub\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: 0xmanhnv-AppSecHub ---

@@ -1,0 +1,1034 @@
+{
+    "services": {
+        "ConftestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\erlang\\conftest.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_rust_2024_editionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\rust\\test_rust_2024_edition.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_elixir_symbol_retrievalService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\elixir\\test_elixir_symbol_retrieval.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "InspectionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\inspection.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\elixir\\conftest.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ls_handlerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls_handler.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ExceptionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\exception.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AgentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\agent.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_dart_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\dart\\test_dart_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Cmd_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\cmd_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_erlang_symbol_retrievalService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\erlang\\test_erlang_symbol_retrieval.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\dart\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_python_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\python\\test_python_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Context_modeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\config\\context_mode.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "OverloadedService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\overloaded.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_erlang_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\erlang\\test_erlang_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Text_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\text_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AnalyticsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\analytics.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ignored_moduleService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\ignore_this_dir_with_postfix\\ignored_module.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "McpService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\mcp.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_retrieval_with_ignored_dirsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\python\\test_retrieval_with_ignored_dirs.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Lsp_requestsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\lsp_protocol_handler\\lsp_requests.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Demo_run_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\scripts\\demo_run_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ls_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Complex_typesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\complex_types.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Gen_prompt_factoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\scripts\\gen_prompt_factory.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "CommonService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\common.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Nixd_lsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\nixd_ls.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Vts_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\vts_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_tool_parameter_typesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\test_tool_parameter_types.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\examples\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "UtilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Advanced_featuresService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\custom_test\\advanced_features.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "LoggingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\logging.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ServerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\lsp_protocol_handler\\server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_clojure_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\clojure\\test_clojure_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_elixir_ignored_dirsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\elixir\\test_elixir_ignored_dirs.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SolargraphService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\solargraph.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_lua_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\lua\\test_lua_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ls_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls_config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_csharp_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\csharp\\test_csharp_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_al_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\al\\test_al_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\clojure\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "NestedService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\nested.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AgnoService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\agno.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_php_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\php\\test_php_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Workflow_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\workflow_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_mcpService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\test_mcp.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Terraform_lsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\terraform_ls.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Lua_lsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\lua_ls.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ls_typesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls_types.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Name_collisionsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\name_collisions.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_go_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\go\\test_go_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_text_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\test_text_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_terraform_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\terraform\\test_terraform_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_markdown_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\markdown\\test_markdown_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ZipService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\util\\zip.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_elixir_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\elixir\\test_elixir_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Bash_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\bash_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Sourcekit_lspService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\sourcekit_lsp.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\elixir\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\markdown\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "CliService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\cli.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Memory_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\memory_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "File_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\file_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Agno_agentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\scripts\\agno_agent.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Csharp_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\csharp_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_serena_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\config\\test_serena_config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ls_exceptionsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls_exceptions.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "User_managementService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\examples\\user_management.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Jquery.minService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\resources\\dashboard\\jquery.min.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Elixir_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\elixir_tools\\elixir_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\r\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Rust_analyzerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\rust_analyzer.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_zig_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\zig\\test_zig_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Prompt_factoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\prompt_factory.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SettingsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\settings.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Jetbrains_plugin_clientService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\jetbrains_plugin_client.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Pyright_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\pyright_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_java_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\java\\test_java_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_kotlin_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\kotlin\\test_kotlin_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Multilang_promptService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\interprompt\\multilang_prompt.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConftestService3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\conftest.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Clojure_lspService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\clojure_lsp.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "OmnisharpService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\omnisharp.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Tools_baseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\tools_base.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_bash_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\bash\\test_bash_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ProjectService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\project.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MarksmanService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\marksman.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\go\\test_repo\\main.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Perl_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\perl_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DashboardService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\resources\\dashboard\\dashboard.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "__init__Service10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\erlang\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "GitService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\git.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ruby_lspService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\ruby_lsp.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Typescript_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\typescript_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Config_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\config_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "LsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Class_decoratorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\interprompt\\util\\class_decorators.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Run_appService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\scripts\\run_app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service11": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\interprompt\\util\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ls_requestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls_request.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Symbol_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\symbol_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "R_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\r_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service12": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Erlang_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\erlang_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "File_systemService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\file_system.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Eclipse_jdtlsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\eclipse_jdtls.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_edit_markerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\test_edit_marker.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Lsp_constantsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\lsp_protocol_handler\\lsp_constants.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service13": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\interprompt\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Clangd_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\clangd_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "GeneralService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\general.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_zipService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\util\\test_zip.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service14": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\config\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Gui_log_viewerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\gui_log_viewer.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_rust_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\rust\\test_rust_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ls_loggerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\ls_logger.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Jedi_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\jedi_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Lsp_typesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\lsp_protocol_handler\\lsp_types.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service15": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\bash\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "IntelephenseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\intelephense.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_r_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\r\\test_r_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Mcp_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\scripts\\mcp_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service16": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_ruby_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\ruby\\test_ruby_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ServicesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\services.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_file_systemService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\util\\test_file_system.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_symbol_retrievalService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\python\\test_symbol_retrieval.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Al_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\al_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service17": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\custom_test\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "VariablesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\variables.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_exceptionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\util\\test_exception.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "DashboardService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\dashboard.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Print_tool_overviewService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\scripts\\print_tool_overview.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_erlang_ignored_dirsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\erlang\\test_erlang_ignored_dirs.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ThreadService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\thread.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ZlsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\zls.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Subprocess_utilService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\util\\subprocess_util.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Nested_baseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\test_repo\\nested_base.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_swift_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\swift\\test_swift_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_symbolService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\test_symbol.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ShellService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\shell.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Jinja_templateService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\interprompt\\jinja_template.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_symbol_editingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\test_symbol_editing.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Code_editorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\code_editor.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Prompt_factoryService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\interprompt\\prompt_factory.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_ruby_symbol_retrievalService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\ruby\\test_ruby_symbol_retrieval.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SymbolService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\symbol.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Print_mode_context_optionsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\scripts\\print_mode_context_options.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Class_decoratorsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\util\\class_decorators.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_elixir_integrationService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\elixir\\test_elixir_integration.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_perl_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\perl\\test_perl_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Dart_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\dart_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Generated_prompt_factoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\generated\\generated_prompt_factory.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service18": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\resources\\repos\\python\\test_repo\\scripts\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service19": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\elixir_tools\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "GoplsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\gopls.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_nix_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\nix\\test_nix_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service20": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ConstantsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\constants.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service21": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\config\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Serena_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\config\\serena_config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_serena_agentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\serena\\test_serena_agent.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Jetbrains_toolsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\serena\\tools\\jetbrains_tools.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_typescript_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\test\\solidlsp\\typescript\\test_typescript_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Kotlin_language_serverService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\oraios-serena\\src\\solidlsp\\language_servers\\kotlin_language_server.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 171,
+        "total_routes": 0
+    }
+}

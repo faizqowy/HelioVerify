@@ -1,0 +1,19 @@
+{
+    "is_satisfiable": true,
+    "errors": [],
+    "warnings": [
+        "Security Warning: Missing input validation on parameterized route /specs/:id",
+        "Security Warning: Missing authentication on sensitive route POST /specs",
+        "Security Warning: Missing authentication on sensitive route PUT /specs/:id",
+        "Security Warning: Missing input validation on parameterized route /specs/:id",
+        "Security Warning: Missing authentication on sensitive route DELETE /specs/:id",
+        "Security Warning: Missing input validation on parameterized route /specs/:id",
+        "Security Warning: Missing input validation on parameterized route /specs/:id/latest",
+        "Security Warning: Missing input validation on parameterized route /file/raw/:filename",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'get_hello' (GET /hello) is defined in the spec for service 'DummyOpenapiSatService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

@@ -1,0 +1,213 @@
+{
+    "services": {
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\main.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "UtilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "MainService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\explorer\\main.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Parse_noteService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\plugins\\parse_note.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Local_z2rdfService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\local\\local_z2rdf.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ExampleQueriesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\explorer\\example-queries.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "ApiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\api.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_export",
+                    "method": "GET",
+                    "path": "/export",
+                    "middleware": [],
+                    "handler": "export_graph"
+                },
+                {
+                    "name": "get_backup",
+                    "method": "GET",
+                    "path": "/backup",
+                    "middleware": [],
+                    "handler": "backup_store"
+                },
+                {
+                    "name": "get_reload",
+                    "method": "GET",
+                    "path": "/reload",
+                    "middleware": [],
+                    "handler": "reload_store"
+                },
+                {
+                    "name": "get_optimize",
+                    "method": "GET",
+                    "path": "/optimize",
+                    "middleware": [],
+                    "handler": "optimize_store"
+                },
+                {
+                    "name": "get_libs",
+                    "method": "GET",
+                    "path": "/libs",
+                    "middleware": [],
+                    "handler": "get_libs"
+                },
+                {
+                    "name": "get_graphs",
+                    "method": "GET",
+                    "path": "/graphs",
+                    "middleware": [],
+                    "handler": "list_graphs"
+                },
+                {
+                    "name": "get_csv",
+                    "method": "GET",
+                    "path": "/csv",
+                    "middleware": [],
+                    "handler": "get_csv"
+                },
+                {
+                    "name": "get_znotes2rdf",
+                    "method": "GET",
+                    "path": "/znotes2rdf",
+                    "middleware": [],
+                    "handler": "znotes2rdf"
+                },
+                {
+                    "name": "get_rdf2znotes",
+                    "method": "GET",
+                    "path": "/rdf2znotes",
+                    "middleware": [],
+                    "handler": "rdf2znotes"
+                },
+                {
+                    "name": "get_parse_notes",
+                    "method": "GET",
+                    "path": "/parse_notes",
+                    "middleware": [],
+                    "handler": "parse_notes"
+                },
+                {
+                    "name": "get_logs",
+                    "method": "GET",
+                    "path": "/logs",
+                    "middleware": [],
+                    "handler": "logs_page"
+                },
+                {
+                    "name": "post_logs_clear",
+                    "method": "POST",
+                    "path": "/logs/clear",
+                    "middleware": [],
+                    "handler": "clear_log_file"
+                }
+            ]
+        },
+        "StoreService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\store.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "RdfService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\rdf.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ModelsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\models.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Rdf_znotesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\plugins\\rdf_znotes.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Pdf_annosService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\local\\better notes templates\\PDF_annos.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "LifespanService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\lifespan.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "SparnaturalService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\explorer\\sparnatural.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\plugins\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SchemaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\schema.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Logging_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\src\\zotero_rdf_server\\logging_config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "SparnaturalYasguiPluginsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ch-sander-zotero_rdf_server\\explorer\\sparnatural-yasgui-plugins.js",
+            "framework": "Express.js",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 20,
+        "total_routes": 12
+    }
+}

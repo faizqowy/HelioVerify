@@ -1,0 +1,43 @@
+{
+  "services": {
+    "SwaggerService": {
+      "routes": {
+        "registerUser": {
+          "method": "POST",
+          "path": "/register"
+        },
+        "loginUser": {
+          "method": "POST",
+          "path": "/login"
+        },
+        "getUser": {
+          "method": "GET",
+          "path": "/user/{id}"
+        }
+      }
+    },
+    "UserService": {
+      "routes": {
+        "fetchProfile": {
+          "method": "GET",
+          "path": "/profile/{id}"
+        }
+      }
+    }
+  },
+  "communications": [
+    {
+      "source": "SwaggerService",
+      "target": "UserService",
+      "type": "sync"
+    }
+  ],
+  "policies": {
+    "authRequired": ["registerUser", "loginUser"],
+    "timeout": [5000]
+  },
+  "properties": [
+    "noCircularDependencies",
+    "authOnSensitiveRoutes"
+  ]
+}

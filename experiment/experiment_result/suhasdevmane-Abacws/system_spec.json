@@ -1,0 +1,154 @@
+{
+    "services": {
+        "DevicesService": {
+            "routes": {
+                "get_devices": {
+                    "method": "GET",
+                    "path": "/devices"
+                },
+                "post_devices": {
+                    "method": "POST",
+                    "path": "/devices"
+                },
+                "get_devices_{deviceName}": {
+                    "method": "GET",
+                    "path": "/devices/{deviceName}"
+                },
+                "patch_devices_{deviceName}": {
+                    "method": "PATCH",
+                    "path": "/devices/{deviceName}"
+                },
+                "get_query": {
+                    "method": "GET",
+                    "path": "/query"
+                }
+            }
+        },
+        "DeviceDataService": {
+            "routes": {
+                "get_devices_{deviceName}_data": {
+                    "method": "GET",
+                    "path": "/devices/{deviceName}/data"
+                },
+                "put_devices_{deviceName}_data": {
+                    "method": "PUT",
+                    "path": "/devices/{deviceName}/data"
+                },
+                "get_query_data": {
+                    "method": "GET",
+                    "path": "/query/data"
+                }
+            }
+        },
+        "DeviceHistoryService": {
+            "routes": {
+                "get_devices_{deviceName}_history": {
+                    "method": "GET",
+                    "path": "/devices/{deviceName}/history"
+                },
+                "delete_devices_{deviceName}_history": {
+                    "method": "DELETE",
+                    "path": "/devices/{deviceName}/history"
+                },
+                "get_query_history": {
+                    "method": "GET",
+                    "path": "/query/history"
+                }
+            }
+        },
+        "TimeSeries(experimental)Service": {
+            "routes": {
+                "get_datasources": {
+                    "method": "GET",
+                    "path": "/datasources"
+                },
+                "post_datasources": {
+                    "method": "POST",
+                    "path": "/datasources"
+                },
+                "patch_datasources_{id}": {
+                    "method": "PATCH",
+                    "path": "/datasources/{id}"
+                },
+                "delete_datasources_{id}": {
+                    "method": "DELETE",
+                    "path": "/datasources/{id}"
+                },
+                "get_datasources_{id}_tables": {
+                    "method": "GET",
+                    "path": "/datasources/{id}/tables"
+                },
+                "get_datasources_{id}_columns": {
+                    "method": "GET",
+                    "path": "/datasources/{id}/columns"
+                },
+                "get_mappings": {
+                    "method": "GET",
+                    "path": "/mappings"
+                },
+                "post_mappings": {
+                    "method": "POST",
+                    "path": "/mappings"
+                },
+                "patch_mappings_{id}": {
+                    "method": "PATCH",
+                    "path": "/mappings/{id}"
+                },
+                "delete_mappings_{id}": {
+                    "method": "DELETE",
+                    "path": "/mappings/{id}"
+                },
+                "get_mappings_device_{deviceName}_timeseries": {
+                    "method": "GET",
+                    "path": "/mappings/device/{deviceName}/timeseries"
+                },
+                "get_latest": {
+                    "method": "GET",
+                    "path": "/latest"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "mongo",
+            "target": "api",
+            "type": "sync"
+        },
+        {
+            "source": "postgres",
+            "target": "api",
+            "type": "sync"
+        },
+        {
+            "source": "mysql",
+            "target": "api",
+            "type": "sync"
+        },
+        {
+            "source": "api",
+            "target": "visualiser",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_devices",
+            "patch_devices_{deviceName}",
+            "put_devices_{deviceName}_data",
+            "delete_devices_{deviceName}_history",
+            "post_datasources",
+            "patch_datasources_{id}",
+            "delete_datasources_{id}",
+            "post_mappings",
+            "patch_mappings_{id}",
+            "delete_mappings_{id}"
+        ]
+    },
+    "properties": [
+        "always (mongo -> eventually api)",
+        "always (postgres -> eventually api)",
+        "always (mysql -> eventually api)",
+        "always (api -> eventually visualiser)"
+    ]
+}

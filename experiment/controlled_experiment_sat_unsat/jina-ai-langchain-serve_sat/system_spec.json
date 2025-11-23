@@ -1,0 +1,25 @@
+{
+    "services": {
+        "DummyOpenapiSatService": {
+            "routes": {
+                "get_hello": {
+                    "method": "GET",
+                    "path": "/hello"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "jaeger",
+            "target": "otel-collector",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": [
+        "always (jaeger -> eventually otel-collector)"
+    ]
+}

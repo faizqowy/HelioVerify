@@ -1,0 +1,284 @@
+{
+    "services": {
+        "AuthenticationService": {
+            "routes": {
+                "register_api_v1_auth_register_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/register"
+                },
+                "login_api_v1_auth_login_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/login"
+                },
+                "logout_api_v1_auth_logout_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/logout"
+                },
+                "refresh_token_api_v1_auth_refresh_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/refresh"
+                },
+                "get_current_user_profile_api_v1_auth_me_get": {
+                    "method": "GET",
+                    "path": "/api/v1/auth/me"
+                },
+                "update_profile_api_v1_auth_profile_put": {
+                    "method": "PUT",
+                    "path": "/api/v1/auth/profile"
+                },
+                "change_password_api_v1_auth_change_password_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/change-password"
+                },
+                "assign_role_to_user_api_v1_auth_users__user_id__roles_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/users/{user_id}/roles"
+                },
+                "revoke_role_from_user_api_v1_auth_users__user_id__roles__role_name__delete": {
+                    "method": "DELETE",
+                    "path": "/api/v1/auth/users/{user_id}/roles/{role_name}"
+                },
+                "check_permission_api_v1_auth_permissions_check_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/permissions/check"
+                },
+                "get_user_permissions_api_v1_auth_permissions_get": {
+                    "method": "GET",
+                    "path": "/api/v1/auth/permissions"
+                },
+                "cleanup_expired_sessions_api_v1_auth_sessions_cleanup_post": {
+                    "method": "POST",
+                    "path": "/api/v1/auth/sessions/cleanup"
+                }
+            }
+        },
+        "BudgetManagementService": {
+            "routes": {
+                "get_budget_status_api_v1_budget_budget_status_get": {
+                    "method": "GET",
+                    "path": "/api/v1/budget/budget/status"
+                },
+                "manual_refill_api_v1_budget_budget_refill_post": {
+                    "method": "POST",
+                    "path": "/api/v1/budget/budget/refill"
+                },
+                "get_refill_history_api_v1_budget_budget_history_get": {
+                    "method": "GET",
+                    "path": "/api/v1/budget/budget/history"
+                },
+                "get_system_statistics_api_v1_budget_budget_system_stats_get": {
+                    "method": "GET",
+                    "path": "/api/v1/budget/budget/system-stats"
+                },
+                "restart_scheduler_api_v1_budget_budget_scheduler_restart_post": {
+                    "method": "POST",
+                    "path": "/api/v1/budget/budget/scheduler/restart"
+                },
+                "run_refill_now_api_v1_budget_budget_scheduler_run_now_post": {
+                    "method": "POST",
+                    "path": "/api/v1/budget/budget/scheduler/run-now"
+                },
+                "get_budget_config_api_v1_budget_budget_config_get": {
+                    "method": "GET",
+                    "path": "/api/v1/budget/budget/config"
+                },
+                "legacy_budget_status_api_v1_budget_budget_auth_budget_status_get": {
+                    "method": "GET",
+                    "path": "/api/v1/budget/budget/auth/budget/status"
+                },
+                "get_budget_metrics_api_v1_budget_budget_monitoring_budget_metrics_get": {
+                    "method": "GET",
+                    "path": "/api/v1/budget/budget/monitoring/budget/metrics"
+                }
+            }
+        },
+        "VkTeamsBotManagementService": {
+            "routes": {
+                "get_bot_status_api_v1_vk_teams_bot_vk_teams_bot_status_get": {
+                    "method": "GET",
+                    "path": "/api/v1/vk-teams/bot/vk-teams/bot/status"
+                },
+                "configure_bot_api_v1_vk_teams_bot_vk_teams_bot_configure_post": {
+                    "method": "POST",
+                    "path": "/api/v1/vk-teams/bot/vk-teams/bot/configure"
+                },
+                "start_bot_api_v1_vk_teams_bot_vk_teams_bot_start_post": {
+                    "method": "POST",
+                    "path": "/api/v1/vk-teams/bot/vk-teams/bot/start"
+                },
+                "stop_bot_api_v1_vk_teams_bot_vk_teams_bot_stop_post": {
+                    "method": "POST",
+                    "path": "/api/v1/vk-teams/bot/vk-teams/bot/stop"
+                },
+                "get_bot_stats_api_v1_vk_teams_bot_vk_teams_bot_stats_get": {
+                    "method": "GET",
+                    "path": "/api/v1/vk-teams/bot/vk-teams/bot/stats"
+                },
+                "bot_health_check_api_v1_vk_teams_bot_vk_teams_bot_health_get": {
+                    "method": "GET",
+                    "path": "/api/v1/vk-teams/bot/vk-teams/bot/health"
+                }
+            }
+        },
+        "VkTeamsWebhookService": {
+            "routes": {
+                "handle_webhook_event_api_v1_vk_teams_webhook_vk_teams_webhook_events_post": {
+                    "method": "POST",
+                    "path": "/api/v1/vk-teams/webhook/vk-teams/webhook/events"
+                },
+                "handle_message_event_api_v1_vk_teams_webhook_vk_teams_webhook_messages_post": {
+                    "method": "POST",
+                    "path": "/api/v1/vk-teams/webhook/vk-teams/webhook/messages"
+                },
+                "handle_callback_query_api_v1_vk_teams_webhook_vk_teams_webhook_callback_post": {
+                    "method": "POST",
+                    "path": "/api/v1/vk-teams/webhook/vk-teams/webhook/callback"
+                },
+                "webhook_health_check_api_v1_vk_teams_webhook_vk_teams_webhook_health_get": {
+                    "method": "GET",
+                    "path": "/api/v1/vk-teams/webhook/vk-teams/webhook/health"
+                },
+                "test_webhook_api_v1_vk_teams_webhook_vk_teams_webhook_test_post": {
+                    "method": "POST",
+                    "path": "/api/v1/vk-teams/webhook/vk-teams/webhook/test"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "postgres",
+            "target": "app",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "app",
+            "type": "sync"
+        },
+        {
+            "source": "qdrant",
+            "target": "app",
+            "type": "sync"
+        },
+        {
+            "source": "postgres",
+            "target": "adminer",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "redis-commander",
+            "type": "sync"
+        },
+        {
+            "source": "app",
+            "target": "frontend",
+            "type": "sync"
+        },
+        {
+            "source": "prometheus",
+            "target": "grafana",
+            "type": "sync"
+        },
+        {
+            "source": "e2e-postgres",
+            "target": "e2e-app",
+            "type": "sync"
+        },
+        {
+            "source": "e2e-qdrant",
+            "target": "e2e-app",
+            "type": "sync"
+        },
+        {
+            "source": "e2e-redis",
+            "target": "e2e-app",
+            "type": "sync"
+        },
+        {
+            "source": "e2e-app",
+            "target": "e2e-playwright",
+            "type": "sync"
+        },
+        {
+            "source": "load-postgres",
+            "target": "load-app",
+            "type": "sync"
+        },
+        {
+            "source": "load-redis",
+            "target": "load-app",
+            "type": "sync"
+        },
+        {
+            "source": "load-app",
+            "target": "load-nginx",
+            "type": "sync"
+        },
+        {
+            "source": "load-app",
+            "target": "locust",
+            "type": "sync"
+        },
+        {
+            "source": "postgres",
+            "target": "bootstrap",
+            "type": "sync"
+        },
+        {
+            "source": "qdrant",
+            "target": "bootstrap",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "bootstrap",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "register_api_v1_auth_register_post",
+            "login_api_v1_auth_login_post",
+            "logout_api_v1_auth_logout_post",
+            "refresh_token_api_v1_auth_refresh_post",
+            "update_profile_api_v1_auth_profile_put",
+            "change_password_api_v1_auth_change_password_post",
+            "assign_role_to_user_api_v1_auth_users__user_id__roles_post",
+            "revoke_role_from_user_api_v1_auth_users__user_id__roles__role_name__delete",
+            "check_permission_api_v1_auth_permissions_check_post",
+            "cleanup_expired_sessions_api_v1_auth_sessions_cleanup_post",
+            "manual_refill_api_v1_budget_budget_refill_post",
+            "restart_scheduler_api_v1_budget_budget_scheduler_restart_post",
+            "run_refill_now_api_v1_budget_budget_scheduler_run_now_post",
+            "configure_bot_api_v1_vk_teams_bot_vk_teams_bot_configure_post",
+            "start_bot_api_v1_vk_teams_bot_vk_teams_bot_start_post",
+            "stop_bot_api_v1_vk_teams_bot_vk_teams_bot_stop_post",
+            "handle_webhook_event_api_v1_vk_teams_webhook_vk_teams_webhook_events_post",
+            "handle_message_event_api_v1_vk_teams_webhook_vk_teams_webhook_messages_post",
+            "handle_callback_query_api_v1_vk_teams_webhook_vk_teams_webhook_callback_post",
+            "test_webhook_api_v1_vk_teams_webhook_vk_teams_webhook_test_post"
+        ]
+    },
+    "properties": [
+        "always (postgres -> eventually app)",
+        "always (redis -> eventually app)",
+        "always (qdrant -> eventually app)",
+        "always (postgres -> eventually adminer)",
+        "always (redis -> eventually redis-commander)",
+        "always (app -> eventually frontend)",
+        "always (prometheus -> eventually grafana)",
+        "always (e2e-postgres -> eventually e2e-app)",
+        "always (e2e-qdrant -> eventually e2e-app)",
+        "always (e2e-redis -> eventually e2e-app)",
+        "always (e2e-app -> eventually e2e-playwright)",
+        "always (load-postgres -> eventually load-app)",
+        "always (load-redis -> eventually load-app)",
+        "always (load-app -> eventually load-nginx)",
+        "always (load-app -> eventually locust)",
+        "always (postgres -> eventually bootstrap)",
+        "always (qdrant -> eventually bootstrap)",
+        "always (redis -> eventually bootstrap)"
+    ]
+}

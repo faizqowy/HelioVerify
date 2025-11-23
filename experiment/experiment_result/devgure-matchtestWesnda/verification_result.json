@@ -1,0 +1,23 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'OpenapiService_post_auth_login', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing authentication on sensitive route POST /verify-face",
+        "Performance Warning: Long synchronous call chain detected: mongo -> backend -> admin -> nginx",
+        "Performance Warning: Long synchronous call chain detected: mongo -> backend -> web -> nginx",
+        "Performance Warning: Long synchronous call chain detected: redis -> ai-service -> backend -> admin -> nginx",
+        "Performance Warning: Long synchronous call chain detected: redis -> ai-service -> backend -> mobile",
+        "Performance Warning: Long synchronous call chain detected: redis -> ai-service -> backend -> web -> nginx",
+        "Performance Warning: Long synchronous call chain detected: redis -> backend -> admin -> nginx",
+        "Performance Warning: Long synchronous call chain detected: redis -> backend -> web -> nginx",
+        "Performance Warning: Long synchronous call chain detected: ai-service -> backend -> admin -> nginx",
+        "Performance Warning: Long synchronous call chain detected: ai-service -> backend -> web -> nginx",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'post_auth_login' (POST /auth/login) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

@@ -1,0 +1,144 @@
+{
+    "services": {
+        "Uploaded_fileService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\uploaded_file.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Api_loggerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\util\\api_logger.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Object_detection_haarcascadeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\controller\\object_detection_haarcascade.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AppService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_apiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\test_api.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Img_fileService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\model\\img_file.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Rest_apiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\rest_api.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Cfg_fileService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\model\\cfg_file.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Object_detection_interfaceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\controller\\object_detection_interface.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Perf_loggerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\util\\perf_logger.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Blueprint_objectdetectionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\blueprint_objectdetection.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "post_image",
+                    "method": "POST",
+                    "path": "/image",
+                    "middleware": [
+                        "log"
+                    ],
+                    "handler": "upload_image"
+                },
+                {
+                    "name": "get_image_id",
+                    "method": "GET",
+                    "path": "/image/<id>",
+                    "middleware": [
+                        "log"
+                    ],
+                    "handler": "download_image"
+                },
+                {
+                    "name": "delete_image_id",
+                    "method": "DELETE",
+                    "path": "/image/<id>",
+                    "middleware": [
+                        "log"
+                    ],
+                    "handler": "delete_image"
+                },
+                {
+                    "name": "get_image_id_processed",
+                    "method": "GET",
+                    "path": "/image/<id>/processed",
+                    "middleware": [
+                        "log"
+                    ],
+                    "handler": "download_image_processed"
+                },
+                {
+                    "name": "delete_image_id_processed",
+                    "method": "DELETE",
+                    "path": "/image/<id>/processed",
+                    "middleware": [
+                        "log"
+                    ],
+                    "handler": "delete_image_processed"
+                }
+            ]
+        },
+        "Api_exceptionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\object_detection\\util\\api_exception.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "TestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\test.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "WsgiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\wsgi.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Rest_api_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\richmondu-toy_application\\restapi\\src\\rest_api_config.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 15,
+        "total_routes": 5
+    }
+}

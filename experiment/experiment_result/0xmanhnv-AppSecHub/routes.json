@@ -1,0 +1,524 @@
+{
+    "services": {
+        "LoggerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\pkg\\logger\\logger.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Jwt_serviceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\security\\jwt_service.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RolesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\roles.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ValidateService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\validate.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Validation_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\validation\\validation_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Smtp_emailService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\notify\\email\\smtp_email.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Refresh_tokensService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\ports\\refresh_tokens.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "User_handlerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\handler\\user_handler.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "LoaderService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\config\\loader.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AdminService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\router\\admin.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "LoaderService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\pkg\\rbac\\loader.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "User_handler_external_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\handler\\user_handler_external_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "EntityService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\domain\\user\\entity.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SmsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\ports\\sms.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Change_passwordService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\change_password.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Get_meService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\get_me.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RouteService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\route.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "User_handler_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\handler\\user_handler_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ValidationService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\validation\\validation.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ApperrService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\apperr\\apperr.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Mapper_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\response\\mapper_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Login_oidcService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\login_oidc.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RatelimitService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\ratelimit.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Request_idService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\request_id.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "LocaleService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\locale.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "BootstrapService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\cmd\\api\\bootstrap.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Create_userService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\create_user.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SeedService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\cmd\\api\\seed.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "User_repositoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\storage\\postgres\\user_repository.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MigratorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\db\\migrator.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "LoggerService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\logger.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RouterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\router\\router.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Login_user_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\login_user_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Redis_refresh_store_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\tests\\integration\\redis_refresh_store_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "KeysService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\validation\\keys.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\config\\config.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MessagesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\validation\\messages.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RefreshService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\refresh.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Entra_handlerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\handler\\entra_handler.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Bcrypt_costService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\security\\bcrypt_cost.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Validator_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\pkg\\validator\\validator_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Security_headersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\security_headers.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Route_with_healthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\route_with_health.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AuthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\router\\auth.go",
+            "framework": "Go",
+            "routes": [
+                {
+                    "name": "post_refresh",
+                    "method": "POST",
+                    "path": "/refresh",
+                    "middleware": [],
+                    "handler": "userHandler.Refresh"
+                },
+                {
+                    "name": "post_logout",
+                    "method": "POST",
+                    "path": "/logout",
+                    "middleware": [],
+                    "handler": "userHandler.Logout"
+                },
+                {
+                    "name": "get_entra_login",
+                    "method": "GET",
+                    "path": "/entra/login",
+                    "middleware": [],
+                    "handler": "eh.Login"
+                },
+                {
+                    "name": "get_entra_callback",
+                    "method": "GET",
+                    "path": "/entra/callback",
+                    "middleware": [],
+                    "handler": "eh.Callback"
+                },
+                {
+                    "name": "get_me",
+                    "method": "GET",
+                    "path": "/me",
+                    "middleware": [],
+                    "handler": "userHandler.GetMe"
+                }
+            ]
+        },
+        "Get_me_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\get_me_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "SpecService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\apidocs\\spec.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "StorageService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\ports\\storage.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HasherService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\hasher.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HealthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\db\\health.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Repo_user_pg_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\tests\\integration\\repo_user_pg_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Bcrypt_hasherService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\security\\bcrypt_hasher.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Twilio_smsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\notify\\sms\\twilio_sms.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RepositoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\domain\\user\\repository.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AggregatorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\aggregator.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HandlerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\apidocs\\handler.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "HealthService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\router\\health.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Value_object_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\domain\\user\\value_object_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "PolicyService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\pkg\\rbac\\policy.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ErrorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\domain\\user\\errors.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Login_userService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\login_user.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "EmailService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\ports\\email.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Value_objectService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\domain\\user\\value_object.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Redis_refresh_storeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\auth\\redis_refresh_store.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ConstructorsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\usecase\\userusecase\\constructors.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ResponseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\response\\response.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "CodesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\response\\codes.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "User_dtoService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\dto\\user_dto.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\cmd\\api\\main.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "I18nService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\pkg\\i18n\\i18n.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "RecoveryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\recovery.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "State_storeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\oauth\\state_store.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ValidatorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\pkg\\validator\\validator.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ServiceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\domain\\user\\service.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "ConnectionService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\storage\\postgres\\connection.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Token_issuerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\application\\ports\\token_issuer.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "MapperService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\response\\mapper.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "DsnService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\db\\dsn.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Package_stub_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\tests\\integration\\package_stub_test.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "AuthService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\interfaces\\http\\middleware\\auth.go",
+            "framework": "Go",
+            "routes": []
+        },
+        "Redis_limiterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\0xmanhnv-AppSecHub\\internal\\infras\\ratelimit\\redis_limiter.go",
+            "framework": "Go",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 80,
+        "total_routes": 5
+    }
+}

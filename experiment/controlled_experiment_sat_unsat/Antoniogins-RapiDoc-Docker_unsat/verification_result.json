@@ -1,0 +1,21 @@
+{
+    "is_satisfiable": false,
+    "errors": [
+        "Policy Violation: The route 'DummyOpenapiUnsatService_post_goodbye', which requires authentication, is not implemented."
+    ],
+    "warnings": [
+        "Security Warning: Missing input validation on parameterized route /specs/:id",
+        "Security Warning: Missing authentication on sensitive route POST /specs",
+        "Security Warning: Missing authentication on sensitive route PUT /specs/:id",
+        "Security Warning: Missing input validation on parameterized route /specs/:id",
+        "Security Warning: Missing authentication on sensitive route DELETE /specs/:id",
+        "Security Warning: Missing input validation on parameterized route /specs/:id",
+        "Security Warning: Missing input validation on parameterized route /specs/:id/latest",
+        "Security Warning: Missing input validation on parameterized route /file/raw/:filename",
+        "Performance Warning: No global timeout policies defined, which could lead to hanging requests."
+    ],
+    "suggestions": [
+        "Missing Implementation: Route 'post_goodbye' (POST /goodbye) is defined in the spec for service 'DummyOpenapiUnsatService' but is not found in routes.json. Consider implementing it."
+    ],
+    "model": {}
+}

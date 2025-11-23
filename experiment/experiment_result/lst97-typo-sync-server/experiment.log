@@ -1,0 +1,54 @@
+--- [START] Processing: lst97-typo-sync-server ---
+[FINDING FILES]
+  - Docker: docker-compose.dev-only.yml
+  - OpenAPI: ['api\\docs\\openapi.yaml']
+  - Routes: 9 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 9 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 4 routes from 9 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\lst97-typo-sync-server\routes.json
+
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 4 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\lst97-typo-sync-server\api\docs\openapi.yaml
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\lst97-typo-sync-server\system_spec.json
+   Parsed 1 services and 4 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: Authentication is required for route 'OpenapiService_analyzeAudio' but is not implemented in its middleware.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'getResults' (GET /results/{taskId}) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'streamResults' (GET /stream/{taskId}) is defined in the spec for service 'OpenapiService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /analyze
+  - Security Warning: Missing input validation on parameterized route /stream/{task_id}
+  - Security Warning: Missing input validation on parameterized route /results/{task_id}
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\lst97-typo-sync-server\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: lst97-typo-sync-server ---

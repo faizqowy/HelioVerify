@@ -1,0 +1,14 @@
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\watermarking\registry.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\hashing\sha256\sha256.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\watermarking\basic\basic.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\hashing\registry.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\api\handlers.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\api\router.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\hashing\interfaces.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\models\models.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\watermarking\interfaces.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\cmd\mediaguard-api\main.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\database\postgres.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\api\utils.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\hashing\vt\vt.go
+E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\videntifier-C2PA\internal\config\config.go

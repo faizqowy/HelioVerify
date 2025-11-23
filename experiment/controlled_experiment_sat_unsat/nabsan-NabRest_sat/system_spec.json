@@ -1,0 +1,31 @@
+{
+    "services": {
+        "DummyOpenapiSatService": {
+            "routes": {
+                "get_hello": {
+                    "method": "GET",
+                    "path": "/hello"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "postgres",
+            "target": "api",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "api",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": []
+    },
+    "properties": [
+        "always (postgres -> eventually api)",
+        "always (redis -> eventually api)"
+    ]
+}

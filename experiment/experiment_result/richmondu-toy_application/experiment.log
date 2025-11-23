@@ -1,0 +1,60 @@
+--- [START] Processing: richmondu-toy_application ---
+[FINDING FILES]
+  - Docker: docker-compose.yml
+  - OpenAPI: ['swagger_openapi.yaml', 'swagger_openapi.json']
+  - Routes: 15 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 15 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 5 routes from 15 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\richmondu-toy_application\routes.json
+
+E:\Kuliahan\skripsi\HelioVerify\experiment\..\tools\parser\routes_parser.py:12: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  if isinstance(node, ast.Str):
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 5 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\richmondu-toy_application\swagger_openapi.yaml
+ Parsed 5 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\richmondu-toy_application\swagger_openapi.json
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\richmondu-toy_application\system_spec.json
+   Parsed 1 services and 5 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'SwaggerOpenapiService_post_objectdetection_image', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'post_objectdetection_image' (POST /objectdetection/image) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_objectdetection_image_{id}' (GET /objectdetection/image/{id}) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'delete_objectdetection_image_{id}' (DELETE /objectdetection/image/{id}) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'get_objectdetection_image_{id}_processed' (GET /objectdetection/image/{id}/processed) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'delete_objectdetection_image_{id}_processed' (DELETE /objectdetection/image/{id}/processed) is defined in the spec for service 'SwaggerOpenapiService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST /image
+  - Security Warning: Missing authentication on sensitive route DELETE /image/<id>
+  - Security Warning: Missing authentication on sensitive route DELETE /image/<id>/processed
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\richmondu-toy_application\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: richmondu-toy_application ---

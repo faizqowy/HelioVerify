@@ -1,0 +1,63 @@
+--- [START] Processing: garysng-comfyless ---
+[FINDING FILES]
+  - Docker: deploy\docker-compose.yml
+  - OpenAPI: ['docs\\openapi.json', 'docs\\openapi.yaml']
+  - Routes: 16 source files found.
+
+[STEP 1] Writing file list to route_files.txt...
+SUCCESS: Wrote 16 paths.
+
+[STEP 1b] Running routes_parser.py...
+Parsed 10 routes from 16 service(s).
+   Output saved to: E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\garysng-comfyless\routes.json
+
+
+SUCCESS: routes.json dibuat.
+
+[STEP 2] Running main_parser.py...
+ Parsed 10 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\garysng-comfyless\docs\openapi.json
+ Parsed 10 routes from E:\Kuliahan\skripsi\HelioVerify\data\cloned_repos\garysng-comfyless\docs\openapi.yaml
+
+ Specification successfully written to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\garysng-comfyless\system_spec.json
+   Parsed 4 services and 10 total routes.
+
+
+SUCCESS: system_spec.json dibuat.
+
+[STEP 3] Running main_solver.py...
+
+==================================================
+      HelioVerify Verification Report
+==================================================
+
+[STATUS] UNSATISFIABLE (X)
+  The implemented architecture VIOLATES the formal policies or is architecturally unsound.
+
+--- ERRORS (Must Fix) ---
+  - Policy Violation: The route 'TasksService_submitTask', which requires authentication, is not implemented.
+
+--- SUGGESTIONS (To match spec) ---
+  - Missing Implementation: Route 'submitTask' (POST /api/v1/tasks) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'listTasks' (GET /api/v1/tasks) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'getTask' (GET /api/v1/tasks/{id}) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'cancelTask' (DELETE /api/v1/tasks/{id}) is defined in the spec for service 'TasksService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'listWorkers' (GET /api/v1/workers) is defined in the spec for service 'WorkersService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'getWorker' (GET /api/v1/workers/{id}) is defined in the spec for service 'WorkersService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'getWorkerMetrics' (GET /api/v1/workers/metrics) is defined in the spec for service 'WorkersService' but is not found in routes.json. Consider implementing it.
+  - Missing Implementation: Route 'getQueueMetrics' (GET /api/v1/queue/metrics) is defined in the spec for service 'QueueService' but is not found in routes.json. Consider implementing it.
+
+--- WARNINGS (Best Practices) ---
+  - Security Warning: Missing authentication on sensitive route POST 
+  - Security Warning: Missing input validation on parameterized route /:id
+  - Security Warning: Missing authentication on sensitive route DELETE /:id
+  - Security Warning: Missing input validation on parameterized route /:id
+  - Security Warning: Missing input validation on parameterized route /:id
+  - Performance Warning: No global timeout policies defined, which could lead to hanging requests.
+
+ Full JSON report saved to E:\Kuliahan\skripsi\HelioVerify\experiment\experiment_result\garysng-comfyless\verification_result.json
+
+
+
+SUCCESS: verification_result.json dibuat.
+
+--- [END] Processing: garysng-comfyless ---

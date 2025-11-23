@@ -1,0 +1,57 @@
+{
+    "services": {
+        "DummyOpenapiUnsatService": {
+            "routes": {
+                "post_goodbye": {
+                    "method": "POST",
+                    "path": "/goodbye"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "redis",
+            "target": "api",
+            "type": "sync"
+        },
+        {
+            "source": "api",
+            "target": "gradio",
+            "type": "sync"
+        },
+        {
+            "source": "api",
+            "target": "nginx",
+            "type": "sync"
+        },
+        {
+            "source": "gradio",
+            "target": "nginx",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "celery-worker",
+            "type": "sync"
+        },
+        {
+            "source": "celery-worker",
+            "target": "celery-flower",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_goodbye"
+        ]
+    },
+    "properties": [
+        "always (redis -> eventually api)",
+        "always (api -> eventually gradio)",
+        "always (api -> eventually nginx)",
+        "always (gradio -> eventually nginx)",
+        "always (redis -> eventually celery-worker)",
+        "always (celery-worker -> eventually celery-flower)"
+    ]
+}

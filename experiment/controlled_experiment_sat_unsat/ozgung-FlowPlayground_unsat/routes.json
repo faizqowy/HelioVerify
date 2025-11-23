@@ -1,0 +1,290 @@
+{
+    "services": {
+        "Fal_aiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\services\\fal_ai.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\utils\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "InterfaceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\gradio_app\\interface.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\core\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\models\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_mainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\tests\\test_main.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "ImageService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\api\\v1\\endpoints\\image.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_enhance",
+                    "method": "POST",
+                    "path": "/enhance",
+                    "middleware": [],
+                    "handler": "enhance_image"
+                },
+                {
+                    "name": "post_style_transfer",
+                    "method": "POST",
+                    "path": "/style-transfer",
+                    "middleware": [],
+                    "handler": "style_transfer"
+                },
+                {
+                    "name": "post_generate",
+                    "method": "POST",
+                    "path": "/generate",
+                    "middleware": [],
+                    "handler": "generate_image"
+                },
+                {
+                    "name": "post_batch",
+                    "method": "POST",
+                    "path": "/batch",
+                    "middleware": [],
+                    "handler": "batch_process"
+                },
+                {
+                    "name": "get_job_job_id",
+                    "method": "GET",
+                    "path": "/job/{job_id}",
+                    "middleware": [],
+                    "handler": "get_job_status"
+                }
+            ]
+        },
+        "SecurityService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\core\\security.py",
+            "framework": "FastAPI",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\api\\v1\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\tests\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\services\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\api\\v1\\endpoints\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Media_processorService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\services\\media_processor.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\gradio_app\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ApiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\api\\v1\\api.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_capabilities",
+                    "method": "GET",
+                    "path": "/capabilities",
+                    "middleware": [],
+                    "handler": "get_capabilities"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "api_info"
+                }
+            ]
+        },
+        "HealthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\api\\v1\\endpoints\\health.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                },
+                {
+                    "name": "get_health_detailed",
+                    "method": "GET",
+                    "path": "/health/detailed",
+                    "middleware": [],
+                    "handler": "detailed_health_check"
+                },
+                {
+                    "name": "get_health_readiness",
+                    "method": "GET",
+                    "path": "/health/readiness",
+                    "middleware": [],
+                    "handler": "readiness_check"
+                },
+                {
+                    "name": "get_health_liveness",
+                    "method": "GET",
+                    "path": "/health/liveness",
+                    "middleware": [],
+                    "handler": "liveness_check"
+                }
+            ]
+        },
+        "__init__Service9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\api\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "RequestsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\models\\requests.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "VideoService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\api\\v1\\endpoints\\video.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "post_process",
+                    "method": "POST",
+                    "path": "/process",
+                    "middleware": [],
+                    "handler": "process_video"
+                },
+                {
+                    "name": "post_enhance",
+                    "method": "POST",
+                    "path": "/enhance",
+                    "middleware": [],
+                    "handler": "enhance_video"
+                },
+                {
+                    "name": "post_stabilize",
+                    "method": "POST",
+                    "path": "/stabilize",
+                    "middleware": [],
+                    "handler": "stabilize_video"
+                },
+                {
+                    "name": "get_job_job_id",
+                    "method": "GET",
+                    "path": "/job/{job_id}",
+                    "middleware": [],
+                    "handler": "get_video_job_status"
+                },
+                {
+                    "name": "post_style_transfer",
+                    "method": "POST",
+                    "path": "/style-transfer",
+                    "middleware": [],
+                    "handler": "video_style_transfer"
+                },
+                {
+                    "name": "get_formats",
+                    "method": "GET",
+                    "path": "/formats",
+                    "middleware": [],
+                    "handler": "get_supported_formats"
+                }
+            ]
+        },
+        "MainService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\main.py",
+            "framework": "FastAPI",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "root"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health"
+                }
+            ]
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\core\\config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ResponsesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\models\\responses.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "File_handlerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\ozgung-FlowPlayground\\app\\utils\\file_handler.py",
+            "framework": "FastAPI",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 24,
+        "total_routes": 19
+    }
+}

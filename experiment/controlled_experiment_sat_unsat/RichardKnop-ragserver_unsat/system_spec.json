@@ -1,0 +1,39 @@
+{
+    "services": {
+        "DummyOpenapiUnsatService": {
+            "routes": {
+                "post_goodbye": {
+                    "method": "POST",
+                    "path": "/goodbye"
+                }
+            }
+        }
+    },
+    "communications": [
+        {
+            "source": "db",
+            "target": "ragserver",
+            "type": "sync"
+        },
+        {
+            "source": "redis",
+            "target": "ragserver",
+            "type": "sync"
+        },
+        {
+            "source": "pdf-document-layout-analysis",
+            "target": "ragserver",
+            "type": "sync"
+        }
+    ],
+    "policies": {
+        "authRequired": [
+            "post_goodbye"
+        ]
+    },
+    "properties": [
+        "always (db -> eventually ragserver)",
+        "always (redis -> eventually ragserver)",
+        "always (pdf-document-layout-analysis -> eventually ragserver)"
+    ]
+}

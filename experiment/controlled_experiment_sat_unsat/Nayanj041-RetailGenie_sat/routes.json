@@ -1,0 +1,2125 @@
+{
+    "services": {
+        "Auth_demoService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\auth_demo.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Collection_managerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\collection_manager.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_performanceService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\monitoring\\test_performance.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ai_assistant_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\ai_assistant_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Check_render_deploymentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\check_render_deployment.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Pdf_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\utils\\pdf_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "V1_simpleService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\api_versions\\v1_simple.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_info",
+                    "method": "GET",
+                    "path": "/info",
+                    "middleware": [],
+                    "handler": "api_info"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "api_health"
+                }
+            ]
+        },
+        "ConftestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\conftest.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Simple_flask_testService": {
+            "port": 5000,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\simple_flask_test.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_test",
+                    "method": "GET",
+                    "path": "/test",
+                    "middleware": [],
+                    "handler": "test"
+                }
+            ]
+        },
+        "Check_databaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\check_database.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ApiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\utils\\api.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Test_simple_integrationService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\integration\\test_simple_integration.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Inventory_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\inventory_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "post_forecast",
+                    "method": "POST",
+                    "path": "/forecast",
+                    "middleware": [],
+                    "handler": "forecast_demand"
+                },
+                {
+                    "name": "post_optimization",
+                    "method": "POST",
+                    "path": "/optimization",
+                    "middleware": [],
+                    "handler": "optimize_inventory"
+                },
+                {
+                    "name": "get_stock_alerts",
+                    "method": "GET",
+                    "path": "/stock-alerts",
+                    "middleware": [],
+                    "handler": "get_stock_alerts"
+                },
+                {
+                    "name": "get_geo_insights",
+                    "method": "GET",
+                    "path": "/geo-insights",
+                    "middleware": [],
+                    "handler": "get_geo_insights"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "get_inventory"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "add_inventory_item"
+                }
+            ]
+        },
+        "Test_firebase_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\test_firebase_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "NavbarService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\components\\Navbar.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Ai_engineService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\ai_engine.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AddproductService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\AddProduct.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Simple_initService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\simple_init.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service3": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "WsgiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\wsgi.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "root"
+                },
+                {
+                    "name": "get_status",
+                    "method": "GET",
+                    "path": "/status",
+                    "middleware": [],
+                    "handler": "simple_status"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                },
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "api_health_check"
+                },
+                {
+                    "name": "get_api_info",
+                    "method": "GET",
+                    "path": "/api/info",
+                    "middleware": [],
+                    "handler": "api_info"
+                },
+                {
+                    "name": "get_api_v1_routes",
+                    "method": "GET",
+                    "path": "/api/v1/routes",
+                    "middleware": [],
+                    "handler": "list_all_routes"
+                },
+                {
+                    "name": "post_api_v1_auth_test_token",
+                    "method": "POST",
+                    "path": "/api/v1/auth/test-token",
+                    "middleware": [],
+                    "handler": "get_test_token"
+                },
+                {
+                    "name": "post_api_v1_seed_demo_user",
+                    "method": "POST",
+                    "path": "/api/v1/seed-demo-user",
+                    "middleware": [],
+                    "handler": "seed_demo_user"
+                },
+                {
+                    "name": "get_api_v1_seed_demo_user",
+                    "method": "GET",
+                    "path": "/api/v1/seed-demo-user",
+                    "middleware": [],
+                    "handler": "seed_demo_user"
+                },
+                {
+                    "name": "get_api_v1_cors_debug",
+                    "method": "GET",
+                    "path": "/api/v1/cors-debug",
+                    "middleware": [],
+                    "handler": "cors_debug"
+                },
+                {
+                    "name": "post_api_v1_cors_debug",
+                    "method": "POST",
+                    "path": "/api/v1/cors-debug",
+                    "middleware": [],
+                    "handler": "cors_debug"
+                },
+                {
+                    "name": "options_api_v1_cors_debug",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/cors-debug",
+                    "middleware": [],
+                    "handler": "cors_debug"
+                },
+                {
+                    "name": "options_api_v1_path_path",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/<path:path>",
+                    "middleware": [],
+                    "handler": "handle_options"
+                },
+                {
+                    "name": "options_api_path_path",
+                    "method": "OPTIONS",
+                    "path": "/api/<path:path>",
+                    "middleware": [],
+                    "handler": "handle_options"
+                },
+                {
+                    "name": "options_path_path",
+                    "method": "OPTIONS",
+                    "path": "/<path:path>",
+                    "middleware": [],
+                    "handler": "handle_options"
+                },
+                {
+                    "name": "get_api_v1_cart",
+                    "method": "GET",
+                    "path": "/api/v1/cart",
+                    "middleware": [],
+                    "handler": "handle_cart"
+                },
+                {
+                    "name": "post_api_v1_cart",
+                    "method": "POST",
+                    "path": "/api/v1/cart",
+                    "middleware": [],
+                    "handler": "handle_cart"
+                },
+                {
+                    "name": "options_api_v1_cart",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/cart",
+                    "middleware": [],
+                    "handler": "handle_cart"
+                },
+                {
+                    "name": "get_api_v1_wishlist",
+                    "method": "GET",
+                    "path": "/api/v1/wishlist",
+                    "middleware": [],
+                    "handler": "handle_wishlist"
+                },
+                {
+                    "name": "post_api_v1_wishlist",
+                    "method": "POST",
+                    "path": "/api/v1/wishlist",
+                    "middleware": [],
+                    "handler": "handle_wishlist"
+                },
+                {
+                    "name": "options_api_v1_wishlist",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/wishlist",
+                    "middleware": [],
+                    "handler": "handle_wishlist"
+                },
+                {
+                    "name": "post_api_v1_cart_add",
+                    "method": "POST",
+                    "path": "/api/v1/cart/add",
+                    "middleware": [],
+                    "handler": "add_to_cart"
+                },
+                {
+                    "name": "options_api_v1_cart_add",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/cart/add",
+                    "middleware": [],
+                    "handler": "add_to_cart"
+                },
+                {
+                    "name": "post_api_v1_wishlist_add",
+                    "method": "POST",
+                    "path": "/api/v1/wishlist/add",
+                    "middleware": [],
+                    "handler": "add_to_wishlist"
+                },
+                {
+                    "name": "options_api_v1_wishlist_add",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/wishlist/add",
+                    "middleware": [],
+                    "handler": "add_to_wishlist"
+                },
+                {
+                    "name": "get_profile",
+                    "method": "GET",
+                    "path": "/profile",
+                    "middleware": [],
+                    "handler": "get_profile"
+                },
+                {
+                    "name": "options_profile",
+                    "method": "OPTIONS",
+                    "path": "/profile",
+                    "middleware": [],
+                    "handler": "get_profile"
+                },
+                {
+                    "name": "get_profile_preferences",
+                    "method": "GET",
+                    "path": "/profile/preferences",
+                    "middleware": [],
+                    "handler": "handle_profile_preferences"
+                },
+                {
+                    "name": "post_profile_preferences",
+                    "method": "POST",
+                    "path": "/profile/preferences",
+                    "middleware": [],
+                    "handler": "handle_profile_preferences"
+                },
+                {
+                    "name": "put_profile_preferences",
+                    "method": "PUT",
+                    "path": "/profile/preferences",
+                    "middleware": [],
+                    "handler": "handle_profile_preferences"
+                },
+                {
+                    "name": "options_profile_preferences",
+                    "method": "OPTIONS",
+                    "path": "/profile/preferences",
+                    "middleware": [],
+                    "handler": "handle_profile_preferences"
+                },
+                {
+                    "name": "get_shopping",
+                    "method": "GET",
+                    "path": "/shopping",
+                    "middleware": [],
+                    "handler": "shopping_page"
+                },
+                {
+                    "name": "options_shopping",
+                    "method": "OPTIONS",
+                    "path": "/shopping",
+                    "middleware": [],
+                    "handler": "shopping_page"
+                }
+            ]
+        },
+        "Register_backupService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Register_backup.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "V2_add_user_preferencesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\database\\migrations\\v2_add_user_preferences.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "TestAuthService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\test-auth.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Auth_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\auth_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "post_register",
+                    "method": "POST",
+                    "path": "/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "post_login",
+                    "method": "POST",
+                    "path": "/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "post_logout",
+                    "method": "POST",
+                    "path": "/logout",
+                    "middleware": [],
+                    "handler": "logout"
+                },
+                {
+                    "name": "get_profile",
+                    "method": "GET",
+                    "path": "/profile",
+                    "middleware": [],
+                    "handler": "get_profile"
+                },
+                {
+                    "name": "put_profile",
+                    "method": "PUT",
+                    "path": "/profile",
+                    "middleware": [],
+                    "handler": "update_profile"
+                }
+            ]
+        },
+        "Pricing_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\pricing_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Websocket_appService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\websocket_app.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "home"
+                },
+                {
+                    "name": "get_ws_stats",
+                    "method": "GET",
+                    "path": "/ws-stats",
+                    "middleware": [],
+                    "handler": "websocket_stats"
+                },
+                {
+                    "name": "post_broadcast_room_name",
+                    "method": "POST",
+                    "path": "/broadcast/<room_name>",
+                    "middleware": [],
+                    "handler": "broadcast_message"
+                }
+            ]
+        },
+        "Test_app_completeService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_app_complete.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_integrationService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\test_integration.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Swagger_docsService": {
+            "port": 5002,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\monitoring\\swagger_docs.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "AnalyticsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Analytics.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Auth_appService": {
+            "port": 5000,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\auth_app.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "root"
+                },
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health"
+                },
+                {
+                    "name": "post_api_v1_auth_register",
+                    "method": "POST",
+                    "path": "/api/v1/auth/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "post_api_v1_auth_login",
+                    "method": "POST",
+                    "path": "/api/v1/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                }
+            ]
+        },
+        "LocustfileService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\monitoring\\locustfile.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Email_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\utils\\email_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_corsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_cors.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_appService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\test_app.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Init_databaseService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\database\\init_database.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service4": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\ml_models\\pricing_engine\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Sentiment_modelService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\ml_models\\sentiment_analysis\\sentiment_model.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "RegisterService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Register.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Deployment_readiness_checkService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\deployment_readiness_check.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "InventoryService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Inventory.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Firebase_utilsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\utils\\firebase_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Cart_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\cart_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "get_cart"
+                },
+                {
+                    "name": "post_add",
+                    "method": "POST",
+                    "path": "/add",
+                    "middleware": [],
+                    "handler": "add_to_cart"
+                },
+                {
+                    "name": "delete_remove_item_id",
+                    "method": "DELETE",
+                    "path": "/remove/<item_id>",
+                    "middleware": [],
+                    "handler": "remove_from_cart"
+                },
+                {
+                    "name": "delete_clear",
+                    "method": "DELETE",
+                    "path": "/clear",
+                    "middleware": [],
+                    "handler": "clear_cart"
+                }
+            ]
+        },
+        "Pricing_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\pricing_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "post_optimize",
+                    "method": "POST",
+                    "path": "/optimize",
+                    "middleware": [],
+                    "handler": "optimize_pricing"
+                },
+                {
+                    "name": "get_competitor_analysis",
+                    "method": "GET",
+                    "path": "/competitor-analysis",
+                    "middleware": [],
+                    "handler": "get_competitor_analysis"
+                },
+                {
+                    "name": "post_demand_based",
+                    "method": "POST",
+                    "path": "/demand-based",
+                    "middleware": [],
+                    "handler": "demand_based_pricing"
+                }
+            ]
+        },
+        "Postcss.configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\postcss.config.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Debug_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\debug_test.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "ConfigService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\config\\config.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "SidebarService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\components\\Sidebar.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Product_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\product_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Wishlist_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\wishlist_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_firebase_configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_firebase_config.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_advanced_featuresService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\monitoring\\test_advanced_features.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service5": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\config\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "CustomersService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Customers.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "V1Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\api_versions\\v1.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_info",
+                    "method": "GET",
+                    "path": "/info",
+                    "middleware": [],
+                    "handler": "api_info"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                },
+                {
+                    "name": "get_products",
+                    "method": "GET",
+                    "path": "/products",
+                    "middleware": [],
+                    "handler": "get_products"
+                },
+                {
+                    "name": "get_products_product_id",
+                    "method": "GET",
+                    "path": "/products/<product_id>",
+                    "middleware": [],
+                    "handler": "get_product"
+                },
+                {
+                    "name": "post_products",
+                    "method": "POST",
+                    "path": "/products",
+                    "middleware": [],
+                    "handler": "create_product"
+                },
+                {
+                    "name": "post_auth_login",
+                    "method": "POST",
+                    "path": "/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "post_feedback",
+                    "method": "POST",
+                    "path": "/feedback",
+                    "middleware": [],
+                    "handler": "submit_feedback"
+                },
+                {
+                    "name": "get_analytics_dashboard",
+                    "method": "GET",
+                    "path": "/analytics/dashboard",
+                    "middleware": [],
+                    "handler": "get_analytics"
+                },
+                {
+                    "name": "post_ai_chat",
+                    "method": "POST",
+                    "path": "/ai/chat",
+                    "middleware": [],
+                    "handler": "ai_chat"
+                }
+            ]
+        },
+        "Pdf_utilsService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\utils\\pdf_utils.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Run_postman_testsService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tools\\run_postman_tests.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_geminiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_gemini.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Migration_managerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\database\\migration_manager.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_simple_deploymentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\deployment\\test_simple_deployment.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Test_apiService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\integration\\test_api.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ThemecontextService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\utils\\ThemeContext.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "AppService": {
+            "port": 5000,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "root"
+                },
+                {
+                    "name": "get_status",
+                    "method": "GET",
+                    "path": "/status",
+                    "middleware": [],
+                    "handler": "simple_status"
+                },
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                },
+                {
+                    "name": "get_api_v1_cors_test",
+                    "method": "GET",
+                    "path": "/api/v1/cors-test",
+                    "middleware": [],
+                    "handler": "cors_test"
+                },
+                {
+                    "name": "post_api_v1_cors_test",
+                    "method": "POST",
+                    "path": "/api/v1/cors-test",
+                    "middleware": [],
+                    "handler": "cors_test"
+                },
+                {
+                    "name": "options_api_v1_cors_test",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/cors-test",
+                    "middleware": [],
+                    "handler": "cors_test"
+                },
+                {
+                    "name": "get_api_v1_routes",
+                    "method": "GET",
+                    "path": "/api/v1/routes",
+                    "middleware": [],
+                    "handler": "list_all_routes"
+                },
+                {
+                    "name": "get_api_v1_database_status",
+                    "method": "GET",
+                    "path": "/api/v1/database/status",
+                    "middleware": [],
+                    "handler": "database_status"
+                },
+                {
+                    "name": "get_api_v1_database_init",
+                    "method": "GET",
+                    "path": "/api/v1/database/init",
+                    "middleware": [],
+                    "handler": "initialize_database"
+                },
+                {
+                    "name": "post_api_v1_database_init",
+                    "method": "POST",
+                    "path": "/api/v1/database/init",
+                    "middleware": [],
+                    "handler": "initialize_database"
+                },
+                {
+                    "name": "post_api_v1_auth_register",
+                    "method": "POST",
+                    "path": "/api/v1/auth/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "options_api_v1_auth_register",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/auth/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "post_api_v1_auth_login",
+                    "method": "POST",
+                    "path": "/api/v1/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "options_api_v1_auth_login",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "get_api_v1_products",
+                    "method": "GET",
+                    "path": "/api/v1/products",
+                    "middleware": [],
+                    "handler": "get_products_advanced"
+                },
+                {
+                    "name": "post_api_v1_products",
+                    "method": "POST",
+                    "path": "/api/v1/products",
+                    "middleware": [],
+                    "handler": "create_product_advanced"
+                },
+                {
+                    "name": "get_api_v1_products_product_id",
+                    "method": "GET",
+                    "path": "/api/v1/products/<product_id>",
+                    "middleware": [],
+                    "handler": "get_product"
+                },
+                {
+                    "name": "get_api_v1_orders",
+                    "method": "GET",
+                    "path": "/api/v1/orders",
+                    "middleware": [],
+                    "handler": "get_orders_advanced"
+                },
+                {
+                    "name": "post_api_v1_orders",
+                    "method": "POST",
+                    "path": "/api/v1/orders",
+                    "middleware": [],
+                    "handler": "create_order_advanced"
+                },
+                {
+                    "name": "get_api_v1_customers",
+                    "method": "GET",
+                    "path": "/api/v1/customers",
+                    "middleware": [],
+                    "handler": "get_customers_advanced"
+                },
+                {
+                    "name": "post_api_v1_customers",
+                    "method": "POST",
+                    "path": "/api/v1/customers",
+                    "middleware": [],
+                    "handler": "create_customer_advanced"
+                },
+                {
+                    "name": "get_api_v1_inventory_low_stock",
+                    "method": "GET",
+                    "path": "/api/v1/inventory/low-stock",
+                    "middleware": [],
+                    "handler": "get_low_stock"
+                },
+                {
+                    "name": "get_api_v1_ai_recommendations",
+                    "method": "GET",
+                    "path": "/api/v1/ai/recommendations",
+                    "middleware": [],
+                    "handler": "get_ai_recommendations"
+                },
+                {
+                    "name": "get_api_v1_analytics_sales",
+                    "method": "GET",
+                    "path": "/api/v1/analytics/sales",
+                    "middleware": [],
+                    "handler": "get_sales_analytics"
+                },
+                {
+                    "name": "get_api_v1_feedback",
+                    "method": "GET",
+                    "path": "/api/v1/feedback",
+                    "middleware": [],
+                    "handler": "get_feedback"
+                },
+                {
+                    "name": "post_api_v1_feedback",
+                    "method": "POST",
+                    "path": "/api/v1/feedback",
+                    "middleware": [],
+                    "handler": "submit_feedback"
+                },
+                {
+                    "name": "post_api_v1_ai_chat",
+                    "method": "POST",
+                    "path": "/api/v1/ai/chat",
+                    "middleware": [],
+                    "handler": "ai_chat_advanced"
+                },
+                {
+                    "name": "post_api_chat",
+                    "method": "POST",
+                    "path": "/api/chat",
+                    "middleware": [],
+                    "handler": "simple_chat"
+                },
+                {
+                    "name": "get_api_v1_analytics",
+                    "method": "GET",
+                    "path": "/api/v1/analytics",
+                    "middleware": [],
+                    "handler": "get_analytics"
+                },
+                {
+                    "name": "get_api_v1_ml_sentiment_analysis",
+                    "method": "GET",
+                    "path": "/api/v1/ml/sentiment/analysis",
+                    "middleware": [],
+                    "handler": "get_sentiment_analysis"
+                },
+                {
+                    "name": "get_api_v1_ml_inventory_forecast",
+                    "method": "GET",
+                    "path": "/api/v1/ml/inventory/forecast",
+                    "middleware": [],
+                    "handler": "forecast_inventory"
+                },
+                {
+                    "name": "post_api_v1_ml_pricing_optimize",
+                    "method": "POST",
+                    "path": "/api/v1/ml/pricing/optimize",
+                    "middleware": [],
+                    "handler": "optimize_pricing"
+                }
+            ]
+        },
+        "EditcustomerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\EditCustomer.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Simple_testService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\simple_test.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Tailwind.configService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\tailwind.config.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Test_ml_integrationService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_ml_integration.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service6": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\deployment\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Analytics_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\analytics_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service7": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\database\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_deployment_readinessService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_deployment_readiness.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service8": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\database\\migrations\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Wishlist_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\wishlist_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "get_wishlist"
+                },
+                {
+                    "name": "post_add",
+                    "method": "POST",
+                    "path": "/add",
+                    "middleware": [],
+                    "handler": "add_to_wishlist"
+                },
+                {
+                    "name": "delete_remove_item_id",
+                    "method": "DELETE",
+                    "path": "/remove/<item_id>",
+                    "middleware": [],
+                    "handler": "remove_from_wishlist"
+                },
+                {
+                    "name": "post_move_to_cart_item_id",
+                    "method": "POST",
+                    "path": "/move-to-cart/<item_id>",
+                    "middleware": [],
+                    "handler": "move_to_cart"
+                }
+            ]
+        },
+        "FeedbackService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Feedback.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Enhanced_appService": {
+            "port": 5000,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\enhanced_app.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health"
+                },
+                {
+                    "name": "get_api_v1_products",
+                    "method": "GET",
+                    "path": "/api/v1/products",
+                    "middleware": [],
+                    "handler": "get_products"
+                },
+                {
+                    "name": "get_api_v1_products_product_id",
+                    "method": "GET",
+                    "path": "/api/v1/products/<product_id>",
+                    "middleware": [],
+                    "handler": "get_product"
+                },
+                {
+                    "name": "get_api_v1_customers",
+                    "method": "GET",
+                    "path": "/api/v1/customers",
+                    "middleware": [],
+                    "handler": "get_customers"
+                },
+                {
+                    "name": "get_api_v1_customers_customer_id",
+                    "method": "GET",
+                    "path": "/api/v1/customers/<customer_id>",
+                    "middleware": [],
+                    "handler": "get_customer"
+                },
+                {
+                    "name": "get_api_v1_analytics_dashboard",
+                    "method": "GET",
+                    "path": "/api/v1/analytics/dashboard",
+                    "middleware": [],
+                    "handler": "get_dashboard_analytics"
+                },
+                {
+                    "name": "get_api_v1_orders",
+                    "method": "GET",
+                    "path": "/api/v1/orders",
+                    "middleware": [],
+                    "handler": "get_orders"
+                },
+                {
+                    "name": "get_api_v1_inventory",
+                    "method": "GET",
+                    "path": "/api/v1/inventory",
+                    "middleware": [],
+                    "handler": "get_inventory"
+                },
+                {
+                    "name": "post_api_v1_ai_chat",
+                    "method": "POST",
+                    "path": "/api/v1/ai/chat",
+                    "middleware": [],
+                    "handler": "ai_chat"
+                },
+                {
+                    "name": "get_api_v1_routes",
+                    "method": "GET",
+                    "path": "/api/v1/routes",
+                    "middleware": [],
+                    "handler": "list_routes"
+                }
+            ]
+        },
+        "Validate_environmentService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\validate_environment.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Analytics_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\analytics_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_dashboard",
+                    "method": "GET",
+                    "path": "/dashboard",
+                    "middleware": [],
+                    "handler": "get_dashboard_data"
+                },
+                {
+                    "name": "get_customer_insights",
+                    "method": "GET",
+                    "path": "/customer-insights",
+                    "middleware": [],
+                    "handler": "get_customer_insights"
+                },
+                {
+                    "name": "get_performance_manager",
+                    "method": "GET",
+                    "path": "/performance/manager",
+                    "middleware": [],
+                    "handler": "get_manager_performance"
+                },
+                {
+                    "name": "post_reports_generate",
+                    "method": "POST",
+                    "path": "/reports/generate",
+                    "middleware": [],
+                    "handler": "generate_report"
+                },
+                {
+                    "name": "get_gamification_leaderboard",
+                    "method": "GET",
+                    "path": "/gamification/leaderboard",
+                    "middleware": [],
+                    "handler": "get_gamification_leaderboard"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "get_analytics"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "get_analytics"
+                },
+                {
+                    "name": "get_ml_analysis",
+                    "method": "GET",
+                    "path": "/ml-analysis",
+                    "middleware": [],
+                    "handler": "get_ml_product_analysis"
+                },
+                {
+                    "name": "get_product_insights",
+                    "method": "GET",
+                    "path": "/product-insights",
+                    "middleware": [],
+                    "handler": "get_product_insights"
+                },
+                {
+                    "name": "get_inventory_alerts",
+                    "method": "GET",
+                    "path": "/inventory-alerts",
+                    "middleware": [],
+                    "handler": "get_inventory_alerts"
+                }
+            ]
+        },
+        "AiassistantService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\AIAssistant.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "TestConnectivityService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\test-connectivity.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Simple_backendService": {
+            "port": 5000,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\simple_backend.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health"
+                },
+                {
+                    "name": "post_api_v1_auth_register",
+                    "method": "POST",
+                    "path": "/api/v1/auth/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "post_api_v1_auth_login",
+                    "method": "POST",
+                    "path": "/api/v1/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                }
+            ]
+        },
+        "Pricing_modelService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\ml_models\\pricing_engine\\pricing_model.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "IndexService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\index.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Feedback_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\feedback_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "submit_feedback"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "submit_feedback"
+                },
+                {
+                    "name": "get_product_product_id",
+                    "method": "GET",
+                    "path": "/product/<product_id>",
+                    "middleware": [],
+                    "handler": "get_product_feedback"
+                },
+                {
+                    "name": "get_user_user_id",
+                    "method": "GET",
+                    "path": "/user/<user_id>",
+                    "middleware": [],
+                    "handler": "get_user_feedback"
+                },
+                {
+                    "name": "get_analyze_product_id",
+                    "method": "GET",
+                    "path": "/analyze/<product_id>",
+                    "middleware": [],
+                    "handler": "analyze_feedback"
+                },
+                {
+                    "name": "get_export_product_id",
+                    "method": "GET",
+                    "path": "/export/<product_id>",
+                    "middleware": [],
+                    "handler": "export_feedback"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "get_all_feedback"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "get_all_feedback"
+                },
+                {
+                    "name": "get_sentiment",
+                    "method": "GET",
+                    "path": "/sentiment",
+                    "middleware": [],
+                    "handler": "get_sentiment_analysis"
+                }
+            ]
+        },
+        "Product_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\product_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "get_products"
+                },
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "get_products"
+                },
+                {
+                    "name": "get_product_id",
+                    "method": "GET",
+                    "path": "/<product_id>",
+                    "middleware": [],
+                    "handler": "get_product"
+                },
+                {
+                    "name": "post_search",
+                    "method": "POST",
+                    "path": "/search",
+                    "middleware": [],
+                    "handler": "search_products"
+                },
+                {
+                    "name": "post_recommendations",
+                    "method": "POST",
+                    "path": "/recommendations",
+                    "middleware": [],
+                    "handler": "get_recommendations"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "create_product"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "",
+                    "middleware": [],
+                    "handler": "create_product"
+                }
+            ]
+        },
+        "Ml_test_serverService": {
+            "port": 5001,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\ml_test_server.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_api_v1_ml_sentiment_analysis",
+                    "method": "GET",
+                    "path": "/api/v1/ml/sentiment/analysis",
+                    "middleware": [],
+                    "handler": "get_sentiment_analysis"
+                },
+                {
+                    "name": "get_api_v1_ml_inventory_forecast",
+                    "method": "GET",
+                    "path": "/api/v1/ml/inventory/forecast",
+                    "middleware": [],
+                    "handler": "get_inventory_forecast"
+                },
+                {
+                    "name": "get_api_v1_analytics",
+                    "method": "GET",
+                    "path": "/api/v1/analytics",
+                    "middleware": [],
+                    "handler": "get_analytics"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                }
+            ]
+        },
+        "LandingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Landing.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Auth_middlewareService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\middleware\\auth_middleware.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service9": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\middleware\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Simple_appService": {
+            "port": 5001,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\simple_app.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "root"
+                },
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health"
+                },
+                {
+                    "name": "post_api_v1_test",
+                    "method": "POST",
+                    "path": "/api/v1/test",
+                    "middleware": [],
+                    "handler": "test_post"
+                }
+            ]
+        },
+        "AuthTestService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\public\\auth-test.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "V2Service": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\api_versions\\v2.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_info",
+                    "method": "GET",
+                    "path": "/info",
+                    "middleware": [],
+                    "handler": "api_info"
+                },
+                {
+                    "name": "get_health",
+                    "method": "GET",
+                    "path": "/health",
+                    "middleware": [],
+                    "handler": "health_check"
+                },
+                {
+                    "name": "get_products",
+                    "method": "GET",
+                    "path": "/products",
+                    "middleware": [],
+                    "handler": "get_products"
+                },
+                {
+                    "name": "get_products_product_id",
+                    "method": "GET",
+                    "path": "/products/<product_id>",
+                    "middleware": [],
+                    "handler": "get_product"
+                },
+                {
+                    "name": "post_products",
+                    "method": "POST",
+                    "path": "/products",
+                    "middleware": [],
+                    "handler": "create_product"
+                },
+                {
+                    "name": "get_search",
+                    "method": "GET",
+                    "path": "/search",
+                    "middleware": [],
+                    "handler": "search_products"
+                },
+                {
+                    "name": "get_recommendations_product_id",
+                    "method": "GET",
+                    "path": "/recommendations/<product_id>",
+                    "middleware": [],
+                    "handler": "get_recommendations"
+                },
+                {
+                    "name": "get_analytics_dashboard",
+                    "method": "GET",
+                    "path": "/analytics/dashboard",
+                    "middleware": [],
+                    "handler": "get_enhanced_analytics"
+                },
+                {
+                    "name": "post_ai_chat",
+                    "method": "POST",
+                    "path": "/ai/chat",
+                    "middleware": [],
+                    "handler": "enhanced_ai_chat"
+                }
+            ]
+        },
+        "Inventory_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\inventory_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Forecast_modelService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\ml_models\\inventory_forecasting\\forecast_model.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Celery_appService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\celery_app.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Logging_middlewareService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\middleware\\logging_middleware.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Test_startupService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_startup.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Minimal_appService": {
+            "port": 5000,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\minimal_app.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health"
+                },
+                {
+                    "name": "post_api_v1_auth_register",
+                    "method": "POST",
+                    "path": "/api/v1/auth/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "post_api_v1_auth_login",
+                    "method": "POST",
+                    "path": "/api/v1/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                }
+            ]
+        },
+        "LoadingspinnerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\components\\LoadingSpinner.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "DashboardService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Dashboard.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "__init__Service10": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\performance\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Cors_middlewareService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\middleware\\cors_middleware.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Test_api_versioningService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\test_api_versioning.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "__init__Service11": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_appService2": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_app.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Cart_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\cart_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Ai_assistant_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\ai_assistant_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "post_chat",
+                    "method": "POST",
+                    "path": "/chat",
+                    "middleware": [],
+                    "handler": "chat_with_assistant"
+                },
+                {
+                    "name": "post_voice",
+                    "method": "POST",
+                    "path": "/voice",
+                    "middleware": [],
+                    "handler": "process_voice_command"
+                },
+                {
+                    "name": "post_substitute",
+                    "method": "POST",
+                    "path": "/substitute",
+                    "middleware": [],
+                    "handler": "find_substitutes"
+                },
+                {
+                    "name": "post_coupons_optimize",
+                    "method": "POST",
+                    "path": "/coupons/optimize",
+                    "middleware": [],
+                    "handler": "optimize_coupons"
+                },
+                {
+                    "name": "post_sustainability_score",
+                    "method": "POST",
+                    "path": "/sustainability/score",
+                    "middleware": [],
+                    "handler": "calculate_sustainability_score"
+                }
+            ]
+        },
+        "__init__Service12": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\unit\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ProfileService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Profile.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Check_deployment_readinessService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\check_deployment_readiness.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Test_authService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_auth.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "LoginService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Login.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "Feedback_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\feedback_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "AuthcontextService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\utils\\AuthContext.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "__init__Service13": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\api_versions\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service14": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\utils\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service15": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\load\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service16": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\integration\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_minimal_appService": {
+            "port": 5000,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_minimal_app.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health"
+                },
+                {
+                    "name": "get_api_v1_test",
+                    "method": "GET",
+                    "path": "/api/v1/test",
+                    "middleware": [],
+                    "handler": "test"
+                }
+            ]
+        },
+        "Customer_routesService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\routes\\customer_routes.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_root",
+                    "method": "GET",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "handle_customers"
+                },
+                {
+                    "name": "post_root",
+                    "method": "POST",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "handle_customers"
+                },
+                {
+                    "name": "options_root",
+                    "method": "OPTIONS",
+                    "path": "/",
+                    "middleware": [],
+                    "handler": "handle_customers"
+                },
+                {
+                    "name": "get_customer_id",
+                    "method": "GET",
+                    "path": "/<customer_id>",
+                    "middleware": [],
+                    "handler": "handle_customer"
+                },
+                {
+                    "name": "put_customer_id",
+                    "method": "PUT",
+                    "path": "/<customer_id>",
+                    "middleware": [],
+                    "handler": "handle_customer"
+                },
+                {
+                    "name": "delete_customer_id",
+                    "method": "DELETE",
+                    "path": "/<customer_id>",
+                    "middleware": [],
+                    "handler": "handle_customer"
+                },
+                {
+                    "name": "options_customer_id",
+                    "method": "OPTIONS",
+                    "path": "/<customer_id>",
+                    "middleware": [],
+                    "handler": "handle_customer"
+                }
+            ]
+        },
+        "Test_basicService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\test_basic.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "V1_initial_schemaService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\database\\migrations\\v1_initial_schema.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Test_registrationService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\test_registration.py",
+            "framework": "Flask",
+            "routes": []
+        },
+        "Working_backendService": {
+            "port": 5001,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\working_backend.py",
+            "framework": "Flask",
+            "routes": [
+                {
+                    "name": "get_api_v1_health",
+                    "method": "GET",
+                    "path": "/api/v1/health",
+                    "middleware": [],
+                    "handler": "health"
+                },
+                {
+                    "name": "post_api_v1_auth_register",
+                    "method": "POST",
+                    "path": "/api/v1/auth/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "options_api_v1_auth_register",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/auth/register",
+                    "middleware": [],
+                    "handler": "register"
+                },
+                {
+                    "name": "post_api_v1_auth_login",
+                    "method": "POST",
+                    "path": "/api/v1/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "options_api_v1_auth_login",
+                    "method": "OPTIONS",
+                    "path": "/api/v1/auth/login",
+                    "middleware": [],
+                    "handler": "login"
+                },
+                {
+                    "name": "get_api_v1_auth_profile",
+                    "method": "GET",
+                    "path": "/api/v1/auth/profile",
+                    "middleware": [],
+                    "handler": "profile"
+                }
+            ]
+        },
+        "__init__Service17": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\models\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service18": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\ml_models\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Auth_controllerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\controllers\\auth_controller.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "ShoppingService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\Shopping.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "AddcustomerService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\frontend\\src\\pages\\AddCustomer.js",
+            "framework": "Express.js",
+            "routes": []
+        },
+        "User_modelService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\app\\models\\user_model.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "Locustfile_simpleService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\tests\\load\\locustfile_simple.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "__init__Service19": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\ml_models\\inventory_forecasting\\__init__.py",
+            "framework": "Unknown",
+            "routes": []
+        },
+        "BackupService": {
+            "port": null,
+            "file_path": "E:\\Kuliahan\\skripsi\\HelioVerify\\data\\cloned_repos\\Nayanj041-RetailGenie\\backend\\database\\backup.py",
+            "framework": "Unknown",
+            "routes": []
+        }
+    },
+    "metadata": {
+        "total_services": 134,
+        "total_routes": 184
+    }
+}
